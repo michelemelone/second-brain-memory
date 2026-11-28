@@ -4,7 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-638 | bigMike | todo | 2026-11-28 | Home Assistant: conversation agent that sends prompts to bigMike, test from phone | bigmike/lab/MIC-638.md |
+| MIC-640 | bigMike | done | 2026-11-28 | Recent chats dropdown in every application that embeds the bigMike chat (Mail and Second Brain inclu… | bigmike/lab/MIC-640.md |
+| MIC-638 | bigMike | done | 2026-11-28 | Home Assistant: conversation agent that sends prompts to bigMike, test from phone | bigmike/lab/MIC-638.md |
 | MIC-637 | bigMike | done | 2026-11-28 | Voice tools: mail summary and drafts (never send) | bigmike/lab/MIC-637.md |
 | MIC-636 | bigMike | done | 2026-11-28 | Voice tools: questions, media library (Radarr/Sonarr/Lidarr), notes | bigmike/lab/MIC-636.md |
 | MIC-635 | bigMike | done | 2026-11-28 | Voice: save conversations in a new 'home-assistant' project | bigmike/lab/MIC-635.md |
@@ -40,7 +41,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-601 | mail | done | 2026-11-28 | Mail security 2/5: replace the regex HTML sanitizer with a real parser plus CSP | bigmike/lab/no-project/MIC-601.md |
 | MIC-600 | mail | done | 2026-11-28 | Mail security 1/5: stop listening on the LAN | bigmike/lab/no-project/MIC-600.md |
 | MIC-599 | mail | done | 2026-11-28 | Mail security hardening (5 fixes from the security review) | bigmike/lab/no-project/MIC-599.md |
-| MIC-598 | bigMike | done | 2026-11-28 | bigMike Home: recent chats as a collapsible menu so the whole page fits without scrolling | bigmike/lab/MIC-598.md |
+| MIC-598 | bigMike | done | 2026-11-28 | bigMike Home: logo, greeting and prompt centred on the page with recent chats and Cockpit below | bigmike/lab/MIC-598.md |
 | MIC-597 | mail | done | 2026-11-28 | Mail: full-width responsive central column and compact email row with actions on first line | bigmike/lab/no-project/MIC-597.md |
 | MIC-596 | mail | done | 2026-11-28 | Mail: Open in Gmail link filtered on the sender in Senders screen and in bigMike replies | bigmike/lab/no-project/MIC-596.md |
 | MIC-595 | bigMike | done | 2026-11-28 | Picker loading audit: instant model/agent lists in every app (except Gantry) | bigmike/lab/MIC-595.md |
