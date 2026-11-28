@@ -24,9 +24,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-618 | mail | done | 2026-11-28 | bigMail: rename, dashboard landing page, compact Inbox, quick actions | bigmike/lab/no-project/MIC-618.md |
 | MIC-617 | mail | done | 2026-11-28 | Mail senders 4/4: Send with explicit confirmation | bigmike/lab/no-project/MIC-617.md |
 | MIC-616 | mail | done | 2026-11-28 | Mail senders 3/4: unsubscribe suggestions | bigmike/lab/no-project/MIC-616.md |
-| MIC-615 | mail | in_progress | 2026-11-28 | Mail senders 2/4: one-click Trash with live progress, Trash view and Restore | bigmike/lab/no-project/MIC-615.md |
+| MIC-615 | mail | done | 2026-11-28 | Mail senders 2/4: one-click Trash with live progress, Trash view and Restore | bigmike/lab/no-project/MIC-615.md |
 | MIC-614 | mail | done | 2026-11-28 | Mail senders 1/4: import and show Spam | bigmike/lab/no-project/MIC-614.md |
-| MIC-613 | mail | in_progress | 2026-11-28 | Mail: senders screen with one-click Trash, unsubscribe suggestions, Spam import and Send | bigmike/lab/no-project/MIC-613.md |
+| MIC-613 | mail | done | 2026-11-28 | Mail: senders screen with one-click Trash, unsubscribe suggestions, Spam import and Send | bigmike/lab/no-project/MIC-613.md |
 | MIC-612 | mail | done | 2026-11-28 | Mail compose: recipient autocomplete and editable AI body | bigmike/lab/no-project/MIC-612.md |
 | MIC-611 | mail | done | 2026-11-28 | Mail assistant 6/6: contextual bigMike assistant inside the open email | bigmike/lab/no-project/MIC-611.md |
 | MIC-610 | mail | done | 2026-11-28 | Mail features 5/6: search with filters and automatic rules | bigmike/lab/no-project/MIC-610.md |
