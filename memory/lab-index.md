@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-640 | bigMike | done | 2026-11-28 | Recent chats dropdown in every application that embeds the bigMike chat (Mail and Second Brain inclu… | bigmike/lab/MIC-640.md |
-| MIC-638 | bigMike | todo | 2026-11-28 | Home Assistant: conversation agent that sends prompts to bigMike, test from phone | bigmike/lab/MIC-638.md |
+| MIC-638 | bigMike | done | 2026-11-28 | Home Assistant: conversation agent that sends prompts to bigMike, test from phone | bigmike/lab/MIC-638.md |
 | MIC-637 | bigMike | done | 2026-11-28 | Voice tools: mail summary and drafts (never send) | bigmike/lab/MIC-637.md |
 | MIC-636 | bigMike | done | 2026-11-28 | Voice tools: questions, media library (Radarr/Sonarr/Lidarr), notes | bigmike/lab/MIC-636.md |
 | MIC-635 | bigMike | done | 2026-11-28 | Voice: save conversations in a new 'home-assistant' project | bigmike/lab/MIC-635.md |
