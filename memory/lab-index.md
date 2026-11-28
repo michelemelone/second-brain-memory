@@ -4,18 +4,23 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-629 | bigMike | todo | 2026-11-28 | bigMike Hub 6/6: Lab Brief — describe what you want, get the plan, tasks created only after my ok | bigmike/lab/MIC-629.md |
-| MIC-628 | bigMike | todo | 2026-11-28 | bigMike Hub 5/6: multi-step action jobs with approval — search, collect contacts, draft, then send o… | bigmike/lab/MIC-628.md |
-| MIC-627 | bigMike | todo | 2026-11-28 | bigMike Hub 4/6: monitors with their own state — flights, recipes and macros, sourdough, gym — notif… | bigmike/lab/MIC-627.md |
+| MIC-638 | bigMike | todo | 2026-11-28 | Home Assistant: conversation agent that sends prompts to bigMike, test from phone | bigmike/lab/MIC-638.md |
+| MIC-637 | bigMike | todo | 2026-11-28 | Voice tools: mail summary and drafts (never send) | bigmike/lab/MIC-637.md |
+| MIC-636 | bigMike | todo | 2026-11-28 | Voice tools: questions, media library (Radarr/Sonarr/Lidarr), notes | bigmike/lab/MIC-636.md |
+| MIC-635 | bigMike | todo | 2026-11-28 | Voice: save conversations in a new 'home-assistant' project | bigmike/lab/MIC-635.md |
+| MIC-634 | bigMike | done | 2026-11-28 | Voice endpoint: secure entry point for Home Assistant prompts | bigmike/lab/MIC-634.md |
+| MIC-629 | bigMike | done | 2026-11-28 | bigMike Hub 6/6: Lab Brief — describe what you want, get the plan, tasks created only after my ok | bigmike/lab/MIC-629.md |
+| MIC-628 | bigMike | done | 2026-11-28 | bigMike Hub 5/6: multi-step action jobs with approval — search, collect contacts, draft, then send o… | bigmike/lab/MIC-628.md |
+| MIC-627 | bigMike | done | 2026-11-28 | bigMike Hub 4/6: monitors with their own state — flights, recipes and macros, sourdough, gym — notif… | bigmike/lab/MIC-627.md |
 | MIC-626 | bigMike | done | 2026-11-28 | bigMike Hub 3/6: runtime tiles and quick capture — 'ricordami di…' becomes a tile with urgency and a… | bigmike/lab/MIC-626.md |
 | MIC-625 | bigMike | done | 2026-11-28 | bigMike Hub 2/6: Hub daily briefing — the continuous assistant that reads every app's data and says… | bigmike/lab/MIC-625.md |
 | MIC-624 | bigMike | done | 2026-11-28 | bigMike Hub 1/6: Hub / Chat / Lab switcher with Hub as the landing page | bigmike/lab/MIC-624.md |
-| MIC-623 | bigMike | todo | 2026-11-28 | bigMike Hub: three surfaces (Hub, Chat, Lab) in one place — runtime tiles, reminders, monitors and m… | bigmike/lab/MIC-623.md |
-| MIC-622 | mail | todo | 2026-11-28 | bigMail 4/4: quick action buttons on mail rows | bigmike/lab/no-project/MIC-622.md |
-| MIC-621 | mail | todo | 2026-11-28 | bigMail 3/4: dashboard landing page with widgets | bigmike/lab/no-project/MIC-621.md |
-| MIC-620 | mail | todo | 2026-11-28 | bigMail 2/4: compact Gmail-style Inbox list | bigmike/lab/no-project/MIC-620.md |
+| MIC-623 | bigMike | done | 2026-11-28 | bigMike Hub: three surfaces (Hub, Chat, Lab) in one place — runtime tiles, reminders, monitors and m… | bigmike/lab/MIC-623.md |
+| MIC-622 | mail | done | 2026-11-28 | bigMail 4/4: quick action buttons on mail rows | bigmike/lab/no-project/MIC-622.md |
+| MIC-621 | mail | done | 2026-11-28 | bigMail 3/4: dashboard landing page with widgets | bigmike/lab/no-project/MIC-621.md |
+| MIC-620 | mail | done | 2026-11-28 | bigMail 2/4: compact Gmail-style Inbox list | bigmike/lab/no-project/MIC-620.md |
 | MIC-619 | mail | done | 2026-11-28 | bigMail 1/4: rename to bigMail and new logo | bigmike/lab/no-project/MIC-619.md |
-| MIC-618 | mail | todo | 2026-11-28 | bigMail: rename, dashboard landing page, compact Inbox, quick actions | bigmike/lab/no-project/MIC-618.md |
+| MIC-618 | mail | done | 2026-11-28 | bigMail: rename, dashboard landing page, compact Inbox, quick actions | bigmike/lab/no-project/MIC-618.md |
 | MIC-617 | mail | done | 2026-11-28 | Mail senders 4/4: Send with explicit confirmation | bigmike/lab/no-project/MIC-617.md |
 | MIC-616 | mail | done | 2026-11-28 | Mail senders 3/4: unsubscribe suggestions | bigmike/lab/no-project/MIC-616.md |
 | MIC-615 | mail | done | 2026-11-28 | Mail senders 2/4: one-click Trash with live progress, Trash view and Restore | bigmike/lab/no-project/MIC-615.md |
