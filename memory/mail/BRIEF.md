@@ -12,7 +12,7 @@ Repo `/home/beedme/data/workspace/mail`: Node 24 + TypeScript + Express (`server
 SQLite `~/data/mail/mail.sqlite` (metadata only). Secrets `~/.config/mail/` (`master.key`, `tokens.enc`, `google-client.json`), never read or copied. Nightly counts: `memory/mail/summary.md`. To-dos are NOT here: they live in bigMike (`~/data/bigmike.db`, table `hub_todos`).
 
 ## Current state
-Gmail sync (Inbox, Spam, Trash), classification, dashboard, clean-up, Trash + Restore, drafts, labels, mail ops, search/rules, the assistant, compose and the central to-do integration (MIC-506..652). Live on 192.168.12.200:4001. AI goes through bigMike's engine API.
+Gmail sync (Inbox, Spam, Trash), classification, dashboard, clean-up, Trash + Restore, drafts, labels, mail ops, search/rules, the assistant, compose, the central to-do integration and a full-text mail index with read-only chat tools (MIC-506..669). Live on 192.168.12.200:4001. AI goes through bigMike's engine API.
 
 ## Decisions that constrain changes
 - Spam is imported and shown in its own view; Trash is imported too (TRASH label + `trashed_at`) but shown only in the Trash view and left out of every ordinary view, count and the AI. Gmail keeps trashed mail 30 days; the app never deletes for good and has no "empty trash" (MIC-614/615).
@@ -25,12 +25,14 @@ Gmail sync (Inbox, Spam, Trash), classification, dashboard, clean-up, Trash + Re
 - Appearance lives only in Settings > Preferences > Appearance (per browser, localStorage).
 
 ## Recent work
+- MIC-669 (2026-11-29): FTS5 `messages_fts` (contentless, trigram) over sender/subject/snippet, kept by triggers, built after startup in chunks (`MailDb.ensureFtsIndex`, live: 24,036 rows = 24,036 messages in ~6 s); `search.ts` uses `MATCH` for free words ≥3 chars (1.4 ms vs 19.7 ms with LIKE on the live data) and keeps every operator. Read-only chat tools `server/src/mailQuery.ts` + `scripts/mail-query.mjs` (`search`, `count --by sender|word|year|month`, `list`), always stating period/fields/account and that there are no bodies; announced to the mail chat by `MAIL_PROJECT_PROMPT` in bigMike (`programs/server/src/mailContext.ts`). Tests `server/tests/{fts,mailquery}.test.ts`.
 - MIC-652 (2026-11-29): Extract Actions/Dates answers a structured list (`{items:[{action,due,amount}]}`, `parseExtractedActions`; anything else = no rows + raw text), shown as rows with the source mail. "Add to my to-dos" posts to `POST /api/todos` (mail) -> `bigmike-todo add --source mail --key mail:<messageId>:<sha1(normalised action)>` -> one row per action, open at once, `sourceLink` `https://mail.beedme.online/?open=<id>`. `GET /api/todos?source=mail&status=open,done`, `POST /api/todos/:id/{complete,reopen}`. Sidebar "To-dos" next to "To reply" with the open count; `web/src/Todos.tsx`; `/?open=<id>` deep link opens that mail (`linkedMail`). Evidence `scripts/verify-todos.mjs` -> `docs/screenshots/MIC-652-*.png`; tests `server/tests/todos.test.ts`, `web/tests/todos.test.tsx`.
 - MIC-615 (Trash/Restore/progress): `gmail.modify` grant only; `POST /api/clean/{trash,restore}/stream` NDJSON and a re-sync before the result; no permanent delete.
 - MIC-614 (Spam): `includeSpamTrash=true`; Spam view `?label=SPAM`; stats/AI leave spam out. MIC-612 (compose): RichEditor, AiBar, exact body.
 
 ## Known pitfalls
 - Tests touching node:sqlite load it through `createRequire`.
+- `messages_fts` must stay `content=''` (contentless): with an external-content table `count(*)` counts the content table, not the index rows, so the "index = messages" check is meaningless and `delete-all` is a no-op.
 - The app lands on Home, which lists no mail: e2e scripts set `mail-view` in localStorage.
 - The mail repo has NO git remote: commits stay local.
 
