@@ -3,7 +3,7 @@
 - Project: Second Brain
 - Status: done
 - Priority: medium
-- Agent: Sirius
+- Agent: Grampa Simpson
 - Parent: MIC-5
 - Updated: 2026-11-17
 

@@ -3,7 +3,7 @@
 - Project: Second Brain
 - Status: done
 - Priority: medium
-- Agent: Pegasus
+- Agent: Apu
 
 - Updated: 2026-11-17
 
@@ -13,4 +13,4 @@ Goal: one memory (the Second Brain folder) that Michele can open from memory.bee
 
 ## Last report of the agent
 
-Paused, not finished. Parent of the memory rebuild; the sub-tasks MIC-9, MIC-15, MIC-7..14 are still open.
+(none)

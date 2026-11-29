@@ -3,7 +3,7 @@
 - Project: Second Brain
 - Status: done
 - Priority: high
-- Agent: Pegasus
+- Agent: Apu
 - Parent: MIC-15
 - Updated: 2026-11-17
 
@@ -38,31 +38,4 @@ Rules: English UI text only. Do NOT stop to ask questions.
 
 ## Last report of the agent
 
-MIC-81 is done and pushed (commit b22fb7c). I did not restart `second-brain.service`, because the common rules forbid restarting services. The new UI won't show until you run `systemctl --user restart second-brain.service`. `npm test` passes (68 tests) and `npm run build` succeeds. I did not open the result in a browser.
-
-**What I did**
-- **Tree clipping:** each Explorer row now has `min-height: 28px`, an explicit line height and vertical padding. Icons are `flex: none`, so they stay aligned with the labels.
-- **Polish:**
-  - **Sidebar:** you can drag its right edge to resize it (200–640px), and the width is remembered.
-  - **Tabs and search:** I tidied the tab styling and the spacing of search results.
-  - **Buttons:** `Retry` and `Ask the model` are now proper bordered buttons, which should fix the overlap you saw in the first screenshot.
-- **Viewer:**
-  - **Markdown:** unchanged. It already had full GFM, wiki-links, inline images and the Edit toggle.
-  - **Images:** there is a zoom toolbar (zoom in, zoom out, Fit, 100%) on a checkerboard background.
-  - **PDF:** it shows in an iframe with an "Open / download" link.
-  - **CSV/TSV:** shown as a table, capped at 5000 rows.
-  - **JSON:** pretty-printed in the monospace view.
-  - **Other text and code:** monospace, with Edit.
-- **Settings & Agents:** a Settings gear sits at the bottom of the left activity bar and opens a full-page view with three cards (`web/src/SettingsPanel.tsx`).
-  - **Connection & Repository Status:** a Connected badge, repository path, last commit, chat sync and wiki state badges, and **Sync Chats Now** / **Update Wiki Now** buttons.
-  - **Wiki Agent:** Engine selector (Claude, Antigravity, OpenCode, Codex) and Model selector, saved through `PUT /api/memory/wiki-agent`.
-  - **Automation Schedules & Memory Sources:** toggle switches and schedule presets for Chat Sync and Wiki Update, saved through `PUT /api/memory/schedules`. A note lists the memory sources.
-
-**Assumptions and limits**
-- The "Connected" badge is static text. It does not test the connection to bigMike, so it shows Connected even if bigMike is down. The card does show an error if the status request fails.
-- The model lists are fixed: Claude offers haiku, sonnet and opus. The other engines offer only "Engine default", because I found no list of models in the API.
-- Schedules are chosen from four presets (hourly, every 6 hours, nightly at 03:00, Mondays at 03:00). A schedule already set to another cron expression is kept and shown as "Custom".
-- I assumed `.csv` and `.json` files come back from the server as the "text" kind. I did not check this against the server.
-- The old Memory sidebar panel is unchanged.
-
-**How to check:** restart the service, then open Second Brain. The tree labels should not be cut off, clicking a PNG, PDF, CSV, JSON or Markdown file should preview it, and the gear icon should open the three Settings cards.
+(none)

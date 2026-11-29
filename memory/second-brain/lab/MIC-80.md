@@ -3,7 +3,7 @@
 - Project: Second Brain
 - Status: done
 - Priority: high
-- Agent: Pegasus
+- Agent: Apu
 - Parent: MIC-15
 - Updated: 2026-11-17
 
@@ -35,33 +35,4 @@ Rules: English UI text only. Do NOT stop to ask questions. Run tests (`npm test`
 
 ## Last report of the agent
 
-I added the Import & Staging view and removed the inline upload panel from the Explorer sidebar. `npm test` passes (68 tests) and `npm run build` succeeds. The work is committed (a01c54e) and pushed. I did not try it in a browser, so drag-and-drop of a real folder is untested.
-
-**What I did**
-- **Explorer:** the sidebar now only has the file tree. Dropping files on a folder in the tree still uploads them, as before.
-- **New view:** a folder-up icon in the left activity bar opens Import & Staging in the main pane.
-- **Dropzone:**
-  - Drop a whole folder (read recursively, keeping paths like `my-notes/2026/scan.pdf`) or several files.
-  - **Select Folder** and **Select Files** buttons do the same.
-  - Nothing is uploaded at this stage.
-- **Staging table:** one row per file with the following columns.
-  - **File:** relative path and size.
-  - **Kind:** a badge reading PDF Document, Word / EPUB, Image / Scan, Markdown, Data / Code or Ignored / System.
-  - **Action:** a per-row dropdown (Convert to Markdown, Import as-is, Skip). A bulk selector at the top sets all rows at once.
-  - **Target:** the exact path the file will be created at, e.g. `wiki/inbox/project-docs/spec.md`.
-- **Defaults:**
-  - PDF, EPUB, DOCX, DOC and RTF default to Convert to Markdown.
-  - Markdown, text, CSV, JSON, images and code default to Import as-is.
-  - `.DS_Store`, `Thumbs.db`, `.git`, `node_modules` and similar default to Skip.
-- **Target folder:** editable, defaulting to the selected Explorer folder or `wiki/inbox`, with a "Preserve subfolder structure" checkbox.
-- **Import:**
-  - The "Import N files" button runs one file at a time, with a progress bar and a status on each row: Waiting, Converting / Uploading…, then Imported → path, Skipped or Error.
-  - The file tree refreshes at the end. "Clear staging" empties the list.
-- **Tests:** `web/tests/staging.test.ts` covers kind detection and default actions, target previews, and a batch run with convert, as-is, skip, an error row and folder creation.
-
-**What I assumed**
-- The server needs the destination folder to exist, so the import creates missing folders, one level at a time, before each upload.
-- File types the server rejects, such as unknown binaries or `.json` and `.csv`, show as Error on their row. I did not change the server.
-- The server never overwrites: if a name is taken it appends a number, so the path shown in the Target column can differ slightly from the final one. The status column shows the real path.
-
-How to check: open Second Brain, click the folder-up icon in the left bar, and drop a folder or use Select Folder. Confirm the table, change an action, and press Import.
+(none)
