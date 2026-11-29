@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-690 | bigMike | in_review | 2026-11-29 | Lab flow: ask the owner only to test; wait for restart by itself; replace 'Possible stall' with the… | bigmike/lab/MIC-690.md |
 | MIC-689 | bigMike | in_review | 2026-11-29 | Register Home Assistant and Media center in the warehouse (developer work, not the owner's) | bigmike/lab/MIC-689.md |
-| MIC-688 | bigMike | todo | 2026-11-29 | Image preview viewer: open images large, not in a small box | bigmike/lab/MIC-688.md |
+| MIC-688 | bigMike | done | 2026-11-29 | Image preview viewer: open images large, not in a small box | bigmike/lab/MIC-688.md |
 | MIC-687 | mail | todo | 2026-11-29 | bigMail: use bigMike's current Home icon (BotMark) in the header, tab, app icons and manifest, repla… | bigmike/lab/no-project/MIC-687.md |
 | MIC-686 | mail | todo | 2026-11-29 | bigMail: sender logo next to the name (fetched and cached by the server) and a contacts register | bigmike/lab/no-project/MIC-686.md |
 | MIC-685 | mail | todo | 2026-11-29 | bigMail: unread vs read mails clearly different in dark and light theme (brighter row, bar, dot, mea… | bigmike/lab/no-project/MIC-685.md |

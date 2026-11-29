@@ -1,6 +1,6 @@
 # Mail: brief
 Updated: 2026-11-29 · Refresh: see end · Contract: `memory/README.md`
-Sources: `mail/CLAUDE.md`, `mail/docs/`, Lab tasks MIC-506..669.
+Sources: `mail/CLAUDE.md`, `mail/docs/`, Lab tasks MIC-506..691.
 
 ## What it is
 Michele's personal mail app: Gmail accounts, triage into classes, sender groups, bulk move to Trash, Trash with Restore, drafts, compose, to-dos from mail. UI English.
@@ -12,7 +12,7 @@ Repo `/home/beedme/data/workspace/mail`: Node 24 + TypeScript + Express (`server
 SQLite `~/data/mail/mail.sqlite` (metadata only, no bodies). Secrets `~/.config/mail/` (`master.key`, `tokens.enc`), never read or copied. Nightly counts: `memory/mail/summary.md`. To-dos are NOT here: they live in bigMike (`~/data/bigmike.db`, table `hub_todos`).
 
 ## Current state
-Gmail sync (Inbox, Spam, Trash), classification, dashboard, clean-up, Trash + Restore, drafts, labels, mail ops, search/rules, the assistant, compose, the central to-do list and a full-text index with read-only chat tools (MIC-506..669). Live on 192.168.12.200:4001; AI through bigMike's engine API.
+Gmail sync (Inbox, Spam, Trash), classification, dashboard, clean-up, Trash + Restore, drafts, labels, mail ops, search/rules, assistant, compose, central to-dos and a full-text index with read-only chat tools (MIC-506..691). Live on 192.168.12.200:4001; AI through bigMike's engine API.
 
 ## Decisions that constrain changes
 - Spam has its own view; Trash is imported (TRASH label + `trashed_at`), shown only in the Trash view and left out of every ordinary view, count and the AI. Gmail keeps trashed mail 30 days; the app never deletes for good (MIC-614/615).
@@ -24,12 +24,13 @@ Gmail sync (Inbox, Spam, Trash), classification, dashboard, clean-up, Trash + Re
 - Appearance lives only in Settings > Preferences > Appearance (per browser, localStorage).
 
 ## Recent work
-- MIC-669 (2026-11-29): FTS5 `messages_fts` (contentless, trigram) over sender/subject/snippet, kept by triggers, built after startup in chunks (`MailDb.ensureFtsIndex`; live 24,036 = 24,036 in ~6 s); `search.ts` uses `MATCH` for free words ≥3 chars (1.4 ms vs 19.7 ms live) and keeps every operator. Read-only chat tools `server/src/mailQuery.ts` + `scripts/mail-query.mjs` (`search`, `count --by sender|word|year|month`, `list`), always stating period/fields/account and that there are no bodies; announced by `MAIL_PROJECT_PROMPT` in bigMike (`programs/server/src/mailContext.ts`).
-- MIC-652 (2026-11-29): Extract Actions/Dates answers a structured list; "Add to my to-dos" -> `POST /api/todos` -> `bigmike-todo add --source mail --key mail:<messageId>:<sha1(action)>`; `GET /api/todos?source=mail`, `POST /api/todos/:id/{complete,reopen}`; sidebar "To-dos"; `/?open=<id>` deep link; tests `server/tests/todos.test.ts`, `web/tests/todos.test.tsx`.
-- MIC-615: `gmail.modify` grant only; `POST /api/clean/{trash,restore}/stream` NDJSON, no permanent delete. MIC-614: `includeSpamTrash=true`, Spam view `?label=SPAM`, stats/AI leave spam out. MIC-612: RichEditor compose, exact body.
+- MIC-691 (2026-11-29): trash stream answers `result` as soon as Gmail confirms, then re-syncs in the background (`TrashResult.syncAccounts`); both /stream routes send `{"type":"ping"}` every 10 s (`AppConfig.streamPingMs`); a dropped stream is answered from `GET /api/actions?since=&action=trash` with "Probably done: N mails were moved. Check the Trash." (or "Not done") and a refresh; success removes the moved groups and resets counters. Gmail quota: after a 403 rateLimitExceeded reads go to 2 at a time for 3 min.
+- MIC-669 (2026-11-29): contentless FTS5 `messages_fts` (trigram) kept by triggers, built after startup (`MailDb.ensureFtsIndex`), used by `search.ts` for free words ≥3 chars; read-only chat tools `mailQuery.ts` + `scripts/mail-query.mjs` (search/count/list, no bodies), announced by `MAIL_PROJECT_PROMPT` in bigMike.
+- MIC-652 (2026-11-29): Extract Actions/Dates -> "Add to my to-dos" -> `POST /api/todos` -> `bigmike-todo add --source mail`; `GET /api/todos?source=mail`, complete/reopen; sidebar "To-dos", `/?open=<id>` deep link.
+- MIC-615: `gmail.modify` only; `/api/clean/{trash,restore}/stream` NDJSON, no permanent delete. MIC-614: Spam imported, left out of counts/AI. MIC-612: RichEditor compose.
 
 ## Known pitfalls
-- `messages_fts` must stay `content=''` (contentless): an external-content FTS table's `count(*)` reads the content table, so the "index = messages" check would be meaningless and `delete-all` a no-op.
+- `messages_fts` must stay `content=''` (contentless), or the "index = messages" check is meaningless and `delete-all` a no-op.
 - The app lands on Home, which lists no mail: e2e scripts set `mail-view` in localStorage.
 - The mail repo has NO git remote: commits stay local.
 
