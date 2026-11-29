@@ -4,8 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-644 | bigMike | done | 2026-11-28 | bigMike Hub 8/8: directives and group threads — 'organise my December' goes to Chief of Staff and th… | bigmike/lab/MIC-644.md |
-| MIC-643 | bigMike | done | 2026-11-28 | bigMike Hub 7/8: specialist agents of the Hub — Chief of Staff, Trainer, Mail, Finance — with their… | bigmike/lab/MIC-643.md |
+| MIC-644 | bigMike | todo | 2026-11-29 | bigMike Hub 8/8: directives and group threads — 'organise my December' goes to Chief of Staff and th… | bigmike/lab/MIC-644.md |
+| MIC-643 | bigMike | done | 2026-11-29 | bigMike Hub 7/8: specialist agents of the Hub — Chief of Staff, Trainer, Mail, Finance — with their… | bigmike/lab/MIC-643.md |
 | MIC-642 | bigMike | done | 2026-11-28 | Model picker: application mode without default and fallback section (chat keeps the full picker) | bigmike/lab/MIC-642.md |
 | MIC-641 | bigMike | done | 2026-11-28 | Voice: search and read any bigMike chat (e.g. this morning's recipe) | bigmike/lab/MIC-641.md |
 | MIC-640 | bigMike | done | 2026-11-28 | Recent chats dropdown in every application that embeds the bigMike chat (Mail and Second Brain inclu… | bigmike/lab/MIC-640.md |
@@ -14,13 +14,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-636 | bigMike | done | 2026-11-28 | Voice tools: questions, media library (Radarr/Sonarr/Lidarr), notes | bigmike/lab/MIC-636.md |
 | MIC-635 | bigMike | done | 2026-11-28 | Voice: save conversations in a new 'home-assistant' project | bigmike/lab/MIC-635.md |
 | MIC-634 | bigMike | done | 2026-11-28 | Voice endpoint: secure entry point for Home Assistant prompts | bigmike/lab/MIC-634.md |
-| MIC-629 | bigMike | todo | 2026-11-28 | bigMike Hub 6/8: Hub directives to the Lab's agents — ask for development work from the Hub; Lab sta… | bigmike/lab/MIC-629.md |
-| MIC-628 | bigMike | todo | 2026-11-28 | bigMike Hub 5/8: approvals and multi-step jobs — agents prepare the work, nothing irreversible leave… | bigmike/lab/MIC-628.md |
-| MIC-627 | bigMike | todo | 2026-11-28 | bigMike Hub 4/8: heartbeat and monitors — each specialist watches its own data and speaks only when… | bigmike/lab/MIC-627.md |
+| MIC-629 | bigMike | done | 2026-11-28 | bigMike Hub 6/8: Hub directives to the Lab's agents — ask for development work from the Hub; Lab sta… | bigmike/lab/MIC-629.md |
+| MIC-628 | bigMike | done | 2026-11-28 | bigMike Hub 5/8: approvals and multi-step jobs — agents prepare the work, nothing irreversible leave… | bigmike/lab/MIC-628.md |
+| MIC-627 | bigMike | done | 2026-11-28 | bigMike Hub 4/8: heartbeat and monitors — each specialist watches its own data and speaks only when… | bigmike/lab/MIC-627.md |
 | MIC-626 | bigMike | done | 2026-11-28 | bigMike Hub 3/6: runtime tiles and quick capture — 'ricordami di…' becomes a tile with urgency and a… | bigmike/lab/MIC-626.md |
-| MIC-625 | bigMike | done | 2026-11-28 | bigMike Hub 2/8: conversations with the agents — a messaging-style Hub where the owner talks to Chie… | bigmike/lab/MIC-625.md |
+| MIC-625 | bigMike | todo | 2026-11-29 | bigMike Hub 2/8: conversations with the agents — a messaging-style Hub where the owner talks to Chie… | bigmike/lab/MIC-625.md |
 | MIC-624 | bigMike | done | 2026-11-28 | bigMike Hub 1/6: Hub / Chat / Lab switcher with Hub as the landing page | bigmike/lab/MIC-624.md |
-| MIC-623 | bigMike | todo | 2026-11-28 | bigMike Hub: three surfaces (Hub, Chat, Lab) in one place — runtime tiles, reminders, monitors and m… | bigmike/lab/MIC-623.md |
+| MIC-623 | bigMike | todo | 2026-11-29 | bigMike Hub: three surfaces (Hub, Chat, Lab) in one place — runtime tiles, reminders, monitors and m… | bigmike/lab/MIC-623.md |
 | MIC-622 | mail | done | 2026-11-28 | bigMail 4/4: quick action buttons on mail rows | bigmike/lab/no-project/MIC-622.md |
 | MIC-621 | mail | done | 2026-11-28 | bigMail 3/4: dashboard landing page with widgets | bigmike/lab/no-project/MIC-621.md |
 | MIC-620 | mail | done | 2026-11-28 | bigMail 2/4: compact Gmail-style Inbox list | bigmike/lab/no-project/MIC-620.md |
