@@ -9,7 +9,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-659 | bigMike | todo | 2026-11-29 | Hub: mini dashboard above the agent list — to-dos, deadlines, calendar and what is missing, always i… | bigmike/lab/MIC-659.md |
 | MIC-658 | bigMike | todo | 2026-11-29 | New Lab agent Krusty: leisure, events, flights and travel research, wired to the Hub | bigmike/lab/MIC-658.md |
 | MIC-657 | bigMike | todo | 2026-11-29 | Hub / Chat / Lab switcher as a big top mega-tab bar | bigmike/lab/MIC-657.md |
-| MIC-656 | bigMike | todo | 2026-11-29 | Remove the dashboard cards from the Chat home | bigmike/lab/MIC-656.md |
+| MIC-656 | bigMike | in_review | 2026-11-29 | Remove the dashboard cards from the Chat home | bigmike/lab/MIC-656.md |
 | MIC-655 | bigMike | todo | 2026-11-29 | Agents read the to-do list in their loop and proactively propose items from your mail | bigmike/lab/MIC-655.md |
 | MIC-654 | bigMike | in_review | 2026-11-29 | Central to-do list for the whole of bigMike (Hub, Chat, Lab, Mail): store, API and Hub screen | bigmike/lab/MIC-654.md |
 | MIC-653 | mail | done | 2026-11-29 | Ask bigMike panel: restyle the engine picker like the dark theme and keep it inside the column | bigmike/lab/no-project/MIC-653.md |
