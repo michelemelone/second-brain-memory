@@ -4,7 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-698 | bigMike | todo | 2026-11-29 | Weekly improvement loop: the portal's lessons, best practices and process are revised every week fro… | bigmike/lab/MIC-698.md |
+| MIC-699 | bigMike | todo | 2026-11-29 | Seed the rules register from the whole history: every owner decision and every past incident becomes… | bigmike/lab/MIC-699.md |
+| MIC-698 | bigMike | todo | 2026-11-29 | Weekly improvement loop: the portal improves itself every week from all its usage and its own rules,… | bigmike/lab/MIC-698.md |
 | MIC-697 | bigMike | todo | 2026-11-29 | Lab: NEEDS INPUT only for what only the owner can do, and a waiting question never holds the rest of… | bigmike/lab/MIC-697.md |
 | MIC-696 | bigMike | todo | 2026-11-29 | One rule set for Hub, chat and Lab: every agent runs with the current rules, and a check proves it | bigmike/lab/MIC-696.md |
 | MIC-695 | bigMike | todo | 2026-11-29 | Lab: a lessons register for the whole portal - every error and every owner decision becomes a dated… | bigmike/lab/MIC-695.md |
@@ -16,10 +17,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-689 | bigMike | done | 2026-11-29 | Register Home Assistant and Media center in the warehouse (developer work, not the owner's) | bigmike/lab/MIC-689.md |
 | MIC-688 | bigMike | done | 2026-11-29 | Image preview viewer: open images large, not in a small box | bigmike/lab/MIC-688.md |
 | MIC-687 | mail | todo | 2026-11-29 | bigMail: use bigMike's current Home icon (BotMark) in the header, tab, app icons and manifest, repla… | bigmike/lab/no-project/MIC-687.md |
-| MIC-686 | mail | in_progress | 2026-11-29 | bigMail: sender logo next to the name (fetched and cached by the server) and a contacts register | bigmike/lab/no-project/MIC-686.md |
+| MIC-686 | mail | todo | 2026-11-29 | bigMail: sender logo next to the name (fetched and cached by the server) and a contacts register | bigmike/lab/no-project/MIC-686.md |
 | MIC-685 | mail | done | 2026-11-29 | bigMail: unread vs read mails clearly different in dark and light theme (brighter row, bar, dot, mea… | bigmike/lab/no-project/MIC-685.md |
 | MIC-684 | mail | todo | 2026-11-29 | bigMail: executor 'mark newsletters, promotions and notices as read' for the 'Clear the unread inbox… | bigmike/lab/no-project/MIC-684.md |
-| MIC-683 | bigMike | todo | 2026-11-29 | To-dos: 'Accept & do it' - an agent executes an accepted to-do with progress, report and undo | bigmike/lab/MIC-683.md |
+| MIC-683 | bigMike | in_progress | 2026-11-29 | To-dos: 'Accept & do it' - an agent executes an accepted to-do with progress, report and undo | bigmike/lab/MIC-683.md |
 | MIC-682 | mail | done | 2026-11-29 | bigMail: Gmail-style advanced search (panel + missing operators: exclude, size, date within, folder,… | bigmike/lab/no-project/MIC-682.md |
 | MIC-681 | bigMike | done | 2026-11-29 | Planner: 'Open the source' of mail to-dos opens the wrong Gmail account (link has no authuser) | bigmike/lab/MIC-681.md |
 | MIC-680 | mail | done | 2026-11-29 | bigMail: trashing suggested groups fails above 5,000 mails (selection capped at 5,000, confirm misma… | bigmike/lab/no-project/MIC-680.md |
