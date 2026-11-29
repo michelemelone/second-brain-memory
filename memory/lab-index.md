@@ -13,7 +13,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-655 | bigMike | todo | 2026-11-29 | Agents read the to-do list in their loop and proactively propose items from your mail | bigmike/lab/MIC-655.md |
 | MIC-654 | bigMike | in_review | 2026-11-29 | Central to-do list for the whole of bigMike (Hub, Chat, Lab, Mail): store, API and Hub screen | bigmike/lab/MIC-654.md |
 | MIC-653 | mail | done | 2026-11-29 | Ask bigMike panel: restyle the engine picker like the dark theme and keep it inside the column | bigmike/lab/no-project/MIC-653.md |
-| MIC-652 | mail | todo | 2026-11-29 | Mail: extracted actions are added to the central to-do list | bigmike/lab/no-project/MIC-652.md |
+| MIC-652 | mail | done | 2026-11-29 | Mail: extracted actions are added to the central to-do list | bigmike/lab/no-project/MIC-652.md |
 | MIC-651 | mail | done | 2026-11-29 | AI side panel: spinners, Draft Reply and formatted output | bigmike/lab/no-project/MIC-651.md |
 | MIC-650 | mail | done | 2026-11-29 | Reply panel: Send directly from bigMail, next to Create Draft in Gmail | bigmike/lab/no-project/MIC-650.md |
 | MIC-649 | mail | done | 2026-11-29 | Reply, Reply all and Forward: editable To, Cc and Bcc like a normal mail client | bigmike/lab/no-project/MIC-649.md |
