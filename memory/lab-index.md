@@ -4,19 +4,23 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-665 | bigMike | in_review | 2026-11-29 | Planner: separate full-screen page (Any.do style) with every to-do, deadline and agent proposal for… | bigmike/lab/MIC-665.md |
+| MIC-669 | mail | todo | 2026-11-29 | bigMail: fast mail search for the chat (full-text index + ready-made search and count tools) instead… | bigmike/lab/no-project/MIC-669.md |
+| MIC-668 | mail | todo | 2026-11-29 | bigMail AI panel: bigger, resizable text boxes and a clear difference between Search in Natural Lang… | bigmike/lab/no-project/MIC-668.md |
+| MIC-667 | mail | todo | 2026-11-29 | bigMail Senders: the 'Move suggested mail to the Trash' window lists every group with a checklist, l… | bigmike/lab/no-project/MIC-667.md |
+| MIC-666 | bigMike | done | 2026-11-29 | Agent profile cards: one shared definition per agent (Lab + Hub) so every agent knows its colleagues | bigmike/lab/MIC-666.md |
+| MIC-665 | bigMike | done | 2026-11-29 | Planner: separate full-screen page (Any.do style) with every to-do, deadline and agent proposal for… | bigmike/lab/MIC-665.md |
 | MIC-664 | mail | todo | 2026-11-29 | bigMail Ask bigMike panel: remove the top-right model picker, show the engine in use, app-mode picke… | bigmike/lab/no-project/MIC-664.md |
-| MIC-663 | mail | todo | 2026-11-29 | bigMail counters must match Gmail: Inbox/Unread count conversations, Drafts only real drafts | bigmike/lab/no-project/MIC-663.md |
-| MIC-661 | bigMike | todo | 2026-11-29 | Roaming auditors: developer and tester agents that walk every application, check numbers and data, a… | bigmike/lab/MIC-661.md |
-| MIC-660 | bigMike | in_review | 2026-11-29 | App owners: every Lab agent is responsible for its applications and proactively reports what is wron… | bigmike/lab/MIC-660.md |
-| MIC-659 | bigMike | in_review | 2026-11-29 | Hub: mini dashboard above the agent list — to-dos, deadlines, calendar and what is missing, always i… | bigmike/lab/MIC-659.md |
+| MIC-663 | mail | done | 2026-11-29 | bigMail counters must match Gmail: Inbox/Unread count conversations, Drafts only real drafts | bigmike/lab/no-project/MIC-663.md |
+| MIC-661 | bigMike | in_review | 2026-11-29 | Roaming auditors: developer and tester agents that walk every application, check numbers and data, a… | bigmike/lab/MIC-661.md |
+| MIC-660 | bigMike | done | 2026-11-29 | App owners: every Lab agent is responsible for its applications and proactively reports what is wron… | bigmike/lab/MIC-660.md |
+| MIC-659 | bigMike | done | 2026-11-29 | Hub: mini dashboard above the agent list — to-dos, deadlines, calendar and what is missing, always i… | bigmike/lab/MIC-659.md |
 | MIC-658 | bigMike | done | 2026-11-29 | New Lab agent Krusty: leisure, events, flights and travel research, wired to the Hub | bigmike/lab/MIC-658.md |
-| MIC-657 | bigMike | todo | 2026-11-29 | Hub / Chat / Lab switcher as a big top mega-tab bar | bigmike/lab/MIC-657.md |
+| MIC-657 | bigMike | done | 2026-11-29 | Hub / Chat / Lab switcher as a big top mega-tab bar | bigmike/lab/MIC-657.md |
 | MIC-656 | bigMike | done | 2026-11-29 | Remove the dashboard cards from the Chat home | bigmike/lab/MIC-656.md |
-| MIC-655 | bigMike | in_review | 2026-11-29 | Agents read the to-do list in their loop and proactively propose items from your mail | bigmike/lab/MIC-655.md |
+| MIC-655 | bigMike | done | 2026-11-29 | Agents read the to-do list in their loop and proactively propose items from your mail | bigmike/lab/MIC-655.md |
 | MIC-654 | bigMike | done | 2026-11-29 | Central to-do list for the whole of bigMike (Hub, Chat, Lab, Mail): store, API and Hub screen | bigmike/lab/MIC-654.md |
 | MIC-653 | mail | done | 2026-11-29 | Ask bigMike panel: restyle the engine picker like the dark theme and keep it inside the column | bigmike/lab/no-project/MIC-653.md |
-| MIC-652 | mail | in_review | 2026-11-29 | Mail: extracted actions are added to the central to-do list | bigmike/lab/no-project/MIC-652.md |
+| MIC-652 | mail | done | 2026-11-29 | Mail: extracted actions are added to the central to-do list | bigmike/lab/no-project/MIC-652.md |
 | MIC-651 | mail | done | 2026-11-29 | AI side panel: spinners, Draft Reply and formatted output | bigmike/lab/no-project/MIC-651.md |
 | MIC-650 | mail | done | 2026-11-29 | Reply panel: Send directly from bigMail, next to Create Draft in Gmail | bigmike/lab/no-project/MIC-650.md |
 | MIC-649 | mail | done | 2026-11-29 | Reply, Reply all and Forward: editable To, Cc and Bcc like a normal mail client | bigmike/lab/no-project/MIC-649.md |
@@ -24,7 +28,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-647 | bigMike | done | 2026-11-29 | Lab: a finished run is closed as done only when its report really delivers; fix the 'tasks in progre… | bigmike/lab/MIC-647.md |
 | MIC-646 | bigMike | done | 2026-11-29 | Raise the ZIP upload limit from 300 to 1000 files | bigmike/lab/MIC-646.md |
 | MIC-645 | bigMike | done | 2026-11-29 | Rename every Lab agent to its Simpsons character everywhere (no aliases) and add an image slot for t… | bigmike/lab/MIC-645.md |
-| MIC-644 | bigMike | in_review | 2026-11-29 | bigMike Hub 8/8: directives and group threads — 'organise my December' goes to Chief of Staff and th… | bigmike/lab/MIC-644.md |
+| MIC-644 | bigMike | done | 2026-11-29 | bigMike Hub 8/8: directives and group threads — 'organise my December' goes to Chief of Staff and th… | bigmike/lab/MIC-644.md |
 | MIC-643 | bigMike | done | 2026-11-29 | bigMike Hub 7/8: specialist agents of the Hub — Chief of Staff, Trainer, Mail, Finance — with their… | bigmike/lab/MIC-643.md |
 | MIC-642 | bigMike | done | 2026-11-28 | Model picker: application mode without default and fallback section (chat keeps the full picker) | bigmike/lab/MIC-642.md |
 | MIC-641 | bigMike | done | 2026-11-28 | Voice: search and read any bigMike chat (e.g. this morning's recipe) | bigmike/lab/MIC-641.md |
@@ -40,7 +44,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-626 | bigMike | done | 2026-11-28 | bigMike Hub 3/6: runtime tiles and quick capture — 'ricordami di…' becomes a tile with urgency and a… | bigmike/lab/MIC-626.md |
 | MIC-625 | bigMike | done | 2026-11-29 | bigMike Hub 2/8: conversations with the agents — a messaging-style Hub where the owner talks to Chie… | bigmike/lab/MIC-625.md |
 | MIC-624 | bigMike | done | 2026-11-28 | bigMike Hub 1/6: Hub / Chat / Lab switcher with Hub as the landing page | bigmike/lab/MIC-624.md |
-| MIC-623 | bigMike | in_review | 2026-11-29 | bigMike Hub: three surfaces (Hub, Chat, Lab) in one place — runtime tiles, reminders, monitors and m… | bigmike/lab/MIC-623.md |
+| MIC-623 | bigMike | done | 2026-11-29 | bigMike Hub: three surfaces (Hub, Chat, Lab) in one place — runtime tiles, reminders, monitors and m… | bigmike/lab/MIC-623.md |
 | MIC-622 | mail | done | 2026-11-28 | bigMail 4/4: quick action buttons on mail rows | bigmike/lab/no-project/MIC-622.md |
 | MIC-621 | mail | done | 2026-11-28 | bigMail 3/4: dashboard landing page with widgets | bigmike/lab/no-project/MIC-621.md |
 | MIC-620 | mail | done | 2026-11-28 | bigMail 2/4: compact Gmail-style Inbox list | bigmike/lab/no-project/MIC-620.md |
