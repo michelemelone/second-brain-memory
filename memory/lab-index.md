@@ -4,14 +4,14 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-679 | bigMike | todo | 2026-11-29 | Hub: the Chief of Staff conversation is only the chat — remove the five boxes from the feed | bigmike/lab/MIC-679.md |
-| MIC-678 | bigMike | todo | 2026-11-29 | Hub: the message box of every conversation must be the same size as bigMike's own chat composer | bigmike/lab/MIC-678.md |
-| MIC-677 | bigMike | todo | 2026-11-29 | New Lab agent Kent Brockman: Translator & Work Assistant (English business writing, rewriting and tr… | bigmike/lab/MIC-677.md |
+| MIC-679 | bigMike | done | 2026-11-29 | Hub: the Chief of Staff conversation is only the chat — remove the five boxes from the feed | bigmike/lab/MIC-679.md |
+| MIC-678 | bigMike | done | 2026-11-29 | Hub: the message box of every conversation must be the same size as bigMike's own chat composer | bigmike/lab/MIC-678.md |
+| MIC-677 | bigMike | in_review | 2026-11-29 | New Lab agent Kent Brockman: Translator & Work Assistant (English business writing, rewriting and tr… | bigmike/lab/MIC-677.md |
 | MIC-676 | bigMike | todo | 2026-11-29 | Test every agent: configuration with its applications, and that the agents really talk to each other | bigmike/lab/MIC-676.md |
 | MIC-675 | bigMike | done | 2026-11-29 | Per-application audit definitions: every app has its own visible, editable checks, each declaring wh… | bigmike/lab/MIC-675.md |
 | MIC-674 | bigMike | done | 2026-11-29 | Applications screen: say which button produced the result, list the findings, explain errors | bigmike/lab/MIC-674.md |
 | MIC-673 | bigMike | done | 2026-11-29 | Planner: one list per app, side lists filter agent proposals, agent icon and name on every row, corr… | bigmike/lab/MIC-673.md |
-| MIC-672 | bigMike | todo | 2026-11-29 | Hub chrome: ONE Planner control at the top right (icon only) and no scheduler (Routines) in the Lab | bigmike/lab/MIC-672.md |
+| MIC-672 | bigMike | in_review | 2026-11-29 | Hub chrome: ONE Planner control at the top right (icon only) and no scheduler (Routines) in the Lab | bigmike/lab/MIC-672.md |
 | MIC-671 | bigMike | done | 2026-11-29 | App-owner checks read the right data: meals from the Health portal, not the empty Kitchen log; quiet… | bigmike/lab/MIC-671.md |
 | MIC-670 | bigMike | done | 2026-11-29 | To-do proposals from mail close themselves when the follow-up mail arrives (parcel collected, delive… | bigmike/lab/MIC-670.md |
 | MIC-669 | mail | done | 2026-11-29 | bigMail: fast mail search for the chat (full-text index + ready-made search and count tools) instead… | bigmike/lab/no-project/MIC-669.md |
