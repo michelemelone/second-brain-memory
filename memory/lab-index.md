@@ -18,9 +18,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-650 | mail | done | 2026-11-29 | Reply panel: Send directly from bigMail, next to Create Draft in Gmail | bigmike/lab/no-project/MIC-650.md |
 | MIC-649 | mail | done | 2026-11-29 | Reply, Reply all and Forward: editable To, Cc and Bcc like a normal mail client | bigmike/lab/no-project/MIC-649.md |
 | MIC-648 | mail | done | 2026-11-29 | Remove the daily Trash cap | bigmike/lab/no-project/MIC-648.md |
-| MIC-647 | bigMike | todo | 2026-11-29 | Lab: a finished run is closed as done only when its report really delivers; fix the 'tasks in progre… | bigmike/lab/MIC-647.md |
+| MIC-647 | bigMike | done | 2026-11-29 | Lab: a finished run is closed as done only when its report really delivers; fix the 'tasks in progre… | bigmike/lab/MIC-647.md |
 | MIC-646 | bigMike | done | 2026-11-29 | Raise the ZIP upload limit from 300 to 1000 files | bigmike/lab/MIC-646.md |
-| MIC-645 | bigMike | todo | 2026-11-29 | Rename every Lab agent to its Simpsons character everywhere (no aliases) and add an image slot for t… | bigmike/lab/MIC-645.md |
+| MIC-645 | bigMike | done | 2026-11-29 | Rename every Lab agent to its Simpsons character everywhere (no aliases) and add an image slot for t… | bigmike/lab/MIC-645.md |
 | MIC-644 | bigMike | done | 2026-11-29 | bigMike Hub 8/8: directives and group threads — 'organise my December' goes to Chief of Staff and th… | bigmike/lab/MIC-644.md |
 | MIC-643 | bigMike | done | 2026-11-29 | bigMike Hub 7/8: specialist agents of the Hub — Chief of Staff, Trainer, Mail, Finance — with their… | bigmike/lab/MIC-643.md |
 | MIC-642 | bigMike | done | 2026-11-28 | Model picker: application mode without default and fallback section (chat keeps the full picker) | bigmike/lab/MIC-642.md |
