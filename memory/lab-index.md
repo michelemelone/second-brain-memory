@@ -4,25 +4,26 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-690 | bigMike | in_review | 2026-11-29 | Lab flow: ask the owner only to test; wait for restart by itself; replace 'Possible stall' with the… | bigmike/lab/MIC-690.md |
-| MIC-689 | bigMike | in_review | 2026-11-29 | Register Home Assistant and Media center in the warehouse (developer work, not the owner's) | bigmike/lab/MIC-689.md |
+| MIC-691 | mail | done | 2026-11-29 | bigMail: trashing a big selection reports 'network error' although it worked (answer before the re-s… | bigmike/lab/no-project/MIC-691.md |
+| MIC-690 | bigMike | done | 2026-11-29 | Lab flow: ask the owner only to test; wait for restart by itself; replace 'Possible stall' with the… | bigmike/lab/MIC-690.md |
+| MIC-689 | bigMike | done | 2026-11-29 | Register Home Assistant and Media center in the warehouse (developer work, not the owner's) | bigmike/lab/MIC-689.md |
 | MIC-688 | bigMike | done | 2026-11-29 | Image preview viewer: open images large, not in a small box | bigmike/lab/MIC-688.md |
 | MIC-687 | mail | todo | 2026-11-29 | bigMail: use bigMike's current Home icon (BotMark) in the header, tab, app icons and manifest, repla… | bigmike/lab/no-project/MIC-687.md |
 | MIC-686 | mail | todo | 2026-11-29 | bigMail: sender logo next to the name (fetched and cached by the server) and a contacts register | bigmike/lab/no-project/MIC-686.md |
 | MIC-685 | mail | todo | 2026-11-29 | bigMail: unread vs read mails clearly different in dark and light theme (brighter row, bar, dot, mea… | bigmike/lab/no-project/MIC-685.md |
 | MIC-684 | mail | todo | 2026-11-29 | bigMail: executor 'mark newsletters, promotions and notices as read' for the 'Clear the unread inbox… | bigmike/lab/no-project/MIC-684.md |
 | MIC-683 | bigMike | todo | 2026-11-29 | To-dos: 'Accept & do it' - an agent executes an accepted to-do with progress, report and undo | bigmike/lab/MIC-683.md |
-| MIC-682 | mail | in_review | 2026-11-29 | bigMail: Gmail-style advanced search (panel + missing operators: exclude, size, date within, folder,… | bigmike/lab/no-project/MIC-682.md |
+| MIC-682 | mail | done | 2026-11-29 | bigMail: Gmail-style advanced search (panel + missing operators: exclude, size, date within, folder,… | bigmike/lab/no-project/MIC-682.md |
 | MIC-681 | bigMike | done | 2026-11-29 | Planner: 'Open the source' of mail to-dos opens the wrong Gmail account (link has no authuser) | bigmike/lab/MIC-681.md |
 | MIC-680 | mail | done | 2026-11-29 | bigMail: trashing suggested groups fails above 5,000 mails (selection capped at 5,000, confirm misma… | bigmike/lab/no-project/MIC-680.md |
 | MIC-679 | bigMike | done | 2026-11-29 | Hub: the Chief of Staff conversation is only the chat — remove the five boxes from the feed | bigmike/lab/MIC-679.md |
 | MIC-678 | bigMike | done | 2026-11-29 | Hub: the message box of every conversation must be the same size as bigMike's own chat composer | bigmike/lab/MIC-678.md |
 | MIC-677 | bigMike | done | 2026-11-29 | New Lab agent Kent Brockman: Translator & Work Assistant (English business writing, rewriting and tr… | bigmike/lab/MIC-677.md |
-| MIC-676 | bigMike | todo | 2026-11-29 | Test every agent: configuration with its applications, and that the agents really talk to each other | bigmike/lab/MIC-676.md |
+| MIC-676 | bigMike | in_progress | 2026-11-29 | Test every agent: configuration with its applications, and that the agents really talk to each other | bigmike/lab/MIC-676.md |
 | MIC-675 | bigMike | done | 2026-11-29 | Per-application audit definitions: every app has its own visible, editable checks, each declaring wh… | bigmike/lab/MIC-675.md |
 | MIC-674 | bigMike | done | 2026-11-29 | Applications screen: say which button produced the result, list the findings, explain errors | bigmike/lab/MIC-674.md |
 | MIC-673 | bigMike | done | 2026-11-29 | Planner: one list per app, side lists filter agent proposals, agent icon and name on every row, corr… | bigmike/lab/MIC-673.md |
-| MIC-672 | bigMike | in_review | 2026-11-29 | Hub chrome: ONE Planner control at the top right (icon only) and no scheduler (Routines) in the Lab | bigmike/lab/MIC-672.md |
+| MIC-672 | bigMike | done | 2026-11-29 | Hub chrome: ONE Planner control at the top right (icon only) and no scheduler (Routines) in the Lab | bigmike/lab/MIC-672.md |
 | MIC-671 | bigMike | done | 2026-11-29 | App-owner checks read the right data: meals from the Health portal, not the empty Kitchen log; quiet… | bigmike/lab/MIC-671.md |
 | MIC-670 | bigMike | done | 2026-11-29 | To-do proposals from mail close themselves when the follow-up mail arrives (parcel collected, delive… | bigmike/lab/MIC-670.md |
 | MIC-669 | mail | done | 2026-11-29 | bigMail: fast mail search for the chat (full-text index + ready-made search and count tools) instead… | bigmike/lab/no-project/MIC-669.md |
@@ -49,7 +50,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-647 | bigMike | done | 2026-11-29 | Lab: a finished run is closed as done only when its report really delivers; fix the 'tasks in progre… | bigmike/lab/MIC-647.md |
 | MIC-646 | bigMike | done | 2026-11-29 | Raise the ZIP upload limit from 300 to 1000 files | bigmike/lab/MIC-646.md |
 | MIC-645 | bigMike | done | 2026-11-29 | Rename every Lab agent to its Simpsons character everywhere (no aliases) and add an image slot for t… | bigmike/lab/MIC-645.md |
-| MIC-644 | bigMike | in_review | 2026-11-29 | bigMike Hub 8/8: directives and group threads — 'organise my December' goes to Chief of Staff and th… | bigmike/lab/MIC-644.md |
+| MIC-644 | bigMike | done | 2026-11-29 | bigMike Hub 8/8: directives and group threads — 'organise my December' goes to Chief of Staff and th… | bigmike/lab/MIC-644.md |
 | MIC-643 | bigMike | done | 2026-11-29 | bigMike Hub 7/8: specialist agents of the Hub — Chief of Staff, Trainer, Mail, Finance — with their… | bigmike/lab/MIC-643.md |
 | MIC-642 | bigMike | done | 2026-11-28 | Model picker: application mode without default and fallback section (chat keeps the full picker) | bigmike/lab/MIC-642.md |
 | MIC-641 | bigMike | done | 2026-11-28 | Voice: search and read any bigMike chat (e.g. this morning's recipe) | bigmike/lab/MIC-641.md |
@@ -65,7 +66,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-626 | bigMike | done | 2026-11-28 | bigMike Hub 3/6: runtime tiles and quick capture — 'ricordami di…' becomes a tile with urgency and a… | bigmike/lab/MIC-626.md |
 | MIC-625 | bigMike | done | 2026-11-29 | bigMike Hub 2/8: conversations with the agents — a messaging-style Hub where the owner talks to Chie… | bigmike/lab/MIC-625.md |
 | MIC-624 | bigMike | done | 2026-11-28 | bigMike Hub 1/6: Hub / Chat / Lab switcher with Hub as the landing page | bigmike/lab/MIC-624.md |
-| MIC-623 | bigMike | in_review | 2026-11-29 | bigMike Hub: three surfaces (Hub, Chat, Lab) in one place — runtime tiles, reminders, monitors and m… | bigmike/lab/MIC-623.md |
+| MIC-623 | bigMike | done | 2026-11-29 | bigMike Hub: three surfaces (Hub, Chat, Lab) in one place — runtime tiles, reminders, monitors and m… | bigmike/lab/MIC-623.md |
 | MIC-622 | mail | done | 2026-11-28 | bigMail 4/4: quick action buttons on mail rows | bigmike/lab/no-project/MIC-622.md |
 | MIC-621 | mail | done | 2026-11-28 | bigMail 3/4: dashboard landing page with widgets | bigmike/lab/no-project/MIC-621.md |
 | MIC-620 | mail | done | 2026-11-28 | bigMail 2/4: compact Gmail-style Inbox list | bigmike/lab/no-project/MIC-620.md |
