@@ -4,8 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-689 | bigMike | todo | 2026-11-29 | Register Home Assistant and Media center in the warehouse (developer work, not the owner's) | bigmike/lab/MIC-689.md |
-| MIC-688 | bigMike | in_review | 2026-11-29 | Image preview viewer: open images large, not in a small box | bigmike/lab/MIC-688.md |
+| MIC-690 | bigMike | todo | 2026-11-29 | Lab flow: ask the owner only to test; wait for restart by itself; replace 'Possible stall' with the… | bigmike/lab/MIC-690.md |
+| MIC-689 | bigMike | in_review | 2026-11-29 | Register Home Assistant and Media center in the warehouse (developer work, not the owner's) | bigmike/lab/MIC-689.md |
+| MIC-688 | bigMike | todo | 2026-11-29 | Image preview viewer: open images large, not in a small box | bigmike/lab/MIC-688.md |
 | MIC-687 | mail | todo | 2026-11-29 | bigMail: use bigMike's current Home icon (BotMark) in the header, tab, app icons and manifest, repla… | bigmike/lab/no-project/MIC-687.md |
 | MIC-686 | mail | todo | 2026-11-29 | bigMail: sender logo next to the name (fetched and cached by the server) and a contacts register | bigmike/lab/no-project/MIC-686.md |
 | MIC-685 | mail | todo | 2026-11-29 | bigMail: unread vs read mails clearly different in dark and light theme (brighter row, bar, dot, mea… | bigmike/lab/no-project/MIC-685.md |
@@ -48,8 +49,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-647 | bigMike | done | 2026-11-29 | Lab: a finished run is closed as done only when its report really delivers; fix the 'tasks in progre… | bigmike/lab/MIC-647.md |
 | MIC-646 | bigMike | done | 2026-11-29 | Raise the ZIP upload limit from 300 to 1000 files | bigmike/lab/MIC-646.md |
 | MIC-645 | bigMike | done | 2026-11-29 | Rename every Lab agent to its Simpsons character everywhere (no aliases) and add an image slot for t… | bigmike/lab/MIC-645.md |
-| MIC-644 | bigMike | todo | 2026-11-29 | bigMike Hub 8/8: directives and group threads — 'organise my December' goes to Chief of Staff and th… | bigmike/lab/MIC-644.md |
-| MIC-643 | bigMike | in_review | 2026-11-29 | bigMike Hub 7/8: specialist agents of the Hub — Chief of Staff, Trainer, Mail, Finance — with their… | bigmike/lab/MIC-643.md |
+| MIC-644 | bigMike | in_review | 2026-11-29 | bigMike Hub 8/8: directives and group threads — 'organise my December' goes to Chief of Staff and th… | bigmike/lab/MIC-644.md |
+| MIC-643 | bigMike | done | 2026-11-29 | bigMike Hub 7/8: specialist agents of the Hub — Chief of Staff, Trainer, Mail, Finance — with their… | bigmike/lab/MIC-643.md |
 | MIC-642 | bigMike | done | 2026-11-28 | Model picker: application mode without default and fallback section (chat keeps the full picker) | bigmike/lab/MIC-642.md |
 | MIC-641 | bigMike | done | 2026-11-28 | Voice: search and read any bigMike chat (e.g. this morning's recipe) | bigmike/lab/MIC-641.md |
 | MIC-640 | bigMike | done | 2026-11-28 | Recent chats dropdown in every application that embeds the bigMike chat (Mail and Second Brain inclu… | bigmike/lab/MIC-640.md |
