@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-679 | bigMike | done | 2026-11-29 | Hub: the Chief of Staff conversation is only the chat — remove the five boxes from the feed | bigmike/lab/MIC-679.md |
 | MIC-678 | bigMike | done | 2026-11-29 | Hub: the message box of every conversation must be the same size as bigMike's own chat composer | bigmike/lab/MIC-678.md |
-| MIC-677 | bigMike | in_review | 2026-11-29 | New Lab agent Kent Brockman: Translator & Work Assistant (English business writing, rewriting and tr… | bigmike/lab/MIC-677.md |
+| MIC-677 | bigMike | done | 2026-11-29 | New Lab agent Kent Brockman: Translator & Work Assistant (English business writing, rewriting and tr… | bigmike/lab/MIC-677.md |
 | MIC-676 | bigMike | todo | 2026-11-29 | Test every agent: configuration with its applications, and that the agents really talk to each other | bigmike/lab/MIC-676.md |
 | MIC-675 | bigMike | done | 2026-11-29 | Per-application audit definitions: every app has its own visible, editable checks, each declaring wh… | bigmike/lab/MIC-675.md |
 | MIC-674 | bigMike | done | 2026-11-29 | Applications screen: say which button produced the result, list the findings, explain errors | bigmike/lab/MIC-674.md |
