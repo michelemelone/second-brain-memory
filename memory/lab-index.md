@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-675 | bigMike | in_progress | 2026-11-29 | Per-application audit definitions: every app has its own visible, editable checks, each declaring wh… | bigmike/lab/MIC-675.md |
+| MIC-675 | bigMike | in_review | 2026-11-29 | Per-application audit definitions: every app has its own visible, editable checks, each declaring wh… | bigmike/lab/MIC-675.md |
 | MIC-674 | bigMike | done | 2026-11-29 | Applications screen: say which button produced the result, list the findings, explain errors | bigmike/lab/MIC-674.md |
 | MIC-673 | bigMike | done | 2026-11-29 | Planner: one list per app, side lists filter agent proposals, agent icon and name on every row, corr… | bigmike/lab/MIC-673.md |
 | MIC-672 | bigMike | done | 2026-11-29 | Remove the to-do panel from the Hub loop: to-dos and agent proposals live only in the Planner | bigmike/lab/MIC-672.md |
