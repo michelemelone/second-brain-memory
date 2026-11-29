@@ -35,7 +35,7 @@ Gmail sync (Inbox, Spam, Trash), classification, dashboard, clean-up, Trash + Re
 ## Known pitfalls
 - `messages_fts` must stay `content=''` (contentless), or the "index = messages" check is meaningless and `delete-all` a no-op.
 - The app lands on Home, which lists no mail: e2e scripts set `mail-view` in localStorage.
-- The mail repo has NO git remote: commits stay local.
+- The mail repo now has its remote: `origin` = `git@github.com:michelemelone/mail.git` (private, created by the owner 2026-11-29, MIC-685). `main` tracks `origin/main`; the whole history up to `0a9f303` was pushed, so a commit is not done until it is pushed there. SSH from the server is authenticated as `michelemelone`.
 
 ## How to verify and restart
 `npm run build`; `curl 192.168.12.200:4001/api/health`; live: `npm run build` then `bigmike-restart mail`.
