@@ -4,12 +4,15 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-672 | bigMike | todo | 2026-11-29 | Remove the to-do panel from the Hub loop: to-dos and agent proposals live only in the Planner | bigmike/lab/MIC-672.md |
-| MIC-671 | bigMike | todo | 2026-11-29 | App-owner checks read the right data: meals from the Health portal, not the empty Kitchen log; quiet… | bigmike/lab/MIC-671.md |
+| MIC-675 | bigMike | todo | 2026-11-29 | Per-application audit definitions: every app has its own visible, editable checks, each declaring wh… | bigmike/lab/MIC-675.md |
+| MIC-674 | bigMike | todo | 2026-11-29 | Applications screen: say which button produced the result, list the findings, explain errors | bigmike/lab/MIC-674.md |
+| MIC-673 | bigMike | done | 2026-11-29 | Planner: one list per app, side lists filter agent proposals, agent icon and name on every row, corr… | bigmike/lab/MIC-673.md |
+| MIC-672 | bigMike | in_review | 2026-11-29 | Remove the to-do panel from the Hub loop: to-dos and agent proposals live only in the Planner | bigmike/lab/MIC-672.md |
+| MIC-671 | bigMike | in_review | 2026-11-29 | App-owner checks read the right data: meals from the Health portal, not the empty Kitchen log; quiet… | bigmike/lab/MIC-671.md |
 | MIC-670 | bigMike | in_review | 2026-11-29 | To-do proposals from mail close themselves when the follow-up mail arrives (parcel collected, delive… | bigmike/lab/MIC-670.md |
 | MIC-669 | mail | todo | 2026-11-29 | bigMail: fast mail search for the chat (full-text index + ready-made search and count tools) instead… | bigmike/lab/no-project/MIC-669.md |
-| MIC-668 | mail | todo | 2026-11-29 | bigMail AI panel: bigger, resizable text boxes and a clear difference between Search in Natural Lang… | bigmike/lab/no-project/MIC-668.md |
-| MIC-667 | mail | todo | 2026-11-29 | bigMail Senders: the 'Move suggested mail to the Trash' window lists every group with a checklist, l… | bigmike/lab/no-project/MIC-667.md |
+| MIC-668 | mail | in_review | 2026-11-29 | bigMail AI panel: bigger, resizable text boxes and a clear difference between Search in Natural Lang… | bigmike/lab/no-project/MIC-668.md |
+| MIC-667 | mail | in_review | 2026-11-29 | bigMail Senders: the 'Move suggested mail to the Trash' window lists every group with a checklist, l… | bigmike/lab/no-project/MIC-667.md |
 | MIC-666 | bigMike | done | 2026-11-29 | Agent profile cards: one shared definition per agent (Lab + Hub) so every agent knows its colleagues | bigmike/lab/MIC-666.md |
 | MIC-665 | bigMike | done | 2026-11-29 | Planner: separate full-screen page (Any.do style) with every to-do, deadline and agent proposal for… | bigmike/lab/MIC-665.md |
 | MIC-664 | mail | done | 2026-11-29 | bigMail Ask bigMike panel: remove the top-right model picker, show the engine in use, app-mode picke… | bigmike/lab/no-project/MIC-664.md |
