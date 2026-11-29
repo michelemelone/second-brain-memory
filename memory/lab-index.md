@@ -4,11 +4,14 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-665 | bigMike | in_review | 2026-11-29 | Planner: separate full-screen page (Any.do style) with every to-do, deadline and agent proposal for… | bigmike/lab/MIC-665.md |
+| MIC-664 | mail | todo | 2026-11-29 | bigMail Ask bigMike panel: remove the top-right model picker, show the engine in use, app-mode picke… | bigmike/lab/no-project/MIC-664.md |
+| MIC-663 | mail | todo | 2026-11-29 | bigMail counters must match Gmail: Inbox/Unread count conversations, Drafts only real drafts | bigmike/lab/no-project/MIC-663.md |
 | MIC-661 | bigMike | todo | 2026-11-29 | Roaming auditors: developer and tester agents that walk every application, check numbers and data, a… | bigmike/lab/MIC-661.md |
-| MIC-660 | bigMike | todo | 2026-11-29 | App owners: every Lab agent is responsible for its applications and proactively reports what is wron… | bigmike/lab/MIC-660.md |
-| MIC-659 | bigMike | todo | 2026-11-29 | Hub: mini dashboard above the agent list — to-dos, deadlines, calendar and what is missing, always i… | bigmike/lab/MIC-659.md |
+| MIC-660 | bigMike | in_review | 2026-11-29 | App owners: every Lab agent is responsible for its applications and proactively reports what is wron… | bigmike/lab/MIC-660.md |
+| MIC-659 | bigMike | in_review | 2026-11-29 | Hub: mini dashboard above the agent list — to-dos, deadlines, calendar and what is missing, always i… | bigmike/lab/MIC-659.md |
 | MIC-658 | bigMike | done | 2026-11-29 | New Lab agent Krusty: leisure, events, flights and travel research, wired to the Hub | bigmike/lab/MIC-658.md |
-| MIC-657 | bigMike | done | 2026-11-29 | Hub / Chat / Lab switcher as a big top mega-tab bar | bigmike/lab/MIC-657.md |
+| MIC-657 | bigMike | todo | 2026-11-29 | Hub / Chat / Lab switcher as a big top mega-tab bar | bigmike/lab/MIC-657.md |
 | MIC-656 | bigMike | done | 2026-11-29 | Remove the dashboard cards from the Chat home | bigmike/lab/MIC-656.md |
 | MIC-655 | bigMike | todo | 2026-11-29 | Agents read the to-do list in their loop and proactively propose items from your mail | bigmike/lab/MIC-655.md |
 | MIC-654 | bigMike | done | 2026-11-29 | Central to-do list for the whole of bigMike (Hub, Chat, Lab, Mail): store, API and Hub screen | bigmike/lab/MIC-654.md |
