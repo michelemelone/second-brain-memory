@@ -7,7 +7,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-706 | bigMike | todo | 2026-11-30 | Remove 'Paperclip' from every agent, and split data/ into shared (readable status) and private (secr… | bigmike/lab/MIC-706.md |
 | MIC-705 | personal-finance | needs_input | 2026-11-30 | Finance app: commit and push the restyling and merchant logos left unsaved since 28 November (data C… | bigmike/lab/no-project/MIC-705.md |
 | MIC-704 | bigMike | done | 2026-11-30 | Superintendent Chalmers: a quick live check after every delivery and a sweep that commits, merges an… | bigmike/lab/MIC-704.md |
-| MIC-703 | bigMike | todo | 2026-11-30 | Hub agent panel: show the agent's mapping (applications, data read, files it may write) from the sam… | bigmike/lab/MIC-703.md |
+| MIC-703 | bigMike | done | 2026-11-30 | Hub agent panel: show the agent's mapping (applications, data read, files it may write) from the sam… | bigmike/lab/MIC-703.md |
 | MIC-702 | bigMike | done | 2026-11-30 | Lab > Agents: the access mapping (applications, reads, writes) visible and editable where the agents… | bigmike/lab/MIC-702.md |
 | MIC-701 | bigMike | done | 2026-11-30 | Lab > Agents: show or hide the columns of the agent table | bigmike/lab/MIC-701.md |
 | MIC-700 | bigMike | done | 2026-11-30 | Access by role: every Hub agent writes only its own files (Luigi saves the meal plan and the shoppin… | bigmike/lab/MIC-700.md |
