@@ -8,7 +8,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-715 | Gantry | done | 2026-11-30 | Model picker must hide turned-off engines | gantry/lab/MIC-715.md |
 | MIC-714 | Gantry | done | 2026-11-30 | Gantry: show the models of EVERY provider configured in OpenCode (automatic groups) in Settings → AI… | gantry/lab/MIC-714.md |
 | MIC-713 | bigMike | done | 2026-11-30 | Every log line shows the date and time of the step (Lab live panel, saved run Steps, chat live log) | bigmike/lab/MIC-713.md |
-| MIC-712 | bigMike | in_progress | 2026-11-30 | Decide, don't hang 3/3: every open finding shows its state (fixed, fix in progress, waiting for your… | bigmike/lab/MIC-712.md |
+| MIC-712 | bigMike | done | 2026-11-30 | Decide, don't hang 3/3: every open finding shows its state (fixed, fix in progress, waiting for your… | bigmike/lab/MIC-712.md |
 | MIC-711 | bigMike | done | 2026-11-30 | Decide, don't hang 2/3: one card with Approve / Not now, and Approve creates the Lab task | bigmike/lab/MIC-711.md |
 | MIC-710 | bigMike | done | 2026-11-30 | Decide, don't hang 1/3: every check is a defect or a product choice, and a defect is fixed on the sp… | bigmike/lab/MIC-710.md |
 | MIC-709 | mail | done | 2026-11-30 | bigMail: Gmail-style bulk selection toolbar (select all, page banner, archive/delete/read/unread/sta… | bigmike/lab/no-project/MIC-709.md |
