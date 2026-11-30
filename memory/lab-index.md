@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-721 | bigMike | todo | 2026-11-30 | Mr. Burns: supermarket offers scan and a 'where to shop' tile | bigmike/lab/MIC-721.md |
 | MIC-720 | bigMike | todo | 2026-11-30 | Planner: 'my day' page with training, food, mail, money and due items, each with its source | bigmike/lab/MIC-720.md |
-| MIC-719 | bigMike | todo | 2026-11-30 | Weekly plan by Luigi, Doris, Rainier and Mr. Burns: meals, shopping and max 3 workouts a week, to lo… | bigmike/lab/MIC-719.md |
+| MIC-719 | bigMike | in_progress | 2026-11-30 | Weekly plan by Luigi, Doris, Rainier and Mr. Burns: meals, shopping and max 3 workouts a week, to lo… | bigmike/lab/MIC-719.md |
 | MIC-718 | Gantry | done | 2026-11-30 | Gantry: release access token so the update check reads the private releases and updates become autom… | gantry/lab/MIC-718.md |
 | MIC-717 | Gantry | done | 2026-11-30 | Gantry: release v1.2.2 from origin/main (6fd98e50) and publish the package on GitHub and Codeberg | gantry/lab/MIC-717.md |
 | MIC-716 | bigMike | done | 2026-11-30 | Central picker must hide turned-off engines | bigmike/lab/MIC-716.md |
@@ -53,7 +53,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-675 | bigMike | done | 2026-11-29 | Per-application audit definitions: every app has its own visible, editable checks, each declaring wh… | bigmike/lab/MIC-675.md |
 | MIC-674 | bigMike | done | 2026-11-29 | Applications screen: say which button produced the result, list the findings, explain errors | bigmike/lab/MIC-674.md |
 | MIC-673 | bigMike | done | 2026-11-29 | Planner: one list per app, side lists filter agent proposals, agent icon and name on every row, corr… | bigmike/lab/MIC-673.md |
-| MIC-672 | bigMike | in_progress | 2026-11-30 | Planner: first tab at the far left, opens below the top bar, no No-date list, no scheduler | bigmike/lab/MIC-672.md |
+| MIC-672 | bigMike | done | 2026-11-30 | Planner: first tab at the far left, opens below the top bar, no No-date list, no scheduler | bigmike/lab/MIC-672.md |
 | MIC-671 | bigMike | done | 2026-11-29 | App-owner checks read the right data: meals from the Health portal, not the empty Kitchen log; quiet… | bigmike/lab/MIC-671.md |
 | MIC-670 | bigMike | done | 2026-11-29 | To-do proposals from mail close themselves when the follow-up mail arrives (parcel collected, delive… | bigmike/lab/MIC-670.md |
 | MIC-669 | mail | done | 2026-11-29 | bigMail: fast mail search for the chat (full-text index + ready-made search and count tools) instead… | bigmike/lab/no-project/MIC-669.md |
