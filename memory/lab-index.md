@@ -11,7 +11,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-702 | bigMike | todo | 2026-11-30 | Lab > Agents: the access mapping (applications, reads, writes) visible and editable where the agents… | bigmike/lab/MIC-702.md |
 | MIC-701 | bigMike | todo | 2026-11-30 | Lab > Agents: show or hide the columns of the agent table | bigmike/lab/MIC-701.md |
 | MIC-700 | bigMike | todo | 2026-11-30 | Access by role: every Hub agent writes only its own files (Luigi saves the meal plan and the shoppin… | bigmike/lab/MIC-700.md |
-| MIC-699 | bigMike | todo | 2026-11-30 | Seed the rules register from the whole history: every owner decision and every past incident becomes… | bigmike/lab/MIC-699.md |
+| MIC-699 | bigMike | done | 2026-11-30 | Seed the rules register from the whole history: every owner decision and every past incident becomes… | bigmike/lab/MIC-699.md |
 | MIC-698 | bigMike | todo | 2026-11-29 | Weekly improvement loop: the portal improves itself every week from all its usage and its own rules,… | bigmike/lab/MIC-698.md |
 | MIC-697 | bigMike | in_review | 2026-11-30 | Lab: NEEDS INPUT only for what only the owner can do, and a waiting question never holds the rest of… | bigmike/lab/MIC-697.md |
 | MIC-696 | bigMike | done | 2026-11-30 | One rule set for Hub, chat and Lab: every agent runs with the current rules, and a check proves it | bigmike/lab/MIC-696.md |
