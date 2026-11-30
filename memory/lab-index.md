@@ -7,9 +7,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-713 | bigMike | todo | 2026-11-30 | Every log line shows the date and time of the step (Lab live panel, saved run Steps, chat live log) | bigmike/lab/MIC-713.md |
 | MIC-712 | bigMike | todo | 2026-11-30 | Decide, don't hang 3/3: every open finding shows its state (fixed, fix in progress, waiting for your… | bigmike/lab/MIC-712.md |
 | MIC-711 | bigMike | todo | 2026-11-30 | Decide, don't hang 2/3: one card with Approve / Not now, and Approve creates the Lab task | bigmike/lab/MIC-711.md |
-| MIC-710 | bigMike | todo | 2026-11-30 | Decide, don't hang 1/3: every check is a defect or a product choice, and a defect is fixed on the sp… | bigmike/lab/MIC-710.md |
+| MIC-710 | bigMike | in_progress | 2026-11-30 | Decide, don't hang 1/3: every check is a defect or a product choice, and a defect is fixed on the sp… | bigmike/lab/MIC-710.md |
 | MIC-709 | mail | done | 2026-11-30 | bigMail: Gmail-style bulk selection toolbar (select all, page banner, archive/delete/read/unread/sta… | bigmike/lab/no-project/MIC-709.md |
-| MIC-708 | bigMike | in_progress | 2026-11-30 | Hub group threads: prove the option live, never drop a file, and make the checkbox honest | bigmike/lab/MIC-708.md |
+| MIC-708 | bigMike | done | 2026-11-30 | Hub group threads: prove the option live, never drop a file, and make the checkbox honest | bigmike/lab/MIC-708.md |
 | MIC-707 | bigMike | done | 2026-11-30 | Lab report check: read the verdict, never a bare word inside the criterion, and never park a deliver… | bigmike/lab/MIC-707.md |
 | MIC-706 | bigMike | done | 2026-11-30 | Remove 'Paperclip' from every agent, and split data/ into shared (readable status) and private (secr… | bigmike/lab/MIC-706.md |
 | MIC-705 | personal-finance | done | 2026-11-30 | Finance app: commit and push the restyling and merchant logos left unsaved since 28 November (data C… | bigmike/lab/no-project/MIC-705.md |
@@ -39,7 +39,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-681 | bigMike | done | 2026-11-29 | Planner: 'Open the source' of mail to-dos opens the wrong Gmail account (link has no authuser) | bigmike/lab/MIC-681.md |
 | MIC-680 | mail | done | 2026-11-29 | bigMail: trashing suggested groups fails above 5,000 mails (selection capped at 5,000, confirm misma… | bigmike/lab/no-project/MIC-680.md |
 | MIC-679 | bigMike | done | 2026-11-29 | Hub: the Chief of Staff conversation is only the chat — remove the five boxes from the feed | bigmike/lab/MIC-679.md |
-| MIC-678 | bigMike | todo | 2026-11-30 | Hub: every conversation's message box must be bigMike's Chat box — same size, same round model butto… | bigmike/lab/MIC-678.md |
+| MIC-678 | bigMike | in_review | 2026-11-30 | Hub: every conversation's message box must be bigMike's Chat box — same size, same round model butto… | bigmike/lab/MIC-678.md |
 | MIC-677 | bigMike | done | 2026-11-29 | New Lab agent Kent Brockman: Translator & Work Assistant (English business writing, rewriting and tr… | bigmike/lab/MIC-677.md |
 | MIC-676 | bigMike | done | 2026-11-29 | Test every agent: configuration with its applications, and that the agents really talk to each other | bigmike/lab/MIC-676.md |
 | MIC-675 | bigMike | done | 2026-11-29 | Per-application audit definitions: every app has its own visible, editable checks, each declaring wh… | bigmike/lab/MIC-675.md |
