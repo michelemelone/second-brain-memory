@@ -4,10 +4,14 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-709 | mail | todo | 2026-11-30 | bigMail: Gmail-style bulk selection toolbar (select all, page banner, archive/delete/read/unread/sta… | bigmike/lab/no-project/MIC-709.md |
+| MIC-713 | bigMike | todo | 2026-11-30 | Every log line shows the date and time of the step (Lab live panel, saved run Steps, chat live log) | bigmike/lab/MIC-713.md |
+| MIC-712 | bigMike | todo | 2026-11-30 | Decide, don't hang 3/3: every open finding shows its state (fixed, fix in progress, waiting for your… | bigmike/lab/MIC-712.md |
+| MIC-711 | bigMike | todo | 2026-11-30 | Decide, don't hang 2/3: one card with Approve / Not now, and Approve creates the Lab task | bigmike/lab/MIC-711.md |
+| MIC-710 | bigMike | todo | 2026-11-30 | Decide, don't hang 1/3: every check is a defect or a product choice, and a defect is fixed on the sp… | bigmike/lab/MIC-710.md |
+| MIC-709 | mail | done | 2026-11-30 | bigMail: Gmail-style bulk selection toolbar (select all, page banner, archive/delete/read/unread/sta… | bigmike/lab/no-project/MIC-709.md |
 | MIC-708 | bigMike | todo | 2026-11-30 | Hub group threads: prove the option live, never drop a file, and make the checkbox honest | bigmike/lab/MIC-708.md |
-| MIC-707 | bigMike | in_progress | 2026-11-30 | Lab report check: read the verdict, never a bare word inside the criterion, and never park a deliver… | bigmike/lab/MIC-707.md |
-| MIC-706 | bigMike | todo | 2026-11-30 | Remove 'Paperclip' from every agent, and split data/ into shared (readable status) and private (secr… | bigmike/lab/MIC-706.md |
+| MIC-707 | bigMike | done | 2026-11-30 | Lab report check: read the verdict, never a bare word inside the criterion, and never park a deliver… | bigmike/lab/MIC-707.md |
+| MIC-706 | bigMike | done | 2026-11-30 | Remove 'Paperclip' from every agent, and split data/ into shared (readable status) and private (secr… | bigmike/lab/MIC-706.md |
 | MIC-705 | personal-finance | done | 2026-11-30 | Finance app: commit and push the restyling and merchant logos left unsaved since 28 November (data C… | bigmike/lab/no-project/MIC-705.md |
 | MIC-704 | bigMike | done | 2026-11-30 | Superintendent Chalmers: a quick live check after every delivery and a sweep that commits, merges an… | bigmike/lab/MIC-704.md |
 | MIC-703 | bigMike | done | 2026-11-30 | Hub agent panel: show the agent's mapping (applications, data read, files it may write) from the sam… | bigmike/lab/MIC-703.md |
@@ -16,7 +20,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-700 | bigMike | done | 2026-11-30 | Access by role: every Hub agent writes only its own files (Luigi saves the meal plan and the shoppin… | bigmike/lab/MIC-700.md |
 | MIC-699 | bigMike | done | 2026-11-30 | Seed the rules register from the whole history: every owner decision and every past incident becomes… | bigmike/lab/MIC-699.md |
 | MIC-698 | bigMike | todo | 2026-11-29 | Weekly improvement loop: the portal improves itself every week from all its usage and its own rules,… | bigmike/lab/MIC-698.md |
-| MIC-697 | bigMike | in_review | 2026-11-30 | Lab: NEEDS INPUT only for what only the owner can do, and a waiting question never holds the rest of… | bigmike/lab/MIC-697.md |
+| MIC-697 | bigMike | done | 2026-11-30 | Lab: NEEDS INPUT only for what only the owner can do, and a waiting question never holds the rest of… | bigmike/lab/MIC-697.md |
 | MIC-696 | bigMike | done | 2026-11-30 | One rule set for Hub, chat and Lab: every agent runs with the current rules, and a check proves it | bigmike/lab/MIC-696.md |
 | MIC-695 | bigMike | done | 2026-11-30 | Lab: a lessons register for the whole portal - every error and every owner decision becomes a dated… | bigmike/lab/MIC-695.md |
 | MIC-694 | bigMike | done | 2026-11-30 | Lab agents: no run may wait forever on a background command (no marker waits, bounded commands, and… | bigmike/lab/MIC-694.md |
@@ -49,7 +53,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-667 | mail | done | 2026-11-29 | bigMail Senders: the 'Move suggested mail to the Trash' window lists every group with a checklist, l… | bigmike/lab/no-project/MIC-667.md |
 | MIC-666 | bigMike | done | 2026-11-29 | Agent profile cards: one shared definition per agent (Lab + Hub) so every agent knows its colleagues | bigmike/lab/MIC-666.md |
 | MIC-665 | bigMike | done | 2026-11-29 | Planner: separate full-screen page (Any.do style) with every to-do, deadline and agent proposal for… | bigmike/lab/MIC-665.md |
-| MIC-664 | mail | done | 2026-11-29 | bigMail Ask bigMike panel: remove the top-right model picker, show the engine in use, app-mode picke… | bigmike/lab/no-project/MIC-664.md |
+| MIC-664 | mail | done | 2026-11-30 | bigMail: the engine and model are chosen only in Accounts & settings — no picker in the reply, compo… | bigmike/lab/no-project/MIC-664.md |
 | MIC-663 | mail | done | 2026-11-29 | bigMail counters must match Gmail: Inbox/Unread count conversations, Drafts only real drafts | bigmike/lab/no-project/MIC-663.md |
 | MIC-661 | bigMike | done | 2026-11-29 | Roaming auditors: developer and tester agents that walk every application, check numbers and data, a… | bigmike/lab/MIC-661.md |
 | MIC-660 | bigMike | done | 2026-11-29 | App owners: every Lab agent is responsible for its applications and proactively reports what is wron… | bigmike/lab/MIC-660.md |
