@@ -8,8 +8,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-698 | bigMike | todo | 2026-11-29 | Weekly improvement loop: the portal improves itself every week from all its usage and its own rules,… | bigmike/lab/MIC-698.md |
 | MIC-697 | bigMike | todo | 2026-11-30 | Lab: NEEDS INPUT only for what only the owner can do, and a waiting question never holds the rest of… | bigmike/lab/MIC-697.md |
 | MIC-696 | bigMike | todo | 2026-11-29 | One rule set for Hub, chat and Lab: every agent runs with the current rules, and a check proves it | bigmike/lab/MIC-696.md |
-| MIC-695 | bigMike | in_review | 2026-11-30 | Lab: a lessons register for the whole portal - every error and every owner decision becomes a dated… | bigmike/lab/MIC-695.md |
-| MIC-694 | bigMike | todo | 2026-11-30 | Lab agents: no run may wait forever on a background command (no marker waits, bounded commands, and… | bigmike/lab/MIC-694.md |
+| MIC-695 | bigMike | done | 2026-11-30 | Lab: a lessons register for the whole portal - every error and every owner decision becomes a dated… | bigmike/lab/MIC-695.md |
+| MIC-694 | bigMike | done | 2026-11-30 | Lab agents: no run may wait forever on a background command (no marker waits, bounded commands, and… | bigmike/lab/MIC-694.md |
 | MIC-693 | bigMike | needs_input | 2026-11-30 | Lab: a task waiting for the model quota restarts by itself at the reset, and a silent run goes back… | bigmike/lab/MIC-693.md |
 | MIC-692 | mail | done | 2026-11-29 | bigMail: Reconnect stripped the clean-up and draft permissions (read-only downgrade) - a consent mus… | bigmike/lab/no-project/MIC-692.md |
 | MIC-691 | mail | done | 2026-11-29 | bigMail: the Gmail sync must never storm the quota (page checkpoints, no metadata for label-only cha… | bigmike/lab/no-project/MIC-691.md |
@@ -25,7 +25,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-681 | bigMike | done | 2026-11-29 | Planner: 'Open the source' of mail to-dos opens the wrong Gmail account (link has no authuser) | bigmike/lab/MIC-681.md |
 | MIC-680 | mail | done | 2026-11-29 | bigMail: trashing suggested groups fails above 5,000 mails (selection capped at 5,000, confirm misma… | bigmike/lab/no-project/MIC-680.md |
 | MIC-679 | bigMike | done | 2026-11-29 | Hub: the Chief of Staff conversation is only the chat — remove the five boxes from the feed | bigmike/lab/MIC-679.md |
-| MIC-678 | bigMike | in_review | 2026-11-30 | Hub: every conversation's message box must be bigMike's Chat box — same size, same round model butto… | bigmike/lab/MIC-678.md |
+| MIC-678 | bigMike | done | 2026-11-30 | Hub: every conversation's message box must be bigMike's Chat box — same size, same round model butto… | bigmike/lab/MIC-678.md |
 | MIC-677 | bigMike | done | 2026-11-29 | New Lab agent Kent Brockman: Translator & Work Assistant (English business writing, rewriting and tr… | bigmike/lab/MIC-677.md |
 | MIC-676 | bigMike | done | 2026-11-29 | Test every agent: configuration with its applications, and that the agents really talk to each other | bigmike/lab/MIC-676.md |
 | MIC-675 | bigMike | done | 2026-11-29 | Per-application audit definitions: every app has its own visible, editable checks, each declaring wh… | bigmike/lab/MIC-675.md |
