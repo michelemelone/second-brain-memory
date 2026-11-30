@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-713 | bigMike | todo | 2026-11-30 | Every log line shows the date and time of the step (Lab live panel, saved run Steps, chat live log) | bigmike/lab/MIC-713.md |
 | MIC-712 | bigMike | todo | 2026-11-30 | Decide, don't hang 3/3: every open finding shows its state (fixed, fix in progress, waiting for your… | bigmike/lab/MIC-712.md |
-| MIC-711 | bigMike | in_progress | 2026-11-30 | Decide, don't hang 2/3: one card with Approve / Not now, and Approve creates the Lab task | bigmike/lab/MIC-711.md |
+| MIC-711 | bigMike | needs_input | 2026-11-30 | Decide, don't hang 2/3: one card with Approve / Not now, and Approve creates the Lab task | bigmike/lab/MIC-711.md |
 | MIC-710 | bigMike | done | 2026-11-30 | Decide, don't hang 1/3: every check is a defect or a product choice, and a defect is fixed on the sp… | bigmike/lab/MIC-710.md |
 | MIC-709 | mail | done | 2026-11-30 | bigMail: Gmail-style bulk selection toolbar (select all, page banner, archive/delete/read/unread/sta… | bigmike/lab/no-project/MIC-709.md |
 | MIC-708 | bigMike | done | 2026-11-30 | Hub group threads: prove the option live, never drop a file, and make the checkbox honest | bigmike/lab/MIC-708.md |
@@ -19,7 +19,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-701 | bigMike | done | 2026-11-30 | Lab > Agents: show or hide the columns of the agent table | bigmike/lab/MIC-701.md |
 | MIC-700 | bigMike | done | 2026-11-30 | Access by role: every Hub agent writes only its own files (Luigi saves the meal plan and the shoppin… | bigmike/lab/MIC-700.md |
 | MIC-699 | bigMike | done | 2026-11-30 | Seed the rules register from the whole history: every owner decision and every past incident becomes… | bigmike/lab/MIC-699.md |
-| MIC-698 | bigMike | todo | 2026-11-29 | Weekly improvement loop: the portal improves itself every week from all its usage and its own rules,… | bigmike/lab/MIC-698.md |
+| MIC-698 | bigMike | in_progress | 2026-11-30 | Weekly improvement loop: the portal improves itself every week from all its usage and its own rules,… | bigmike/lab/MIC-698.md |
 | MIC-697 | bigMike | done | 2026-11-30 | Lab: NEEDS INPUT only for what only the owner can do, and a waiting question never holds the rest of… | bigmike/lab/MIC-697.md |
 | MIC-696 | bigMike | done | 2026-11-30 | One rule set for Hub, chat and Lab: every agent runs with the current rules, and a check proves it | bigmike/lab/MIC-696.md |
 | MIC-695 | bigMike | done | 2026-11-30 | Lab: a lessons register for the whole portal - every error and every owner decision becomes a dated… | bigmike/lab/MIC-695.md |
