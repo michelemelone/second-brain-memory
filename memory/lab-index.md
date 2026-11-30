@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-716 | bigMike | todo | 2026-11-30 | Central picker must hide turned-off engines | bigmike/lab/MIC-716.md |
-| MIC-715 | Gantry | todo | 2026-11-30 | Model picker must hide turned-off engines | gantry/lab/MIC-715.md |
+| MIC-715 | Gantry | done | 2026-11-30 | Model picker must hide turned-off engines | gantry/lab/MIC-715.md |
 | MIC-714 | Gantry | done | 2026-11-30 | Gantry: show the models of EVERY provider configured in OpenCode (automatic groups) in Settings → AI… | gantry/lab/MIC-714.md |
 | MIC-713 | bigMike | done | 2026-11-30 | Every log line shows the date and time of the step (Lab live panel, saved run Steps, chat live log) | bigmike/lab/MIC-713.md |
 | MIC-712 | bigMike | in_progress | 2026-11-30 | Decide, don't hang 3/3: every open finding shows its state (fixed, fix in progress, waiting for your… | bigmike/lab/MIC-712.md |
