@@ -11,7 +11,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-725 | bigMike | todo | 2026-11-30 | Overall layout 1/4: app shell (left rail + contextual sidebar + top bar) with Hub restyled | bigmike/lab/MIC-725.md |
 | MIC-724 | mail | done | 2026-11-30 | Mail: trusted senders (web) - 'Never ask me again' check in cleanup and Trusted filter in Contacts | bigmike/lab/no-project/MIC-724.md |
 | MIC-723 | mail | done | 2026-11-30 | Mail: trusted senders (server) - flag on contacts, excluded from every cleanup | bigmike/lab/no-project/MIC-723.md |
-| MIC-722 | bigMike | in_progress | 2026-11-30 | @ mention: call any Lab agent into a Hub or project chat, with the whole chat as context, so it repl… | bigmike/lab/MIC-722.md |
+| MIC-722 | bigMike | done | 2026-11-30 | @ mention: call any Lab agent into a Hub or project chat, with the whole chat as context, so it repl… | bigmike/lab/MIC-722.md |
 | MIC-721 | bigMike | todo | 2026-11-30 | Mr. Burns: supermarket offers scan and a 'where to shop' tile | bigmike/lab/MIC-721.md |
 | MIC-720 | bigMike | in_review | 2026-11-30 | Planner: 'my day' page with training, food, mail, money and due items, each with its source | bigmike/lab/MIC-720.md |
 | MIC-719 | bigMike | done | 2026-11-30 | Weekly plan by Luigi, Doris, Rainier and Mr. Burns: meals, shopping and max 3 workouts a week, to lo… | bigmike/lab/MIC-719.md |
