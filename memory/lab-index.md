@@ -6,8 +6,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-713 | bigMike | todo | 2026-11-30 | Every log line shows the date and time of the step (Lab live panel, saved run Steps, chat live log) | bigmike/lab/MIC-713.md |
 | MIC-712 | bigMike | todo | 2026-11-30 | Decide, don't hang 3/3: every open finding shows its state (fixed, fix in progress, waiting for your… | bigmike/lab/MIC-712.md |
-| MIC-711 | bigMike | todo | 2026-11-30 | Decide, don't hang 2/3: one card with Approve / Not now, and Approve creates the Lab task | bigmike/lab/MIC-711.md |
-| MIC-710 | bigMike | in_progress | 2026-11-30 | Decide, don't hang 1/3: every check is a defect or a product choice, and a defect is fixed on the sp… | bigmike/lab/MIC-710.md |
+| MIC-711 | bigMike | in_progress | 2026-11-30 | Decide, don't hang 2/3: one card with Approve / Not now, and Approve creates the Lab task | bigmike/lab/MIC-711.md |
+| MIC-710 | bigMike | done | 2026-11-30 | Decide, don't hang 1/3: every check is a defect or a product choice, and a defect is fixed on the sp… | bigmike/lab/MIC-710.md |
 | MIC-709 | mail | done | 2026-11-30 | bigMail: Gmail-style bulk selection toolbar (select all, page banner, archive/delete/read/unread/sta… | bigmike/lab/no-project/MIC-709.md |
 | MIC-708 | bigMike | done | 2026-11-30 | Hub group threads: prove the option live, never drop a file, and make the checkbox honest | bigmike/lab/MIC-708.md |
 | MIC-707 | bigMike | done | 2026-11-30 | Lab report check: read the verdict, never a bare word inside the criterion, and never park a deliver… | bigmike/lab/MIC-707.md |
