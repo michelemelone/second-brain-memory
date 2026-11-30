@@ -4,8 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-730 | bigMike | in_progress | 2026-11-30 | Hub agents can read the files of their own access row (Doris could not read nutrition.csv: 'don't as… | bigmike/lab/MIC-730.md |
-| MIC-729 | bigMike | todo | 2026-11-30 | Lab: triage by Superintendent Chalmers before any task reaches the owner (R-086) | bigmike/lab/MIC-729.md |
+| MIC-730 | bigMike | done | 2026-11-30 | Hub agents can read the files of their own access row (Doris could not read nutrition.csv: 'don't as… | bigmike/lab/MIC-730.md |
+| MIC-729 | bigMike | in_progress | 2026-11-30 | Lab: triage by Superintendent Chalmers before any task reaches the owner (R-086) | bigmike/lab/MIC-729.md |
 | MIC-727 | bigMike | done | 2026-11-30 | Overall layout 3/4: restyle the Lab in the new shell | bigmike/lab/MIC-727.md |
 | MIC-726 | bigMike | done | 2026-11-30 | Overall layout 2/4: restyle the Chat app in the new shell | bigmike/lab/MIC-726.md |
 | MIC-725 | bigMike | done | 2026-11-30 | Overall layout 1/4: app shell (left rail + contextual sidebar + top bar) with Hub restyled | bigmike/lab/MIC-725.md |
