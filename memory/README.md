@@ -17,3 +17,5 @@ Updated: 2026-11-27. One line per application: what it is, and the brief to read
 | Beedme server | Home server operations | none yet: `beedme-server/lab/` |
 
 Briefs: `memory/<app>/BRIEF.md`, max 4,000 characters, rules in `second-brain/README.md`.
+
+Rules for every agent (MIC-696): the register `personal-assistant/programs/docs/lab-lessons.md` and the contract `personal-assistant/programs/docs/rules-contract.md` (how a rule is added, versioned, superseded, retired and injected, and where each door reads it).
