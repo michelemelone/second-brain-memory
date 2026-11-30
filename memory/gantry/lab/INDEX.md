@@ -5,7 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-718 | Gantry | in_review | 2026-11-30 | Gantry: release access token so the update check reads the private releases and updates become autom… | MIC-718.md |
+| MIC-718 | Gantry | done | 2026-11-30 | Gantry: release access token so the update check reads the private releases and updates become autom… | MIC-718.md |
 | MIC-717 | Gantry | done | 2026-11-30 | Gantry: release v1.2.2 from origin/main (6fd98e50) and publish the package on GitHub and Codeberg | MIC-717.md |
 | MIC-715 | Gantry | done | 2026-11-30 | Model picker must hide turned-off engines | MIC-715.md |
 | MIC-714 | Gantry | done | 2026-11-30 | Gantry: show the models of EVERY provider configured in OpenCode (automatic groups) in Settings → AI… | MIC-714.md |
