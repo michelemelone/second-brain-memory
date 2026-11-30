@@ -5,6 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-715 | Gantry | todo | 2026-11-30 | Model picker must hide turned-off engines | MIC-715.md |
 | MIC-714 | Gantry | done | 2026-11-30 | Gantry: show the models of EVERY provider configured in OpenCode (automatic groups) in Settings → AI… | MIC-714.md |
 | MIC-594 | Gantry | done | 2026-11-28 | Gantry: put MIC-570 (instant Default agents) back in the live build | MIC-594.md |
 | MIC-574 | Gantry | done | 2026-11-28 | Demo video (Version 2 - classic v3.7 without Paws & Co): full v3.7 tour with new UI, slimmer sidebar… | MIC-574.md |
