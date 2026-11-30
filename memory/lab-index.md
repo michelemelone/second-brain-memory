@@ -10,22 +10,22 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-696 | bigMike | todo | 2026-11-29 | One rule set for Hub, chat and Lab: every agent runs with the current rules, and a check proves it | bigmike/lab/MIC-696.md |
 | MIC-695 | bigMike | todo | 2026-11-30 | Lab: a lessons register for the whole portal - every error and every owner decision becomes a dated… | bigmike/lab/MIC-695.md |
 | MIC-694 | bigMike | todo | 2026-11-30 | Lab agents: no run may wait forever on a background command (no marker waits, bounded commands, and… | bigmike/lab/MIC-694.md |
-| MIC-693 | bigMike | todo | 2026-11-30 | Lab: a task waiting for the model quota restarts by itself at the reset, and a silent run goes back… | bigmike/lab/MIC-693.md |
+| MIC-693 | bigMike | in_progress | 2026-11-30 | Lab: a task waiting for the model quota restarts by itself at the reset, and a silent run goes back… | bigmike/lab/MIC-693.md |
 | MIC-692 | mail | done | 2026-11-29 | bigMail: Reconnect stripped the clean-up and draft permissions (read-only downgrade) - a consent mus… | bigmike/lab/no-project/MIC-692.md |
 | MIC-691 | mail | done | 2026-11-29 | bigMail: the Gmail sync must never storm the quota (page checkpoints, no metadata for label-only cha… | bigmike/lab/no-project/MIC-691.md |
 | MIC-690 | bigMike | done | 2026-11-29 | Lab flow: ask the owner only to test; wait for restart by itself; replace 'Possible stall' with the… | bigmike/lab/MIC-690.md |
 | MIC-689 | bigMike | done | 2026-11-29 | Register Home Assistant and Media center in the warehouse (developer work, not the owner's) | bigmike/lab/MIC-689.md |
 | MIC-688 | bigMike | done | 2026-11-29 | Image preview viewer: open images large, not in a small box | bigmike/lab/MIC-688.md |
 | MIC-687 | mail | todo | 2026-11-30 | bigMail: use bigMike's current Home icon (BotMark) in the header, tab, app icons and manifest, repla… | bigmike/lab/no-project/MIC-687.md |
-| MIC-686 | mail | todo | 2026-11-30 | bigMail: sender logo next to the name (fetched and cached by the server) and a contacts register | bigmike/lab/no-project/MIC-686.md |
+| MIC-686 | mail | needs_input | 2026-11-30 | bigMail: sender logo next to the name (fetched and cached by the server) and a contacts register | bigmike/lab/no-project/MIC-686.md |
 | MIC-685 | mail | done | 2026-11-29 | bigMail: unread vs read mails clearly different in dark and light theme (brighter row, bar, dot, mea… | bigmike/lab/no-project/MIC-685.md |
-| MIC-684 | mail | todo | 2026-11-30 | bigMail: executor 'mark newsletters, promotions and notices as read' for the 'Clear the unread inbox… | bigmike/lab/no-project/MIC-684.md |
+| MIC-684 | mail | needs_input | 2026-11-30 | bigMail: executor 'mark newsletters, promotions and notices as read' for the 'Clear the unread inbox… | bigmike/lab/no-project/MIC-684.md |
 | MIC-683 | bigMike | done | 2026-11-29 | To-dos: 'Accept & do it' - an agent executes an accepted to-do with progress, report and undo | bigmike/lab/MIC-683.md |
 | MIC-682 | mail | done | 2026-11-29 | bigMail: Gmail-style advanced search (panel + missing operators: exclude, size, date within, folder,… | bigmike/lab/no-project/MIC-682.md |
 | MIC-681 | bigMike | done | 2026-11-29 | Planner: 'Open the source' of mail to-dos opens the wrong Gmail account (link has no authuser) | bigmike/lab/MIC-681.md |
 | MIC-680 | mail | done | 2026-11-29 | bigMail: trashing suggested groups fails above 5,000 mails (selection capped at 5,000, confirm misma… | bigmike/lab/no-project/MIC-680.md |
 | MIC-679 | bigMike | done | 2026-11-29 | Hub: the Chief of Staff conversation is only the chat — remove the five boxes from the feed | bigmike/lab/MIC-679.md |
-| MIC-678 | bigMike | in_progress | 2026-11-30 | Hub: every conversation's message box must be bigMike's Chat box — same size, same round model butto… | bigmike/lab/MIC-678.md |
+| MIC-678 | bigMike | in_review | 2026-11-30 | Hub: every conversation's message box must be bigMike's Chat box — same size, same round model butto… | bigmike/lab/MIC-678.md |
 | MIC-677 | bigMike | done | 2026-11-29 | New Lab agent Kent Brockman: Translator & Work Assistant (English business writing, rewriting and tr… | bigmike/lab/MIC-677.md |
 | MIC-676 | bigMike | done | 2026-11-29 | Test every agent: configuration with its applications, and that the agents really talk to each other | bigmike/lab/MIC-676.md |
 | MIC-675 | bigMike | done | 2026-11-29 | Per-application audit definitions: every app has its own visible, editable checks, each declaring wh… | bigmike/lab/MIC-675.md |
