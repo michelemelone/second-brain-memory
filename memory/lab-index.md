@@ -4,7 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-740 | mail | in_review | 2026-12-01 | Mail Trash: right-edge spacing so Restore all and Refresh do not touch the border | bigmike/lab/no-project/MIC-740.md |
+| MIC-741 | bigMike | todo | 2026-12-01 | Top bar: make tab buttons visibly delimited with borders | bigmike/lab/MIC-741.md |
+| MIC-740 | mail | done | 2026-12-01 | Mail Trash: right-edge spacing so Restore all and Refresh do not touch the border | bigmike/lab/no-project/MIC-740.md |
 | MIC-739 | bigMike | done | 2026-12-01 | Planner and Hub: one live 'Needs you' view, consistent numbers, no noise | bigmike/lab/MIC-739.md |
 | MIC-738 | mail | done | 2026-12-01 | Mail: Senders groups - checkbox spacing and Trusted shield only | bigmike/lab/no-project/MIC-738.md |
 | MIC-737 | mail | done | 2026-12-01 | Mail: Deadlines and amounts must drop items closed by a later mail (parcel collected) | bigmike/lab/no-project/MIC-737.md |
@@ -16,14 +17,15 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-731 | mail | done | 2026-12-01 | bigMail: the engine chain starts from the real default, and a failed chain shows its real reason, ne… | bigmike/lab/no-project/MIC-731.md |
 | MIC-730 | bigMike | done | 2026-11-30 | Hub agents can read the files of their own access row (Doris could not read nutrition.csv: 'don't as… | bigmike/lab/MIC-730.md |
 | MIC-729 | bigMike | done | 2026-11-30 | Lab: triage by Superintendent Chalmers before any task reaches the owner (R-086) | bigmike/lab/MIC-729.md |
+| MIC-728 | bigMike | todo | 2026-12-01 | Overall layout 4/4: plan the next apps (Planner, Finance, Health, Memory, Mail) in the new shell | bigmike/lab/MIC-728.md |
 | MIC-727 | bigMike | done | 2026-11-30 | Overall layout 3/4: restyle the Lab in the new shell | bigmike/lab/MIC-727.md |
 | MIC-726 | bigMike | done | 2026-11-30 | Overall layout 2/4: restyle the Chat app in the new shell | bigmike/lab/MIC-726.md |
 | MIC-725 | bigMike | done | 2026-11-30 | Overall layout 1/4: app shell (left rail + contextual sidebar + top bar) with Hub restyled | bigmike/lab/MIC-725.md |
 | MIC-724 | mail | done | 2026-11-30 | Mail: trusted senders (web) - 'Never ask me again' check in cleanup and Trusted filter in Contacts | bigmike/lab/no-project/MIC-724.md |
 | MIC-723 | mail | done | 2026-11-30 | Mail: trusted senders (server) - flag on contacts, excluded from every cleanup | bigmike/lab/no-project/MIC-723.md |
 | MIC-722 | bigMike | done | 2026-11-30 | @ mention: call any Lab agent into a Hub or project chat, with the whole chat as context, so it repl… | bigmike/lab/MIC-722.md |
-| MIC-721 | bigMike | todo | 2026-11-30 | Mr. Burns: supermarket offers scan and a 'where to shop' tile | bigmike/lab/MIC-721.md |
-| MIC-720 | bigMike | in_review | 2026-11-30 | Planner: 'my day' page with training, food, mail, money and due items, each with its source | bigmike/lab/MIC-720.md |
+| MIC-721 | bigMike | todo | 2026-12-01 | Mr. Burns: supermarket offers scan and a 'where to shop' tile | bigmike/lab/MIC-721.md |
+| MIC-720 | bigMike | done | 2026-12-01 | Planner: 'my day' page with training, food, mail, money and due items, each with its source | bigmike/lab/MIC-720.md |
 | MIC-719 | bigMike | done | 2026-11-30 | Weekly plan by Luigi, Doris, Rainier and Mr. Burns: meals, shopping and max 3 workouts a week, to lo… | bigmike/lab/MIC-719.md |
 | MIC-718 | Gantry | done | 2026-11-30 | Gantry: release access token so the update check reads the private releases and updates become autom… | gantry/lab/MIC-718.md |
 | MIC-717 | Gantry | done | 2026-11-30 | Gantry: release v1.2.2 from origin/main (6fd98e50) and publish the package on GitHub and Codeberg | gantry/lab/MIC-717.md |
