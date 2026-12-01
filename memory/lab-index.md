@@ -4,10 +4,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-746 | bigMike | todo | 2026-12-01 | Redesign the screen shown in the owner's screenshot (it looks ugly) | bigmike/lab/MIC-746.md |
+| MIC-746 | bigMike | done | 2026-12-01 | Redesign the screen shown in the owner's screenshot (it looks ugly) | bigmike/lab/MIC-746.md |
 | MIC-745 | mail | done | 2026-12-01 | Home chart: rename 'To read' and separate the mails you sent | bigmike/lab/no-project/MIC-745.md |
 | MIC-744 | mail | done | 2026-12-01 | Trash dialog: explain trusted senders and keep the list and the count in agreement | bigmike/lab/no-project/MIC-744.md |
-| MIC-743 | bigMike | todo | 2026-12-01 | Repository check: files of other tasks never fail a run | bigmike/lab/MIC-743.md |
+| MIC-743 | bigMike | done | 2026-12-01 | Repository check: files of other tasks never fail a run | bigmike/lab/MIC-743.md |
 | MIC-742 | bigMike | done | 2026-12-01 | Lab gate: a report with a Not-done row never reaches the owner as Review | bigmike/lab/MIC-742.md |
 | MIC-741 | bigMike | done | 2026-12-01 | Top bar: make tab buttons visibly delimited with borders | bigmike/lab/MIC-741.md |
 | MIC-740 | mail | done | 2026-12-01 | Mail Trash: right-edge spacing so Restore all and Refresh do not touch the border | bigmike/lab/no-project/MIC-740.md |
@@ -29,7 +29,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-724 | mail | done | 2026-11-30 | Mail: trusted senders (web) - 'Never ask me again' check in cleanup and Trusted filter in Contacts | bigmike/lab/no-project/MIC-724.md |
 | MIC-723 | mail | done | 2026-11-30 | Mail: trusted senders (server) - flag on contacts, excluded from every cleanup | bigmike/lab/no-project/MIC-723.md |
 | MIC-722 | bigMike | done | 2026-11-30 | @ mention: call any Lab agent into a Hub or project chat, with the whole chat as context, so it repl… | bigmike/lab/MIC-722.md |
-| MIC-721 | bigMike | in_progress | 2026-12-01 | Mr. Burns: supermarket offers scan and a 'where to shop' tile | bigmike/lab/MIC-721.md |
+| MIC-721 | bigMike | done | 2026-12-01 | Mr. Burns: supermarket offers scan and a 'where to shop' tile | bigmike/lab/MIC-721.md |
 | MIC-720 | bigMike | done | 2026-12-01 | Planner: 'my day' page with training, food, mail, money and due items, each with its source | bigmike/lab/MIC-720.md |
 | MIC-719 | bigMike | done | 2026-11-30 | Weekly plan by Luigi, Doris, Rainier and Mr. Burns: meals, shopping and max 3 workouts a week, to lo… | bigmike/lab/MIC-719.md |
 | MIC-718 | Gantry | done | 2026-11-30 | Gantry: release access token so the update check reads the private releases and updates become autom… | gantry/lab/MIC-718.md |
