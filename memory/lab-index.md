@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-732 | Finance app | todo | 2026-12-01 | Finance import: generic cleaning and alignment of every movement with existing data | finance/lab/MIC-732.md |
 | MIC-731 | mail | done | 2026-12-01 | bigMail: the engine chain starts from the real default, and a failed chain shows its real reason, ne… | bigmike/lab/no-project/MIC-731.md |
 | MIC-730 | bigMike | done | 2026-11-30 | Hub agents can read the files of their own access row (Doris could not read nutrition.csv: 'don't as… | bigmike/lab/MIC-730.md |
 | MIC-729 | bigMike | done | 2026-11-30 | Lab: triage by Superintendent Chalmers before any task reaches the owner (R-086) | bigmike/lab/MIC-729.md |
