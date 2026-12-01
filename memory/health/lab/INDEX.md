@@ -5,3 +5,4 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-748 | Health portal | done | 2026-12-01 | Allow Lunchlady Doris to log meals in nutrition.csv with a safe write path | MIC-748.md |
