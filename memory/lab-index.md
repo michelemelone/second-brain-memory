@@ -4,7 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-739 | bigMike | in_progress | 2026-12-01 | Planner and Hub: one live 'Needs you' view, consistent numbers, no noise | bigmike/lab/MIC-739.md |
+| MIC-740 | mail | in_review | 2026-12-01 | Mail Trash: right-edge spacing so Restore all and Refresh do not touch the border | bigmike/lab/no-project/MIC-740.md |
+| MIC-739 | bigMike | done | 2026-12-01 | Planner and Hub: one live 'Needs you' view, consistent numbers, no noise | bigmike/lab/MIC-739.md |
 | MIC-738 | mail | done | 2026-12-01 | Mail: Senders groups - checkbox spacing and Trusted shield only | bigmike/lab/no-project/MIC-738.md |
 | MIC-737 | mail | done | 2026-12-01 | Mail: Deadlines and amounts must drop items closed by a later mail (parcel collected) | bigmike/lab/no-project/MIC-737.md |
 | MIC-736 | mail | done | 2026-12-01 | Mail: every dashboard chart and tile clickable, opening the exact mails (counts match) | bigmike/lab/no-project/MIC-736.md |
