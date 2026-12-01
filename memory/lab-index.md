@@ -4,11 +4,16 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-760 | bigMike | todo | 2026-12-01 | Planner 'Where to shop': show all offers (food + non-food) per supermarket, prioritized by what the… | bigmike/lab/MIC-760.md |
+| MIC-759 | bigMike | todo | 2026-12-01 | Otto's (ottos.ch): scan all active offers (Supermarkt + all departments) via official API | bigmike/lab/MIC-759.md |
+| MIC-758 | bigMike | todo | 2026-12-01 | Coop Switzerland (coop-ch): add rappn.ch fallback when coop.ch refuses TCP connections | bigmike/lab/MIC-758.md |
+| MIC-757 | bigMike | todo | 2026-12-01 | Lidl Germany (lidl-de): scan all weekly offers (grocery/food + non-food) in EUR | bigmike/lab/MIC-757.md |
+| MIC-756 | bigMike | in_progress | 2026-12-01 | Close the loop: a delivered Lab task reports back into the Hub conversation that commissioned it | bigmike/lab/MIC-756.md |
 | MIC-755 | Health portal | done | 2026-12-01 | Health: Rainier Wolfcastle → Dr. Hibbert, Dr. Nick, bigMike | health/lab/MIC-755.md |
-| MIC-754 | bigMike | todo | 2026-12-01 | End-to-end proof: the trainer's Health request becomes a card and a Lab task, live | bigmike/lab/MIC-754.md |
+| MIC-754 | bigMike | done | 2026-12-01 | End-to-end proof: the trainer's Health request becomes a card and a Lab task, live | bigmike/lab/MIC-754.md |
 | MIC-753 | bigMike | done | 2026-12-01 | The guard that keeps development work off the owner works in Italian too | bigmike/lab/MIC-753.md |
-| MIC-752 | bigMike | todo | 2026-12-01 | Every agent knows who does what: role, skills and a who-to-call-for-what map in the colleague direct… | bigmike/lab/MIC-752.md |
-| MIC-751 | bigMike | in_progress | 2026-12-01 | Agents hand work to the right colleague: routing follows the skill (development goes to the Developm… | bigmike/lab/MIC-751.md |
+| MIC-752 | bigMike | done | 2026-12-01 | Every agent knows who does what: role, skills and a who-to-call-for-what map in the colleague direct… | bigmike/lab/MIC-752.md |
+| MIC-751 | bigMike | done | 2026-12-01 | Agents hand work to the right colleague: routing follows the skill (development goes to the Developm… | bigmike/lab/MIC-751.md |
 | MIC-750 | bigMike | done | 2026-12-01 | Hub: make both sidebars resizable by dragging and add auto-sizing (auto-fit) of the columns, like MI… | bigmike/lab/MIC-750.md |
 | MIC-749 | bigMike | done | 2026-12-01 | Chat: remove the 'Send as a directive to the specialists' checkbox and use the bigMike robot logo as… | bigmike/lab/MIC-749.md |
 | MIC-748 | Health portal | done | 2026-12-01 | Allow Lunchlady Doris to log meals in nutrition.csv with a safe write path | health/lab/MIC-748.md |
