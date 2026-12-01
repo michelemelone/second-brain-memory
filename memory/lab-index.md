@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-735 | Finance app | done | 2026-12-01 | Finance app: replace every dropdown with a modern searchable picker | finance/lab/MIC-735.md |
-| MIC-734 | Finance app | todo | 2026-12-01 | Finance app: add 'Last month' to the default date filters | finance/lab/MIC-734.md |
+| MIC-734 | Finance app | done | 2026-12-01 | Finance app: add 'Last month' to the default date filters | finance/lab/MIC-734.md |
 | MIC-733 | mail | done | 2026-12-01 | Mail: whole email row clickable, and row action buttons usable on phone | bigmike/lab/no-project/MIC-733.md |
 | MIC-732 | Finance app | done | 2026-12-01 | Finance import: generic cleaning and alignment of every movement with existing data | finance/lab/MIC-732.md |
 | MIC-731 | mail | done | 2026-12-01 | bigMail: the engine chain starts from the real default, and a failed chain shows its real reason, ne… | bigmike/lab/no-project/MIC-731.md |
