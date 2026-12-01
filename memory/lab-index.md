@@ -6,8 +6,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-760 | bigMike | todo | 2026-12-01 | Planner 'Where to shop': show all offers (food + non-food) per supermarket, prioritized by what the… | bigmike/lab/MIC-760.md |
 | MIC-759 | bigMike | todo | 2026-12-01 | Otto's (ottos.ch): scan all active offers (Supermarkt + all departments) via official API | bigmike/lab/MIC-759.md |
-| MIC-758 | bigMike | todo | 2026-12-01 | Coop Switzerland (coop-ch): add rappn.ch fallback when coop.ch refuses TCP connections | bigmike/lab/MIC-758.md |
-| MIC-757 | bigMike | in_progress | 2026-12-01 | Lidl Germany (lidl-de): scan all weekly offers (grocery/food + non-food) in EUR | bigmike/lab/MIC-757.md |
+| MIC-758 | bigMike | in_progress | 2026-12-01 | Coop Switzerland (coop-ch): add rappn.ch fallback when coop.ch refuses TCP connections | bigmike/lab/MIC-758.md |
+| MIC-757 | bigMike | done | 2026-12-01 | Lidl Germany (lidl-de): scan all weekly offers (grocery/food + non-food) in EUR | bigmike/lab/MIC-757.md |
 | MIC-756 | bigMike | done | 2026-12-01 | Close the loop: a delivered Lab task reports back into the Hub conversation that commissioned it | bigmike/lab/MIC-756.md |
 | MIC-755 | Health portal | done | 2026-12-01 | Health: Rainier Wolfcastle → Dr. Hibbert, Dr. Nick, bigMike | health/lab/MIC-755.md |
 | MIC-754 | bigMike | done | 2026-12-01 | End-to-end proof: the trainer's Health request becomes a card and a Lab task, live | bigmike/lab/MIC-754.md |
