@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-755 | Health portal | done | 2026-12-01 | Health: Rainier Wolfcastle → Dr. Hibbert, Dr. Nick, bigMike | health/lab/MIC-755.md |
-| MIC-754 | bigMike | in_progress | 2026-12-01 | End-to-end proof: the trainer's Health request becomes a card and a Lab task, live | bigmike/lab/MIC-754.md |
+| MIC-754 | bigMike | done | 2026-12-01 | End-to-end proof: the trainer's Health request becomes a card and a Lab task, live | bigmike/lab/MIC-754.md |
 | MIC-753 | bigMike | done | 2026-12-01 | The guard that keeps development work off the owner works in Italian too | bigmike/lab/MIC-753.md |
 | MIC-752 | bigMike | done | 2026-12-01 | Every agent knows who owns which app: ownership in the colleague directory and in its own prompt | bigmike/lab/MIC-752.md |
 | MIC-751 | bigMike | done | 2026-12-01 | Agents hand work to the right colleague: a HANDOFF verb that ends in a real Lab task | bigmike/lab/MIC-751.md |
@@ -38,7 +38,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-724 | mail | done | 2026-11-30 | Mail: trusted senders (web) - 'Never ask me again' check in cleanup and Trusted filter in Contacts | bigmike/lab/no-project/MIC-724.md |
 | MIC-723 | mail | done | 2026-11-30 | Mail: trusted senders (server) - flag on contacts, excluded from every cleanup | bigmike/lab/no-project/MIC-723.md |
 | MIC-722 | bigMike | done | 2026-11-30 | @ mention: call any Lab agent into a Hub or project chat, with the whole chat as context, so it repl… | bigmike/lab/MIC-722.md |
-| MIC-721 | bigMike | done | 2026-12-01 | Mr. Burns: supermarket offers scan and a 'where to shop' tile | bigmike/lab/MIC-721.md |
+| MIC-721 | bigMike | in_progress | 2026-12-01 | Mr. Burns: supermarket offers scan and a 'where to shop' tile | bigmike/lab/MIC-721.md |
 | MIC-720 | bigMike | done | 2026-12-01 | Planner: 'my day' page with training, food, mail, money and due items, each with its source | bigmike/lab/MIC-720.md |
 | MIC-719 | bigMike | done | 2026-11-30 | Weekly plan by Luigi, Doris, Rainier and Mr. Burns: meals, shopping and max 3 workouts a week, to lo… | bigmike/lab/MIC-719.md |
 | MIC-718 | Gantry | done | 2026-11-30 | Gantry: release access token so the update check reads the private releases and updates become autom… | gantry/lab/MIC-718.md |
