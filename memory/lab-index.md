@@ -4,10 +4,14 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-750 | bigMike | todo | 2026-12-01 | Hub: make both sidebars resizable by dragging and add auto-sizing (auto-fit) of the columns, like MI… | bigmike/lab/MIC-750.md |
-| MIC-749 | bigMike | todo | 2026-12-01 | Chat: remove the 'Send as a directive to the specialists' checkbox and use the bigMike robot logo as… | bigmike/lab/MIC-749.md |
+| MIC-754 | bigMike | todo | 2026-12-01 | End-to-end proof: the trainer's Health request becomes a card and a Lab task, live | bigmike/lab/MIC-754.md |
+| MIC-753 | bigMike | todo | 2026-12-01 | The guard that keeps development work off the owner works in Italian too | bigmike/lab/MIC-753.md |
+| MIC-752 | bigMike | todo | 2026-12-01 | Every agent knows who owns which app: ownership in the colleague directory and in its own prompt | bigmike/lab/MIC-752.md |
+| MIC-751 | bigMike | in_progress | 2026-12-01 | Agents hand work to the right colleague: a HANDOFF verb that ends in a real Lab task | bigmike/lab/MIC-751.md |
+| MIC-750 | bigMike | done | 2026-12-01 | Hub: make both sidebars resizable by dragging and add auto-sizing (auto-fit) of the columns, like MI… | bigmike/lab/MIC-750.md |
+| MIC-749 | bigMike | done | 2026-12-01 | Chat: remove the 'Send as a directive to the specialists' checkbox and use the bigMike robot logo as… | bigmike/lab/MIC-749.md |
 | MIC-748 | Health portal | done | 2026-12-01 | Allow Lunchlady Doris to log meals in nutrition.csv with a safe write path | health/lab/MIC-748.md |
-| MIC-747 | bigMike | in_progress | 2026-12-01 | Hub: let the owner pin chosen agents to the top and group agents by org-chart area | bigmike/lab/MIC-747.md |
+| MIC-747 | bigMike | done | 2026-12-01 | Hub: let the owner pin chosen agents to the top and group agents by org-chart area | bigmike/lab/MIC-747.md |
 | MIC-746 | bigMike | done | 2026-12-01 | Redesign the screen shown in the owner's screenshot (it looks ugly) | bigmike/lab/MIC-746.md |
 | MIC-745 | mail | done | 2026-12-01 | Home chart: rename 'To read' and separate the mails you sent | bigmike/lab/no-project/MIC-745.md |
 | MIC-744 | mail | done | 2026-12-01 | Trash dialog: explain trusted senders and keep the list and the count in agreement | bigmike/lab/no-project/MIC-744.md |
