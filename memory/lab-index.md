@@ -4,11 +4,12 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-745 | mail | todo | 2026-12-01 | Home chart: rename 'To read' and separate the mails you sent | bigmike/lab/no-project/MIC-745.md |
+| MIC-746 | bigMike | todo | 2026-12-01 | Redesign the screen shown in the owner's screenshot (it looks ugly) | bigmike/lab/MIC-746.md |
+| MIC-745 | mail | done | 2026-12-01 | Home chart: rename 'To read' and separate the mails you sent | bigmike/lab/no-project/MIC-745.md |
 | MIC-744 | mail | done | 2026-12-01 | Trash dialog: explain trusted senders and keep the list and the count in agreement | bigmike/lab/no-project/MIC-744.md |
-| MIC-743 | bigMike | todo | 2026-12-01 | Repository check: files of other tasks never fail a run | bigmike/lab/MIC-743.md |
+| MIC-743 | bigMike | in_progress | 2026-12-01 | Repository check: files of other tasks never fail a run | bigmike/lab/MIC-743.md |
 | MIC-742 | bigMike | done | 2026-12-01 | Lab gate: a report with a Not-done row never reaches the owner as Review | bigmike/lab/MIC-742.md |
-| MIC-741 | bigMike | in_review | 2026-12-01 | Top bar: make tab buttons visibly delimited with borders | bigmike/lab/MIC-741.md |
+| MIC-741 | bigMike | done | 2026-12-01 | Top bar: make tab buttons visibly delimited with borders | bigmike/lab/MIC-741.md |
 | MIC-740 | mail | done | 2026-12-01 | Mail Trash: right-edge spacing so Restore all and Refresh do not touch the border | bigmike/lab/no-project/MIC-740.md |
 | MIC-739 | bigMike | done | 2026-12-01 | Planner and Hub: one live 'Needs you' view, consistent numbers, no noise | bigmike/lab/MIC-739.md |
 | MIC-738 | mail | done | 2026-12-01 | Mail: Senders groups - checkbox spacing and Trusted shield only | bigmike/lab/no-project/MIC-738.md |
