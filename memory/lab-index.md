@@ -4,6 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-738 | mail | todo | 2026-12-01 | Mail: Senders groups - checkbox spacing and Trusted shield only | bigmike/lab/no-project/MIC-738.md |
+| MIC-737 | mail | todo | 2026-12-01 | Mail: Deadlines and amounts must drop items closed by a later mail (parcel collected) | bigmike/lab/no-project/MIC-737.md |
+| MIC-736 | mail | done | 2026-12-01 | Mail: every dashboard chart and tile clickable, opening the exact mails (counts match) | bigmike/lab/no-project/MIC-736.md |
 | MIC-735 | Finance app | done | 2026-12-01 | Finance app: replace every dropdown with a modern searchable picker | finance/lab/MIC-735.md |
 | MIC-734 | Finance app | done | 2026-12-01 | Finance app: add 'Last month' to the default date filters | finance/lab/MIC-734.md |
 | MIC-733 | mail | done | 2026-12-01 | Mail: whole email row clickable, and row action buttons usable on phone | bigmike/lab/no-project/MIC-733.md |
