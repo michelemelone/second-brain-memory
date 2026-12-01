@@ -5,8 +5,8 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-735 | Finance app | todo | 2026-12-01 | Finance app: replace every dropdown with a modern searchable picker | MIC-735.md |
-| MIC-734 | Finance app | done | 2026-12-01 | Finance app: add 'Last month' to the default date filters | MIC-734.md |
+| MIC-735 | Finance app | done | 2026-12-01 | Finance app: replace every dropdown with a modern searchable picker | MIC-735.md |
+| MIC-734 | Finance app | todo | 2026-12-01 | Finance app: add 'Last month' to the default date filters | MIC-734.md |
 | MIC-732 | Finance app | done | 2026-12-01 | Finance import: generic cleaning and alignment of every movement with existing data | MIC-732.md |
 | MIC-546 | Finance app | done | 2026-11-27 | Finance: schema transazioni multivaluta (CHF, EUR, USD) e ricalcolo tassi storici nel database | MIC-546.md |
 | MIC-535 | Finance app | done | 2026-11-27 | Finance: responsive layout for foldable/mobile, touch & pointer column resizing, resizable AI drawer… | MIC-535.md |
