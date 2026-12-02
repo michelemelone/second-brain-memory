@@ -4,11 +4,18 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-783 | Finance app | in_progress | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | finance/lab/MIC-783.md |
+| MIC-782 | bigMike | done | 2026-12-02 | Add one-click Copy button to Markdown tables across all bigMike chat views | bigmike/lab/MIC-782.md |
+| MIC-781 | mail | in_progress | 2026-12-02 | Mail app: compact mobile top bar account switcher to icon only | bigmike/lab/no-project/MIC-781.md |
+| MIC-780 | mail | done | 2026-12-02 | Mail app: implement mobile PWA Web Push notifications for new emails | bigmike/lab/no-project/MIC-780.md |
+| MIC-779 | mail | done | 2026-12-02 | Mail app: redesign mobile inbox layout to match the Gmail mobile app | bigmike/lab/no-project/MIC-779.md |
+| MIC-778 | bigMike | done | 2026-12-02 | Hub & Chat: render task keys, chat links, and attachments as proper clickable internal links | bigmike/lab/MIC-778.md |
+| MIC-777 | bigMike | done | 2026-12-02 | Hub & Lab: update and pixelate Lou's agent icon using the new attached image | bigmike/lab/MIC-777.md |
 | MIC-776 | bigMike | done | 2026-12-02 | Hub & Navigation: dedicated full-path URLs per agent page and per-tab state persistence | bigmike/lab/MIC-776.md |
 | MIC-775 | bigMike | done | 2026-12-02 | Hub: post a new agent message with the created Lab task key after handoff approval | bigmike/lab/MIC-775.md |
 | MIC-774 | mail | done | 2026-12-02 | Mail: Chief Wiggum → Artie Ziff | bigmike/lab/no-project/MIC-774.md |
 | MIC-773 | mail | done | 2026-12-02 | Mail app: clearly show which account each email belongs to with an identifying icon | bigmike/lab/no-project/MIC-773.md |
-| MIC-772 | bigMike | todo | 2026-12-02 | Hub & Lab: update Lou's agent icon to the attached image | bigmike/lab/MIC-772.md |
+| MIC-772 | bigMike | done | 2026-12-02 | Hub & Lab: update Lou's agent icon to the attached image | bigmike/lab/MIC-772.md |
 | MIC-771 | mail | done | 2026-12-02 | Mail: Chief Wiggum → Artie Ziff | bigmike/lab/no-project/MIC-771.md |
 | MIC-770 | bigMike | done | 2026-12-02 | Fix Aligro offer article links and audit all supermarket offer URLs | bigmike/lab/MIC-770.md |
 | MIC-769 | bigMike | done | 2026-12-02 | Add Active tasks tile to existing dashboard row | bigmike/lab/MIC-769.md |

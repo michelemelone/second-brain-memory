@@ -5,6 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-783 | Finance app | in_progress | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | MIC-783.md |
 | MIC-735 | Finance app | done | 2026-12-01 | Finance app: replace every dropdown with a modern searchable picker | MIC-735.md |
 | MIC-734 | Finance app | done | 2026-12-01 | Finance app: add 'Last month' to the default date filters | MIC-734.md |
 | MIC-732 | Finance app | done | 2026-12-01 | Finance import: generic cleaning and alignment of every movement with existing data | MIC-732.md |
