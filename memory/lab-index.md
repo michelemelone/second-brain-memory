@@ -4,9 +4,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-770 | bigMike | todo | 2026-12-02 | Fix Aligro offer article links and audit all supermarket offer URLs | bigmike/lab/MIC-770.md |
+| MIC-769 | bigMike | todo | 2026-12-02 | Add Active tasks tile to existing dashboard row | bigmike/lab/MIC-769.md |
+| MIC-768 | bigMike | todo | 2026-12-02 | Fix queued messages display above input bar and execution in chat | bigmike/lab/MIC-768.md |
+| MIC-767 | bigMike | in_progress | 2026-12-02 | Hub & Lab: review and update agent data-access permissions and role scopes (starting with CISO audit… | bigmike/lab/MIC-767.md |
 | MIC-766 | bigMike | todo | 2026-12-02 | Hub: scroll agent chat to the bottom automatically when opening a conversation | bigmike/lab/MIC-766.md |
 | MIC-765 | mail | done | 2026-12-02 | Mail app: make the Mails count in Contacts clickable to open the Inbox filtered by that sender | bigmike/lab/no-project/MIC-765.md |
-| MIC-764 | bigMike | in_progress | 2026-12-02 | Investigate and fix missing DeepSeek and OpenRouter costs | bigmike/lab/MIC-764.md |
+| MIC-764 | bigMike | todo | 2026-12-02 | Investigate and fix missing DeepSeek and OpenRouter costs | bigmike/lab/MIC-764.md |
 | MIC-763 | mail | done | 2026-12-02 | Mail app: show panel only when writing Reply, Reply All, or Forward | bigmike/lab/no-project/MIC-763.md |
 | MIC-762 | mail | done | 2026-12-02 | Mail app: make every email table sortable and add first/last page buttons | bigmike/lab/no-project/MIC-762.md |
 | MIC-761 | mail | done | 2026-12-02 | Mail Senders screen: compact inline toolbar buttons and right-side sort buttons | bigmike/lab/no-project/MIC-761.md |
