@@ -4,7 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-760 | bigMike | in_progress | 2026-12-01 | Planner 'Where to shop': show all offers (food + non-food) per supermarket, prioritized by what the… | bigmike/lab/MIC-760.md |
+| MIC-762 | mail | done | 2026-12-02 | Mail app: make every email table sortable and add first/last page buttons | bigmike/lab/no-project/MIC-762.md |
+| MIC-761 | mail | done | 2026-12-02 | Mail Senders screen: compact inline toolbar buttons and right-side sort buttons | bigmike/lab/no-project/MIC-761.md |
+| MIC-760 | bigMike | done | 2026-12-02 | Planner 'Where to shop': show all offers (food + non-food) per supermarket, prioritized by what the… | bigmike/lab/MIC-760.md |
 | MIC-759 | bigMike | done | 2026-12-01 | Otto's (ottos.ch): scan all active offers (Supermarkt + all departments) via official API | bigmike/lab/MIC-759.md |
 | MIC-758 | bigMike | done | 2026-12-01 | Coop Switzerland (coop-ch): add rappn.ch fallback when coop.ch refuses TCP connections | bigmike/lab/MIC-758.md |
 | MIC-757 | bigMike | done | 2026-12-01 | Lidl Germany (lidl-de): scan all weekly offers (grocery/food + non-food) in EUR | bigmike/lab/MIC-757.md |
