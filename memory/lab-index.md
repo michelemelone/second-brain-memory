@@ -4,7 +4,11 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-787 | bigMike | in_progress | 2026-12-02 | Lab: prevent Code Reviewer from taking developer tasks and allow up to 2 parallel runs per developer… | bigmike/lab/MIC-787.md |
+| MIC-791 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | finance/lab/MIC-791.md |
+| MIC-790 | mail | done | 2026-12-02 | Mail app: optimize Inbox SQLite queries and avoid blocking list render on count/sidebar calls | bigmike/lab/no-project/MIC-790.md |
+| MIC-789 | mail | done | 2026-12-02 | Mail app: move Restart service to right-click / long-press menu on Accounts & settings | bigmike/lab/no-project/MIC-789.md |
+| MIC-788 | mail | done | 2026-12-02 | Mail app: add a service restart button in Accounts & settings like in bigMike | bigmike/lab/no-project/MIC-788.md |
+| MIC-787 | bigMike | done | 2026-12-02 | Lab: prevent Code Reviewer from taking developer tasks and allow up to 2 parallel runs per developer… | bigmike/lab/MIC-787.md |
 | MIC-786 | Finance app | done | 2026-12-02 | Finance: No spending recorded this month | finance/lab/MIC-786.md |
 | MIC-785 | bigMike | done | 2026-12-02 | Hub: remove pin icon from agent cards and use right-click / long-press menu | bigmike/lab/MIC-785.md |
 | MIC-784 | bigMike | done | 2026-12-02 | bigMike: always display attached screenshots visibly in every chat view | bigmike/lab/MIC-784.md |

@@ -5,6 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-791 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | MIC-791.md |
 | MIC-786 | Finance app | done | 2026-12-02 | Finance: No spending recorded this month | MIC-786.md |
 | MIC-783 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | MIC-783.md |
 | MIC-735 | Finance app | done | 2026-12-01 | Finance app: replace every dropdown with a modern searchable picker | MIC-735.md |
