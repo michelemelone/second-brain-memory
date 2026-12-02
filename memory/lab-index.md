@@ -64,7 +64,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-714 | Gantry | done | 2026-11-30 | Gantry: show the models of EVERY provider configured in OpenCode (automatic groups) in Settings → AI… | gantry/lab/MIC-714.md |
 | MIC-713 | bigMike | done | 2026-11-30 | Every log line shows the date and time of the step (Lab live panel, saved run Steps, chat live log) | bigmike/lab/MIC-713.md |
 | MIC-712 | bigMike | done | 2026-11-30 | Decide, don't hang 3/3: every open finding shows its state (fixed, fix in progress, waiting for your… | bigmike/lab/MIC-712.md |
-| MIC-711 | bigMike | todo | 2026-12-02 | Hub product-choice card: buttons on the last message, gone once decided, and a 'Reply instead' butto… | bigmike/lab/MIC-711.md |
+| MIC-711 | bigMike | in_progress | 2026-12-02 | Hub product-choice card: buttons on the last message, gone once decided, and a 'Reply instead' butto… | bigmike/lab/MIC-711.md |
 | MIC-710 | bigMike | done | 2026-11-30 | Decide, don't hang 1/3: every check is a defect or a product choice, and a defect is fixed on the sp… | bigmike/lab/MIC-710.md |
 | MIC-709 | mail | done | 2026-11-30 | bigMail: Gmail-style bulk selection toolbar (select all, page banner, archive/delete/read/unread/sta… | bigmike/lab/no-project/MIC-709.md |
 | MIC-708 | bigMike | done | 2026-11-30 | Hub group threads: prove the option live, never drop a file, and make the checkbox honest | bigmike/lab/MIC-708.md |
