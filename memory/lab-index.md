@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-783 | Finance app | in_progress | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | finance/lab/MIC-783.md |
+| MIC-783 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | finance/lab/MIC-783.md |
 | MIC-782 | bigMike | done | 2026-12-02 | Add one-click Copy button to Markdown tables across all bigMike chat views | bigmike/lab/MIC-782.md |
 | MIC-781 | mail | done | 2026-12-02 | Mail app: compact mobile top bar account switcher to icon only | bigmike/lab/no-project/MIC-781.md |
 | MIC-780 | mail | done | 2026-12-02 | Mail app: implement mobile PWA Web Push notifications for new emails | bigmike/lab/no-project/MIC-780.md |
