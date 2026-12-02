@@ -4,9 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-787 | bigMike | todo | 2026-12-02 | Lab: prevent Code Reviewer from taking developer tasks and allow up to 2 parallel runs per developer… | bigmike/lab/MIC-787.md |
+| MIC-787 | bigMike | in_progress | 2026-12-02 | Lab: prevent Code Reviewer from taking developer tasks and allow up to 2 parallel runs per developer… | bigmike/lab/MIC-787.md |
 | MIC-786 | Finance app | done | 2026-12-02 | Finance: No spending recorded this month | finance/lab/MIC-786.md |
-| MIC-785 | bigMike | in_progress | 2026-12-02 | Hub: remove pin icon from agent cards and use right-click / long-press menu | bigmike/lab/MIC-785.md |
+| MIC-785 | bigMike | done | 2026-12-02 | Hub: remove pin icon from agent cards and use right-click / long-press menu | bigmike/lab/MIC-785.md |
 | MIC-784 | bigMike | done | 2026-12-02 | bigMike: always display attached screenshots visibly in every chat view | bigmike/lab/MIC-784.md |
 | MIC-783 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | finance/lab/MIC-783.md |
 | MIC-782 | bigMike | done | 2026-12-02 | Add one-click Copy button to Markdown tables across all bigMike chat views | bigmike/lab/MIC-782.md |
