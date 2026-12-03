@@ -4,6 +4,11 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-796 | bigMike | todo | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-796.md |
+| MIC-795 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-795.md |
+| MIC-794 | bigMike | in_progress | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-794.md |
+| MIC-793 | bigMike | done | 2026-12-03 | bigMike: Professor Frink → Artie Ziff | bigmike/lab/MIC-793.md |
+| MIC-792 | mail | done | 2026-12-02 | Mail: bigMike → Artie Ziff | bigmike/lab/no-project/MIC-792.md |
 | MIC-791 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | finance/lab/MIC-791.md |
 | MIC-790 | mail | done | 2026-12-02 | Mail app: optimize Inbox SQLite queries and avoid blocking list render on count/sidebar calls | bigmike/lab/no-project/MIC-790.md |
 | MIC-789 | mail | done | 2026-12-02 | Mail app: move Restart service to right-click / long-press menu on Accounts & settings | bigmike/lab/no-project/MIC-789.md |
