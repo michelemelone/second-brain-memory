@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-806 | mail | done | 2026-12-03 | Mail: "Report as not spam" (reading banner, row action, bulk) and the mirror "Report spam" | bigmike/lab/no-project/MIC-806.md |
 | MIC-805 | beedme-Server | done | 2026-12-03 | Clean up safe-to-delete caches and stale files in /home/beedme | beedme-server/lab/MIC-805.md |
 | MIC-804 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-804.md |
 | MIC-803 | personal-assistant | done | 2026-12-03 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-803.md |
