@@ -12,7 +12,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-800 | bigMike | done | 2026-12-03 | Hub layout: minimal 72px avatar rail on auto-fit, hideable right panel, and accessible Auto-fit butt… | bigmike/lab/MIC-800.md |
 | MIC-799 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-799.md |
 | MIC-798 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-798.md |
-| MIC-797 | mail | todo | 2026-12-03 | bigMail: make startup and the Inbox really fast at ~34,000 mails (implement the MIC-797 plan) | bigmike/lab/no-project/MIC-797.md |
+| MIC-797 | mail | done | 2026-12-03 | bigMail: make startup and the Inbox really fast at ~34,000 mails (implement the MIC-797 plan) | bigmike/lab/no-project/MIC-797.md |
 | MIC-796 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-796.md |
 | MIC-795 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-795.md |
 | MIC-794 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-794.md |
