@@ -5,6 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-805 | beedme-Server | todo | 2026-12-03 | Clean up safe-to-delete caches and stale files in /home/beedme | MIC-805.md |
 | MIC-504 | beedme-Server | done | 2026-11-26 | Update the Homepage (home.beedme.online) with all the apps | MIC-504.md |
 | MIC-372 | beedme-Server | done | 2026-11-20 | Services: a crash loop can never run silently for hours — systemd limits plus a visible alert | MIC-372.md |
 | MIC-326 | beedme-Server | done | 2026-11-19 | Server: delete Paperclip (the old external app) completely, never the bigMike Lab | MIC-326.md |

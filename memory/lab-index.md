@@ -4,8 +4,15 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-798 | bigMike | in_progress | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-798.md |
-| MIC-797 | mail | done | 2026-12-03 | Mail app: analyze startup loading bottlenecks and unnecessary boot requests | bigmike/lab/no-project/MIC-797.md |
+| MIC-805 | beedme-Server | todo | 2026-12-03 | Clean up safe-to-delete caches and stale files in /home/beedme | beedme-server/lab/MIC-805.md |
+| MIC-804 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-804.md |
+| MIC-803 | personal-assistant | done | 2026-12-03 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-803.md |
+| MIC-802 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-802.md |
+| MIC-801 | bigMike | done | 2026-12-03 | Hub chat: Edit button restores message attachments into composer | bigmike/lab/MIC-801.md |
+| MIC-800 | bigMike | done | 2026-12-03 | Hub layout: minimal 72px avatar rail on auto-fit, hideable right panel, and accessible Auto-fit butt… | bigmike/lab/MIC-800.md |
+| MIC-799 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-799.md |
+| MIC-798 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-798.md |
+| MIC-797 | mail | todo | 2026-12-03 | bigMail: make startup and the Inbox really fast at ~34,000 mails (implement the MIC-797 plan) | bigmike/lab/no-project/MIC-797.md |
 | MIC-796 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-796.md |
 | MIC-795 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-795.md |
 | MIC-794 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-794.md |
