@@ -4,9 +4,11 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-796 | bigMike | todo | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-796.md |
+| MIC-798 | bigMike | in_progress | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-798.md |
+| MIC-797 | mail | done | 2026-12-03 | Mail app: analyze startup loading bottlenecks and unnecessary boot requests | bigmike/lab/no-project/MIC-797.md |
+| MIC-796 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-796.md |
 | MIC-795 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-795.md |
-| MIC-794 | bigMike | in_progress | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-794.md |
+| MIC-794 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-794.md |
 | MIC-793 | bigMike | done | 2026-12-03 | bigMike: Professor Frink → Artie Ziff | bigmike/lab/MIC-793.md |
 | MIC-792 | mail | done | 2026-12-02 | Mail: bigMike → Artie Ziff | bigmike/lab/no-project/MIC-792.md |
 | MIC-791 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | finance/lab/MIC-791.md |
