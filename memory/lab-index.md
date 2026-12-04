@@ -4,12 +4,14 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-816 | bigMike | todo | 2026-12-04 | Hub: a live browser for every Lab run — watch the agent work and take the mouse | bigmike/lab/MIC-816.md |
+| MIC-815 | bigMike | in_progress | 2026-12-04 | Lab organization: one full-stack owner per app, from 26 agents to about 17 | bigmike/lab/MIC-815.md |
 | MIC-814 | bigMike | todo | 2026-12-04 | Learning loop: every proactive action and its outcome saved to the brain, and used to improve proact… | bigmike/lab/MIC-814.md |
 | MIC-813 | bigMike | in_progress | 2026-12-04 | Planner proactivity: parcels and payments reach 'Needs you' with a push, and close themselves | bigmike/lab/MIC-813.md |
 | MIC-812 | second-brain-app | done | 2026-12-04 | Warehouse: read the published Mail data, end the 'Mail database not found' failures | bigmike/lab/no-project/MIC-812.md |
 | MIC-811 | mail | done | 2026-12-04 | Mail: publish the live mail data for the central warehouse (read-only, no secrets) | bigmike/lab/no-project/MIC-811.md |
 | MIC-810 | bigMike | done | 2026-12-04 | Mail data freshness: the warehouse reads the live Mail database again (umbrella) | bigmike/lab/MIC-810.md |
-| MIC-809 | mail | in_progress | 2026-12-04 | Mail: Lisa → Artie Ziff | bigmike/lab/no-project/MIC-809.md |
+| MIC-809 | mail | done | 2026-12-04 | Mail: Lisa → Artie Ziff | bigmike/lab/no-project/MIC-809.md |
 | MIC-808 | mail | done | 2026-12-04 | Mail: Lisa → Artie Ziff | bigmike/lab/no-project/MIC-808.md |
 | MIC-807 | mail | done | 2026-12-03 | Mail: bigMike → Artie Ziff | bigmike/lab/no-project/MIC-807.md |
 | MIC-806 | mail | done | 2026-12-03 | Mail: "Report as not spam" (reading banner, row action, bulk) and the mirror "Report spam" | bigmike/lab/no-project/MIC-806.md |
