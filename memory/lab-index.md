@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-819 | mail | todo | 2026-12-04 | Review: Skinner checks the MIC-818 Mail ownership section (MIC-815 trial) | bigmike/lab/no-project/MIC-819.md |
+| MIC-819 | mail | in_progress | 2026-12-04 | Review: Skinner checks the MIC-818 Mail ownership section (MIC-815 trial) | bigmike/lab/no-project/MIC-819.md |
 | MIC-818 | mail | done | 2026-12-04 | Mail: document the full-stack ownership in docs/agent-rules.md | bigmike/lab/no-project/MIC-818.md |
 | MIC-817 | bigMike | todo | 2026-12-04 | Lab: agent settings at a glance — an icon gallery and every field the owner can edit | bigmike/lab/MIC-817.md |
 | MIC-816 | bigMike | todo | 2026-12-04 | Hub: a live browser for every Lab run — watch the agent work and take the mouse | bigmike/lab/MIC-816.md |
