@@ -4,12 +4,12 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-819 | mail | in_progress | 2026-12-04 | Review: Skinner checks the MIC-818 Mail ownership section (MIC-815 trial) | bigmike/lab/no-project/MIC-819.md |
+| MIC-819 | mail | todo | 2026-12-04 | Review: Skinner checks the MIC-818 Mail ownership section (MIC-815 trial) | bigmike/lab/no-project/MIC-819.md |
 | MIC-818 | mail | done | 2026-12-04 | Mail: document the full-stack ownership in docs/agent-rules.md | bigmike/lab/no-project/MIC-818.md |
 | MIC-817 | bigMike | todo | 2026-12-04 | Lab: agent settings at a glance — an icon gallery and every field the owner can edit | bigmike/lab/MIC-817.md |
 | MIC-816 | bigMike | todo | 2026-12-04 | Hub: a live browser for every Lab run — watch the agent work and take the mouse | bigmike/lab/MIC-816.md |
 | MIC-815 | bigMike | todo | 2026-12-04 | Lab organization: one full-stack owner per app, from 26 agents to about 17 | bigmike/lab/MIC-815.md |
-| MIC-814 | bigMike | todo | 2026-12-04 | Learning loop: every proactive action and its outcome saved to the brain, and used to improve proact… | bigmike/lab/MIC-814.md |
+| MIC-814 | bigMike | in_progress | 2026-12-04 | Learning loop: every proactive action and its outcome saved to the brain, and used to improve proact… | bigmike/lab/MIC-814.md |
 | MIC-813 | bigMike | done | 2026-12-04 | Planner proactivity: parcels and payments reach 'Needs you' with a push, and close themselves | bigmike/lab/MIC-813.md |
 | MIC-812 | second-brain-app | done | 2026-12-04 | Warehouse: read the published Mail data, end the 'Mail database not found' failures | bigmike/lab/no-project/MIC-812.md |
 | MIC-811 | mail | done | 2026-12-04 | Mail: publish the live mail data for the central warehouse (read-only, no secrets) | bigmike/lab/no-project/MIC-811.md |
