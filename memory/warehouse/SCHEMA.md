@@ -1,6 +1,6 @@
 # Warehouse Schema Manifest
 
-Generated: 2026-12-04T13:00:16.101Z
+Generated: 2026-12-04T13:30:17.623Z
 Location: `/home/beedme/data/workspace/second-brain/memory/warehouse`
 
 ## Database Files Map
@@ -93,22 +93,22 @@ Agents should query the warehouse via `programs/bin/bigmike-data` (read-only) fo
 | `home_assistant_entities` | home_assistant | 21 | 2026-12-04T02:00:26.019Z | Entity count per domain (light, switch, sensor...) read with GET /api/states |
 | `home_assistant_files` | home_assistant | 0 | 2026-12-04T02:00:26.019Z | Configuration and backup files found in the home-assistant folder: name, size, modified time (never contents) |
 | `home_assistant_instance` | home_assistant | 6 | 2026-12-04T02:00:26.019Z | Key/value summary of the instance configuration (version, time zone, components) and of the local folder (config/backup file count) |
-| `mail_accounts` | mail | 2 | 2026-12-04T13:00:16.040Z | Connected mailboxes (provider, address, status, access level); OAuth tokens are never copied. |
-| `mail_actions_log` | mail | 157 | 2026-12-04T13:00:16.040Z | Log of actions proposed or applied on messages (action, detail JSON, actor, status, undo time). |
-| `mail_classifications` | mail | 34854 | 2026-12-04T13:00:16.040Z | AI/rule classification of messages: category, confidence, source, reason and time. |
-| `mail_drafts` | mail | 0 | 2026-12-04T13:00:16.040Z | Reply drafts prepared for messages (recipient, subject, body, tone, status). |
-| `mail_labels` | mail | 46 | 2026-12-04T13:00:16.040Z | Labels of each mailbox (provider label id, name, system or user kind). |
-| `mail_message_labels` | mail | 0 | 2026-12-04T13:00:16.040Z | Link table message to label (id = message_id:label_id); the source link table is empty, so see mail_messages.label_ids. |
-| `mail_messages` | mail | 34854 | 2026-12-04T13:00:16.040Z | Every email message with real source columns (from_addr, from_email, to_addrs JSON, subject, snippet, received_at ISO, unread, label_ids JSON, size, thread_id, ai_checked); no bodies. |
-| `mail_sync_log` | mail | 430 | 2026-12-04T13:00:16.040Z | History of the mail app's own Gmail sync runs (trigger, kind, fetched, removed, classified, status, detail). |
-| `mail_sync_state` | mail | 2 | 2026-12-04T13:00:16.040Z | Per-mailbox sync progress (history id, full sync done, last sync time, status, error); page tokens are not copied. |
+| `mail_accounts` | mail | 2 | 2026-12-04T13:30:17.568Z | Connected mailboxes (provider, address, status, access level); OAuth tokens are never copied. |
+| `mail_actions_log` | mail | 157 | 2026-12-04T13:30:17.568Z | Log of actions proposed or applied on messages (action, detail JSON, actor, status, undo time). |
+| `mail_classifications` | mail | 34854 | 2026-12-04T13:30:17.568Z | AI/rule classification of messages: category, confidence, source, reason and time. |
+| `mail_drafts` | mail | 0 | 2026-12-04T13:30:17.568Z | Reply drafts prepared for messages (recipient, subject, body, tone, status). |
+| `mail_labels` | mail | 46 | 2026-12-04T13:30:17.568Z | Labels of each mailbox (provider label id, name, system or user kind). |
+| `mail_message_labels` | mail | 0 | 2026-12-04T13:30:17.568Z | Link table message to label (id = message_id:label_id); the source link table is empty, so see mail_messages.label_ids. |
+| `mail_messages` | mail | 34854 | 2026-12-04T13:30:17.568Z | Every email message with real source columns (from_addr, from_email, to_addrs JSON, subject, snippet, received_at ISO, unread, label_ids JSON, size, thread_id, ai_checked); no bodies. |
+| `mail_sync_log` | mail | 434 | 2026-12-04T13:30:17.568Z | History of the mail app's own Gmail sync runs (trigger, kind, fetched, removed, classified, status, detail). |
+| `mail_sync_state` | mail | 2 | 2026-12-04T13:30:17.568Z | Per-mailbox sync progress (history id, full sync done, last sync time, status, error); page tokens are not copied. |
 | `media_library` | media | 3 | 2026-12-04T02:00:26.459Z | Per media service: kind, item count, whether the service answered, the error if not and when it was read (read-only GET) |
-| `sync_log` | warehouse | 275 | 2026-12-04T13:00:16.101Z | Audit log of every warehouse sync run (app, timestamps, row counts, errors, status). |
-| `warehouse_apps` | warehouse | 20 | 2026-12-04T13:00:16.101Z | Registry of every workspace folder: adapter, status (ok, no_structured_data, error, ignored), source paths, last sync, rows, last error and the scan proof. |
-| `warehouse_coverage` | warehouse | 0 | 2026-12-04T13:00:16.101Z | Coverage check result of the last sync: workspace folders without a warehouse_apps entry or with status error (empty = full coverage). |
-| `warehouse_generic_tables` | warehouse | 0 | 2026-12-04T13:00:16.101Z | Tables created by the generic adapter: folder, source file, kind and row count. |
-| `warehouse_jobs` | warehouse | 2 | 2026-12-04T13:00:16.101Z | Scheduled warehouse sync jobs (default: weekly, Friday 03:00): app (empty = all), cron, enabled flag and last run result. |
-| `warehouse_tables` | warehouse | 80 | 2026-12-04T13:00:16.101Z | Registry of warehouse tables with owning app and one-line meaning. |
+| `sync_log` | warehouse | 281 | 2026-12-04T13:30:17.623Z | Audit log of every warehouse sync run (app, timestamps, row counts, errors, status). |
+| `warehouse_apps` | warehouse | 20 | 2026-12-04T13:30:17.623Z | Registry of every workspace folder: adapter, status (ok, no_structured_data, error, ignored), source paths, last sync, rows, last error and the scan proof. |
+| `warehouse_coverage` | warehouse | 0 | 2026-12-04T13:30:17.623Z | Coverage check result of the last sync: workspace folders without a warehouse_apps entry or with status error (empty = full coverage). |
+| `warehouse_generic_tables` | warehouse | 0 | 2026-12-04T13:30:17.623Z | Tables created by the generic adapter: folder, source file, kind and row count. |
+| `warehouse_jobs` | warehouse | 2 | 2026-12-04T13:30:17.623Z | Scheduled warehouse sync jobs (default: weekly, Friday 03:00): app (empty = all), cron, enabled flag and last run result. |
+| `warehouse_tables` | warehouse | 80 | 2026-12-04T13:30:17.623Z | Registry of warehouse tables with owning app and one-line meaning. |
 
 ## Column Definitions
 
