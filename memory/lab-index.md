@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-841 | bigMike | todo | 2026-12-05 | API keys held by a separate system user: agents use them through commands, never read them | bigmike/lab/MIC-841.md |
-| MIC-840 | bigMike | todo | 2026-12-05 | Review: Skinner reviews the second MIC-823 dictation history change | bigmike/lab/MIC-840.md |
+| MIC-840 | bigMike | in_progress | 2026-12-05 | Review: Skinner reviews the second MIC-823 dictation history change | bigmike/lab/MIC-840.md |
 | MIC-839 | bigMike | todo | 2026-12-05 | Hub: bigMike's conversation is the real Chat, with the same powers | bigmike/lab/MIC-839.md |
 | MIC-838 | bigMike | todo | 2026-12-05 | One rule for models: a single global chain for Chat, Hub and Lab, with a readable no-secrets view | bigmike/lab/MIC-838.md |
 | MIC-837 | bigMike | done | 2026-12-05 | Review: Skinner reviews the MIC-826 shared dictation widget | bigmike/lab/MIC-837.md |
@@ -15,13 +15,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-832 | bigMike | todo | 2026-12-05 | bigMike Hub: a message waits for attachments that are still uploading, then sends | bigmike/lab/MIC-832.md |
 | MIC-831 | second-brain-app | todo | 2026-12-05 | Second Brain: remove the unused chat and voice code | bigmike/lab/no-project/MIC-831.md |
 | MIC-830 | bigMike | todo | 2026-12-05 | bigMike Hub: add the microphone to the remaining prompt fields | bigmike/lab/MIC-830.md |
-| MIC-829 | Gantry | in_progress | 2026-12-05 | Gantry: switch the chat input to the shared dictation widget | gantry/lab/MIC-829.md |
+| MIC-829 | Gantry | todo | 2026-12-05 | Gantry: switch the chat input to the shared dictation widget | gantry/lab/MIC-829.md |
 | MIC-828 | Health portal | todo | 2026-12-05 | Health: replace the built-in chat's old microphone with the shared widget | health/lab/MIC-828.md |
 | MIC-827 | mail | todo | 2026-12-05 | Mail: add the shared microphone to the three AI prompt fields | bigmike/lab/no-project/MIC-827.md |
 | MIC-826 | bigMike | done | 2026-12-05 | Publish the shared dictation widget (/embed/mic) in bigMike as the workspace template | bigmike/lab/MIC-826.md |
 | MIC-825 | bigMike | done | 2026-12-05 | Review: Skinner reviews the MIC-823 dictation history change | bigmike/lab/MIC-825.md |
 | MIC-824 | mail | done | 2026-12-05 | Mail: bigMike → Smithers | bigmike/lab/no-project/MIC-824.md |
-| MIC-823 | bigMike | todo | 2026-12-05 | bigMike Hub: long-press or right-click the microphone to browse all past transcripts, loading 20 at… | bigmike/lab/MIC-823.md |
+| MIC-823 | bigMike | in_progress | 2026-12-05 | bigMike Hub: long-press or right-click the microphone to browse all past transcripts, loading 20 at… | bigmike/lab/MIC-823.md |
 | MIC-822 | bigMike | done | 2026-12-05 | Terminal commands claude-deepseek and claude-openrouter, and opencode, using the bigMike API keys | bigmike/lab/MIC-822.md |
 | MIC-821 | bigMike | done | 2026-12-05 | Keep bigMike and Gantry running: Restart=always on both user services | bigmike/lab/MIC-821.md |
 | MIC-820 | bigMike | done | 2026-12-05 | bigMike Hub: live streaming dictation with Deepgram Nova-3 (EU endpoint) | bigmike/lab/MIC-820.md |
