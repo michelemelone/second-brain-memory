@@ -29,7 +29,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-820 | bigMike | done | 2026-12-05 | bigMike Hub: live streaming dictation with Deepgram Nova-3 (EU endpoint) | bigmike/lab/MIC-820.md |
 | MIC-819 | mail | done | 2026-12-04 | Review: Skinner checks the MIC-818 Mail ownership section (MIC-815 trial) | bigmike/lab/no-project/MIC-819.md |
 | MIC-818 | mail | done | 2026-12-04 | Mail: document the full-stack ownership in docs/agent-rules.md | bigmike/lab/no-project/MIC-818.md |
-| MIC-817 | bigMike | todo | 2026-12-05 | Lab: agent settings at a glance — an icon gallery and every field the owner can edit | bigmike/lab/MIC-817.md |
+| MIC-817 | bigMike | in_progress | 2026-12-05 | Lab: agent settings at a glance — an icon gallery and every field the owner can edit | bigmike/lab/MIC-817.md |
 | MIC-816 | bigMike | done | 2026-12-04 | Hub: a live browser for every Lab run — watch the agent work and take the mouse | bigmike/lab/MIC-816.md |
 | MIC-815 | bigMike | done | 2026-12-04 | Lab organization: one full-stack owner per app, from 26 agents to about 17 | bigmike/lab/MIC-815.md |
 | MIC-814 | bigMike | done | 2026-12-04 | Learning loop: every proactive action and its outcome saved to the brain, and used to improve proact… | bigmike/lab/MIC-814.md |
