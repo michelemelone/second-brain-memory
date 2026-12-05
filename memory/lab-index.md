@@ -4,3 +4,814 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-842 | bigMike | todo | 2026-12-05 | Permissions: beedme leaves the docker, lxd and libvirt groups; agents use a short list of allowed co… | bigmike/lab/MIC-842.md |
+| MIC-841 | bigMike | todo | 2026-12-05 | API keys held by a separate system user: agents use them through commands, never read them | bigmike/lab/MIC-841.md |
+| MIC-840 | bigMike | in_progress | 2026-12-05 | Review: Skinner reviews the second MIC-823 dictation history change | bigmike/lab/MIC-840.md |
+| MIC-839 | bigMike | todo | 2026-12-05 | Hub: bigMike's conversation is the real Chat, with the same powers | bigmike/lab/MIC-839.md |
+| MIC-838 | bigMike | todo | 2026-12-05 | One rule for models: a single global chain for Chat, Hub and Lab, with a readable no-secrets view | bigmike/lab/MIC-838.md |
+| MIC-837 | bigMike | done | 2026-12-05 | Review: Skinner reviews the MIC-826 shared dictation widget | bigmike/lab/MIC-837.md |
+| MIC-835 | bigMike | todo | 2026-12-05 | One quota circle in Chat, Hub and Lab with a live remaining-quota panel; remove the other quota rows | bigmike/lab/MIC-835.md |
+| MIC-834 | bigMike | done | 2026-12-05 | Audit API keys and configuration, and centralise local config in the AI Agent folder | bigmike/lab/MIC-834.md |
+| MIC-833 | bigMike | in_progress | 2026-12-05 | bigMike: AI Voice settings, screen stays on while dictating, recordings up to 10 minutes | bigmike/lab/MIC-833.md |
+| MIC-832 | bigMike | todo | 2026-12-05 | bigMike Hub: a message waits for attachments that are still uploading, then sends | bigmike/lab/MIC-832.md |
+| MIC-831 | second-brain-app | in_progress | 2026-12-05 | Second Brain: remove the unused chat and voice code | bigmike/lab/no-project/MIC-831.md |
+| MIC-830 | bigMike | todo | 2026-12-05 | bigMike Hub: add the microphone to the remaining prompt fields | bigmike/lab/MIC-830.md |
+| MIC-829 | Gantry | done | 2026-12-05 | Gantry: switch the chat input to the shared dictation widget | gantry/lab/MIC-829.md |
+| MIC-828 | Health portal | in_progress | 2026-12-05 | Health: replace the built-in chat's old microphone with the shared widget | health/lab/MIC-828.md |
+| MIC-827 | mail | in_progress | 2026-12-05 | Mail: add the shared microphone to the three AI prompt fields | bigmike/lab/no-project/MIC-827.md |
+| MIC-826 | bigMike | done | 2026-12-05 | Publish the shared dictation widget (/embed/mic) in bigMike as the workspace template | bigmike/lab/MIC-826.md |
+| MIC-825 | bigMike | done | 2026-12-05 | Review: Skinner reviews the MIC-823 dictation history change | bigmike/lab/MIC-825.md |
+| MIC-824 | mail | done | 2026-12-05 | Mail: bigMike → Smithers | bigmike/lab/no-project/MIC-824.md |
+| MIC-823 | bigMike | in_progress | 2026-12-05 | bigMike Hub: long-press or right-click the microphone to browse all past transcripts, loading 20 at… | bigmike/lab/MIC-823.md |
+| MIC-822 | bigMike | done | 2026-12-05 | Terminal commands claude-deepseek and claude-openrouter, and opencode, using the bigMike API keys | bigmike/lab/MIC-822.md |
+| MIC-821 | bigMike | done | 2026-12-05 | Keep bigMike and Gantry running: Restart=always on both user services | bigmike/lab/MIC-821.md |
+| MIC-820 | bigMike | done | 2026-12-05 | bigMike Hub: live streaming dictation with Deepgram Nova-3 (EU endpoint) | bigmike/lab/MIC-820.md |
+| MIC-819 | mail | done | 2026-12-04 | Review: Skinner checks the MIC-818 Mail ownership section (MIC-815 trial) | bigmike/lab/no-project/MIC-819.md |
+| MIC-818 | mail | done | 2026-12-04 | Mail: document the full-stack ownership in docs/agent-rules.md | bigmike/lab/no-project/MIC-818.md |
+| MIC-817 | bigMike | done | 2026-12-04 | Lab: agent settings at a glance — an icon gallery and every field the owner can edit | bigmike/lab/MIC-817.md |
+| MIC-816 | bigMike | done | 2026-12-04 | Hub: a live browser for every Lab run — watch the agent work and take the mouse | bigmike/lab/MIC-816.md |
+| MIC-815 | bigMike | done | 2026-12-04 | Lab organization: one full-stack owner per app, from 26 agents to about 17 | bigmike/lab/MIC-815.md |
+| MIC-814 | bigMike | done | 2026-12-04 | Learning loop: every proactive action and its outcome saved to the brain, and used to improve proact… | bigmike/lab/MIC-814.md |
+| MIC-813 | bigMike | done | 2026-12-04 | Planner proactivity: parcels and payments reach 'Needs you' with a push, and close themselves | bigmike/lab/MIC-813.md |
+| MIC-812 | second-brain-app | done | 2026-12-04 | Warehouse: read the published Mail data, end the 'Mail database not found' failures | bigmike/lab/no-project/MIC-812.md |
+| MIC-811 | mail | done | 2026-12-04 | Mail: publish the live mail data for the central warehouse (read-only, no secrets) | bigmike/lab/no-project/MIC-811.md |
+| MIC-810 | bigMike | done | 2026-12-04 | Mail data freshness: the warehouse reads the live Mail database again (umbrella) | bigmike/lab/MIC-810.md |
+| MIC-809 | mail | done | 2026-12-04 | Mail: Lisa → Artie Ziff | bigmike/lab/no-project/MIC-809.md |
+| MIC-808 | mail | done | 2026-12-04 | Mail: Lisa → Artie Ziff | bigmike/lab/no-project/MIC-808.md |
+| MIC-807 | mail | done | 2026-12-03 | Mail: bigMike → Artie Ziff | bigmike/lab/no-project/MIC-807.md |
+| MIC-806 | mail | done | 2026-12-03 | Mail: "Report as not spam" (reading banner, row action, bulk) and the mirror "Report spam" | bigmike/lab/no-project/MIC-806.md |
+| MIC-805 | beedme-Server | done | 2026-12-03 | Clean up safe-to-delete caches and stale files in /home/beedme | beedme-server/lab/MIC-805.md |
+| MIC-804 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-804.md |
+| MIC-803 | personal-assistant | done | 2026-12-03 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-803.md |
+| MIC-802 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-802.md |
+| MIC-801 | bigMike | done | 2026-12-03 | Hub chat: Edit button restores message attachments into composer | bigmike/lab/MIC-801.md |
+| MIC-800 | bigMike | done | 2026-12-03 | Hub layout: minimal 72px avatar rail on auto-fit, hideable right panel, and accessible Auto-fit butt… | bigmike/lab/MIC-800.md |
+| MIC-799 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-799.md |
+| MIC-798 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-798.md |
+| MIC-797 | mail | done | 2026-12-03 | bigMail: make startup and the Inbox really fast at ~34,000 mails (implement the MIC-797 plan) | bigmike/lab/no-project/MIC-797.md |
+| MIC-796 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-796.md |
+| MIC-795 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-795.md |
+| MIC-794 | bigMike | done | 2026-12-03 | bigMike: bigMike → Artie Ziff | bigmike/lab/MIC-794.md |
+| MIC-793 | bigMike | done | 2026-12-03 | bigMike: Professor Frink → Artie Ziff | bigmike/lab/MIC-793.md |
+| MIC-792 | mail | done | 2026-12-02 | Mail: bigMike → Artie Ziff | bigmike/lab/no-project/MIC-792.md |
+| MIC-791 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | finance/lab/MIC-791.md |
+| MIC-790 | mail | done | 2026-12-02 | Mail app: optimize Inbox SQLite queries and avoid blocking list render on count/sidebar calls | bigmike/lab/no-project/MIC-790.md |
+| MIC-789 | mail | done | 2026-12-02 | Mail app: move Restart service to right-click / long-press menu on Accounts & settings | bigmike/lab/no-project/MIC-789.md |
+| MIC-788 | mail | done | 2026-12-02 | Mail app: add a service restart button in Accounts & settings like in bigMike | bigmike/lab/no-project/MIC-788.md |
+| MIC-787 | bigMike | done | 2026-12-02 | Lab: prevent Code Reviewer from taking developer tasks and allow up to 2 parallel runs per developer… | bigmike/lab/MIC-787.md |
+| MIC-786 | Finance app | done | 2026-12-02 | Finance: No spending recorded this month | finance/lab/MIC-786.md |
+| MIC-785 | bigMike | done | 2026-12-02 | Hub: remove pin icon from agent cards and use right-click / long-press menu | bigmike/lab/MIC-785.md |
+| MIC-784 | bigMike | done | 2026-12-02 | bigMike: always display attached screenshots visibly in every chat view | bigmike/lab/MIC-784.md |
+| MIC-783 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | finance/lab/MIC-783.md |
+| MIC-782 | bigMike | done | 2026-12-02 | Add one-click Copy button to Markdown tables across all bigMike chat views | bigmike/lab/MIC-782.md |
+| MIC-781 | mail | done | 2026-12-02 | Mail app: compact mobile top bar account switcher to icon only | bigmike/lab/no-project/MIC-781.md |
+| MIC-780 | mail | done | 2026-12-02 | Mail app: implement mobile PWA Web Push notifications for new emails | bigmike/lab/no-project/MIC-780.md |
+| MIC-779 | mail | done | 2026-12-02 | Mail app: redesign mobile inbox layout to match the Gmail mobile app | bigmike/lab/no-project/MIC-779.md |
+| MIC-778 | bigMike | done | 2026-12-02 | Hub & Chat: render task keys, chat links, and attachments as proper clickable internal links | bigmike/lab/MIC-778.md |
+| MIC-777 | bigMike | done | 2026-12-02 | Hub & Lab: update and pixelate Lou's agent icon using the new attached image | bigmike/lab/MIC-777.md |
+| MIC-776 | bigMike | done | 2026-12-02 | Hub & Navigation: dedicated full-path URLs per agent page and per-tab state persistence | bigmike/lab/MIC-776.md |
+| MIC-775 | bigMike | done | 2026-12-02 | Hub: post a new agent message with the created Lab task key after handoff approval | bigmike/lab/MIC-775.md |
+| MIC-774 | mail | done | 2026-12-02 | Mail: Chief Wiggum → Artie Ziff | bigmike/lab/no-project/MIC-774.md |
+| MIC-773 | mail | done | 2026-12-02 | Mail app: clearly show which account each email belongs to with an identifying icon | bigmike/lab/no-project/MIC-773.md |
+| MIC-772 | bigMike | done | 2026-12-02 | Hub & Lab: update Lou's agent icon to the attached image | bigmike/lab/MIC-772.md |
+| MIC-771 | mail | done | 2026-12-02 | Mail: Chief Wiggum → Artie Ziff | bigmike/lab/no-project/MIC-771.md |
+| MIC-770 | bigMike | done | 2026-12-02 | Fix Aligro offer article links and audit all supermarket offer URLs | bigmike/lab/MIC-770.md |
+| MIC-769 | bigMike | done | 2026-12-02 | Add Active tasks tile to existing dashboard row | bigmike/lab/MIC-769.md |
+| MIC-768 | bigMike | done | 2026-12-02 | Fix queued messages display above input bar and execution in chat | bigmike/lab/MIC-768.md |
+| MIC-767 | bigMike | done | 2026-12-02 | Hub & Lab: review and update agent data-access permissions and role scopes (starting with CISO audit… | bigmike/lab/MIC-767.md |
+| MIC-766 | bigMike | done | 2026-12-02 | Hub: scroll agent chat to the bottom automatically when opening a conversation | bigmike/lab/MIC-766.md |
+| MIC-765 | mail | done | 2026-12-02 | Mail app: make the Mails count in Contacts clickable to open the Inbox filtered by that sender | bigmike/lab/no-project/MIC-765.md |
+| MIC-764 | bigMike | done | 2026-12-02 | Investigate and fix missing DeepSeek and OpenRouter costs | bigmike/lab/MIC-764.md |
+| MIC-763 | mail | done | 2026-12-02 | Mail app: show panel only when writing Reply, Reply All, or Forward | bigmike/lab/no-project/MIC-763.md |
+| MIC-762 | mail | done | 2026-12-02 | Mail app: make every email table sortable and add first/last page buttons | bigmike/lab/no-project/MIC-762.md |
+| MIC-761 | mail | done | 2026-12-02 | Mail Senders screen: compact inline toolbar buttons and right-side sort buttons | bigmike/lab/no-project/MIC-761.md |
+| MIC-760 | bigMike | done | 2026-12-02 | Planner 'Where to shop': show all offers (food + non-food) per supermarket, prioritized by what the… | bigmike/lab/MIC-760.md |
+| MIC-759 | bigMike | done | 2026-12-01 | Otto's (ottos.ch): scan all active offers (Supermarkt + all departments) via official API | bigmike/lab/MIC-759.md |
+| MIC-758 | bigMike | done | 2026-12-01 | Coop Switzerland (coop-ch): add rappn.ch fallback when coop.ch refuses TCP connections | bigmike/lab/MIC-758.md |
+| MIC-757 | bigMike | done | 2026-12-01 | Lidl Germany (lidl-de): scan all weekly offers (grocery/food + non-food) in EUR | bigmike/lab/MIC-757.md |
+| MIC-756 | bigMike | done | 2026-12-02 | Close the loop: a delivered Lab task reports back into the Hub conversation that commissioned it | bigmike/lab/MIC-756.md |
+| MIC-755 | Health portal | done | 2026-12-01 | Health: Rainier Wolfcastle → Dr. Hibbert, Dr. Nick, bigMike | health/lab/MIC-755.md |
+| MIC-754 | bigMike | done | 2026-12-01 | End-to-end proof: the trainer's Health request becomes a card and a Lab task, live | bigmike/lab/MIC-754.md |
+| MIC-753 | bigMike | done | 2026-12-01 | The guard that keeps development work off the owner works in Italian too | bigmike/lab/MIC-753.md |
+| MIC-752 | bigMike | done | 2026-12-01 | Every agent knows who does what: role, skills and a who-to-call-for-what map in the colleague direct… | bigmike/lab/MIC-752.md |
+| MIC-751 | bigMike | done | 2026-12-01 | Agents hand work to the right colleague: routing follows the skill (development goes to the Developm… | bigmike/lab/MIC-751.md |
+| MIC-750 | bigMike | done | 2026-12-01 | Hub: make both sidebars resizable by dragging and add auto-sizing (auto-fit) of the columns, like MI… | bigmike/lab/MIC-750.md |
+| MIC-749 | bigMike | done | 2026-12-02 | Chat: remove the 'Send as a directive to the specialists' checkbox and use the bigMike robot logo as… | bigmike/lab/MIC-749.md |
+| MIC-748 | Health portal | done | 2026-12-01 | Allow Lunchlady Doris to log meals in nutrition.csv with a safe write path | health/lab/MIC-748.md |
+| MIC-747 | bigMike | done | 2026-12-02 | Hub: let the owner pin chosen agents to the top and group agents by org-chart area | bigmike/lab/MIC-747.md |
+| MIC-746 | bigMike | done | 2026-12-01 | Redesign the screen shown in the owner's screenshot (it looks ugly) | bigmike/lab/MIC-746.md |
+| MIC-745 | mail | done | 2026-12-01 | Home chart: rename 'To read' and separate the mails you sent | bigmike/lab/no-project/MIC-745.md |
+| MIC-744 | mail | done | 2026-12-01 | Trash dialog: explain trusted senders and keep the list and the count in agreement | bigmike/lab/no-project/MIC-744.md |
+| MIC-743 | bigMike | done | 2026-12-01 | Repository check: files of other tasks never fail a run | bigmike/lab/MIC-743.md |
+| MIC-742 | bigMike | done | 2026-12-01 | Lab gate: a report with a Not-done row never reaches the owner as Review | bigmike/lab/MIC-742.md |
+| MIC-741 | bigMike | done | 2026-12-01 | Top bar: make tab buttons visibly delimited with borders | bigmike/lab/MIC-741.md |
+| MIC-740 | mail | done | 2026-12-01 | Mail Trash: right-edge spacing so Restore all and Refresh do not touch the border | bigmike/lab/no-project/MIC-740.md |
+| MIC-739 | bigMike | done | 2026-12-01 | Planner and Hub: one live 'Needs you' view, consistent numbers, no noise | bigmike/lab/MIC-739.md |
+| MIC-738 | mail | done | 2026-12-01 | Mail: Senders groups - checkbox spacing and Trusted shield only | bigmike/lab/no-project/MIC-738.md |
+| MIC-737 | mail | done | 2026-12-01 | Mail: Deadlines and amounts must drop items closed by a later mail (parcel collected) | bigmike/lab/no-project/MIC-737.md |
+| MIC-736 | mail | done | 2026-12-01 | Mail: every dashboard chart and tile clickable, opening the exact mails (counts match) | bigmike/lab/no-project/MIC-736.md |
+| MIC-735 | Finance app | done | 2026-12-01 | Finance app: replace every dropdown with a modern searchable picker | finance/lab/MIC-735.md |
+| MIC-734 | Finance app | done | 2026-12-01 | Finance app: add 'Last month' to the default date filters | finance/lab/MIC-734.md |
+| MIC-733 | mail | done | 2026-12-01 | Mail: whole email row clickable, and row action buttons usable on phone | bigmike/lab/no-project/MIC-733.md |
+| MIC-732 | Finance app | done | 2026-12-01 | Finance import: generic cleaning and alignment of every movement with existing data | finance/lab/MIC-732.md |
+| MIC-731 | mail | done | 2026-12-01 | bigMail: the engine chain starts from the real default, and a failed chain shows its real reason, ne… | bigmike/lab/no-project/MIC-731.md |
+| MIC-730 | bigMike | done | 2026-11-30 | Hub agents can read the files of their own access row (Doris could not read nutrition.csv: 'don't as… | bigmike/lab/MIC-730.md |
+| MIC-729 | bigMike | done | 2026-11-30 | Lab: triage by Superintendent Chalmers before any task reaches the owner (R-086) | bigmike/lab/MIC-729.md |
+| MIC-728 | bigMike | done | 2026-12-01 | Overall layout 4/4: plan the next apps (Planner, Finance, Health, Memory, Mail) in the new shell | bigmike/lab/MIC-728.md |
+| MIC-727 | bigMike | done | 2026-11-30 | Overall layout 3/4: restyle the Lab in the new shell | bigmike/lab/MIC-727.md |
+| MIC-726 | bigMike | done | 2026-11-30 | Overall layout 2/4: restyle the Chat app in the new shell | bigmike/lab/MIC-726.md |
+| MIC-725 | bigMike | done | 2026-11-30 | Overall layout 1/4: app shell (left rail + contextual sidebar + top bar) with Hub restyled | bigmike/lab/MIC-725.md |
+| MIC-724 | mail | done | 2026-11-30 | Mail: trusted senders (web) - 'Never ask me again' check in cleanup and Trusted filter in Contacts | bigmike/lab/no-project/MIC-724.md |
+| MIC-723 | mail | done | 2026-11-30 | Mail: trusted senders (server) - flag on contacts, excluded from every cleanup | bigmike/lab/no-project/MIC-723.md |
+| MIC-722 | bigMike | done | 2026-11-30 | @ mention: call any Lab agent into a Hub or project chat, with the whole chat as context, so it repl… | bigmike/lab/MIC-722.md |
+| MIC-721 | bigMike | done | 2026-12-01 | Mr. Burns: supermarket offers scan and a 'where to shop' tile | bigmike/lab/MIC-721.md |
+| MIC-720 | bigMike | done | 2026-12-01 | Planner: 'my day' page with training, food, mail, money and due items, each with its source | bigmike/lab/MIC-720.md |
+| MIC-719 | bigMike | done | 2026-11-30 | Weekly plan by Luigi, Doris, Rainier and Mr. Burns: meals, shopping and max 3 workouts a week, to lo… | bigmike/lab/MIC-719.md |
+| MIC-718 | Gantry | done | 2026-11-30 | Gantry: release access token so the update check reads the private releases and updates become autom… | gantry/lab/MIC-718.md |
+| MIC-717 | Gantry | done | 2026-11-30 | Gantry: release v1.2.2 from origin/main (6fd98e50) and publish the package on GitHub and Codeberg | gantry/lab/MIC-717.md |
+| MIC-716 | bigMike | done | 2026-11-30 | Central picker must hide turned-off engines | bigmike/lab/MIC-716.md |
+| MIC-715 | Gantry | done | 2026-11-30 | Model picker must hide turned-off engines | gantry/lab/MIC-715.md |
+| MIC-714 | Gantry | done | 2026-11-30 | Gantry: show the models of EVERY provider configured in OpenCode (automatic groups) in Settings → AI… | gantry/lab/MIC-714.md |
+| MIC-713 | bigMike | done | 2026-11-30 | Every log line shows the date and time of the step (Lab live panel, saved run Steps, chat live log) | bigmike/lab/MIC-713.md |
+| MIC-712 | bigMike | done | 2026-11-30 | Decide, don't hang 3/3: every open finding shows its state (fixed, fix in progress, waiting for your… | bigmike/lab/MIC-712.md |
+| MIC-711 | bigMike | done | 2026-12-02 | Hub product-choice card: buttons on the last message, gone once decided, and a 'Reply instead' butto… | bigmike/lab/MIC-711.md |
+| MIC-710 | bigMike | done | 2026-11-30 | Decide, don't hang 1/3: every check is a defect or a product choice, and a defect is fixed on the sp… | bigmike/lab/MIC-710.md |
+| MIC-709 | mail | done | 2026-11-30 | bigMail: Gmail-style bulk selection toolbar (select all, page banner, archive/delete/read/unread/sta… | bigmike/lab/no-project/MIC-709.md |
+| MIC-708 | bigMike | done | 2026-11-30 | Hub group threads: prove the option live, never drop a file, and make the checkbox honest | bigmike/lab/MIC-708.md |
+| MIC-707 | bigMike | done | 2026-11-30 | Lab report check: read the verdict, never a bare word inside the criterion, and never park a deliver… | bigmike/lab/MIC-707.md |
+| MIC-706 | bigMike | done | 2026-11-30 | Remove 'Paperclip' from every agent, and split data/ into shared (readable status) and private (secr… | bigmike/lab/MIC-706.md |
+| MIC-705 | personal-finance | done | 2026-11-30 | Finance app: commit and push the restyling and merchant logos left unsaved since 28 November (data C… | bigmike/lab/no-project/MIC-705.md |
+| MIC-704 | bigMike | done | 2026-11-30 | Superintendent Chalmers: a quick live check after every delivery and a sweep that commits, merges an… | bigmike/lab/MIC-704.md |
+| MIC-703 | bigMike | done | 2026-11-30 | Hub agent panel: show the agent's mapping (applications, data read, files it may write) from the sam… | bigmike/lab/MIC-703.md |
+| MIC-702 | bigMike | done | 2026-11-30 | Lab > Agents: the access mapping (applications, reads, writes) visible and editable where the agents… | bigmike/lab/MIC-702.md |
+| MIC-701 | bigMike | done | 2026-11-30 | Lab > Agents: show or hide the columns of the agent table | bigmike/lab/MIC-701.md |
+| MIC-700 | bigMike | done | 2026-11-30 | Access by role: every Hub agent writes only its own files (Luigi saves the meal plan and the shoppin… | bigmike/lab/MIC-700.md |
+| MIC-699 | bigMike | done | 2026-11-30 | Seed the rules register from the whole history: every owner decision and every past incident becomes… | bigmike/lab/MIC-699.md |
+| MIC-698 | bigMike | done | 2026-11-30 | Weekly improvement loop: the portal improves itself every week from all its usage and its own rules,… | bigmike/lab/MIC-698.md |
+| MIC-697 | bigMike | done | 2026-11-30 | Lab: NEEDS INPUT only for what only the owner can do, and a waiting question never holds the rest of… | bigmike/lab/MIC-697.md |
+| MIC-696 | bigMike | done | 2026-11-30 | One rule set for Hub, chat and Lab: every agent runs with the current rules, and a check proves it | bigmike/lab/MIC-696.md |
+| MIC-695 | bigMike | done | 2026-11-30 | Lab: a lessons register for the whole portal - every error and every owner decision becomes a dated… | bigmike/lab/MIC-695.md |
+| MIC-694 | bigMike | done | 2026-11-30 | Lab agents: no run may wait forever on a background command (no marker waits, bounded commands, and… | bigmike/lab/MIC-694.md |
+| MIC-693 | bigMike | done | 2026-11-30 | Lab: a task waiting for the model quota restarts by itself at the reset, and a silent run goes back… | bigmike/lab/MIC-693.md |
+| MIC-692 | mail | done | 2026-11-29 | bigMail: Reconnect stripped the clean-up and draft permissions (read-only downgrade) - a consent mus… | bigmike/lab/no-project/MIC-692.md |
+| MIC-691 | mail | done | 2026-11-29 | bigMail: the Gmail sync must never storm the quota (page checkpoints, no metadata for label-only cha… | bigmike/lab/no-project/MIC-691.md |
+| MIC-690 | bigMike | done | 2026-11-29 | Lab flow: ask the owner only to test; wait for restart by itself; replace 'Possible stall' with the… | bigmike/lab/MIC-690.md |
+| MIC-689 | bigMike | done | 2026-11-29 | Register Home Assistant and Media center in the warehouse (developer work, not the owner's) | bigmike/lab/MIC-689.md |
+| MIC-688 | bigMike | done | 2026-11-29 | Image preview viewer: open images large, not in a small box | bigmike/lab/MIC-688.md |
+| MIC-687 | mail | done | 2026-11-30 | bigMail: use bigMike's current Home icon (BotMark) in the header, tab, app icons and manifest, repla… | bigmike/lab/no-project/MIC-687.md |
+| MIC-686 | mail | done | 2026-11-30 | bigMail: sender logo next to the name (fetched and cached by the server) and a contacts register | bigmike/lab/no-project/MIC-686.md |
+| MIC-685 | mail | done | 2026-11-29 | bigMail: unread vs read mails clearly different in dark and light theme (brighter row, bar, dot, mea… | bigmike/lab/no-project/MIC-685.md |
+| MIC-684 | mail | done | 2026-11-30 | bigMail: executor 'mark newsletters, promotions and notices as read' for the 'Clear the unread inbox… | bigmike/lab/no-project/MIC-684.md |
+| MIC-683 | bigMike | done | 2026-11-29 | To-dos: 'Accept & do it' - an agent executes an accepted to-do with progress, report and undo | bigmike/lab/MIC-683.md |
+| MIC-682 | mail | done | 2026-11-29 | bigMail: Gmail-style advanced search (panel + missing operators: exclude, size, date within, folder,… | bigmike/lab/no-project/MIC-682.md |
+| MIC-681 | bigMike | done | 2026-11-29 | Planner: 'Open the source' of mail to-dos opens the wrong Gmail account (link has no authuser) | bigmike/lab/MIC-681.md |
+| MIC-680 | mail | done | 2026-11-29 | bigMail: trashing suggested groups fails above 5,000 mails (selection capped at 5,000, confirm misma… | bigmike/lab/no-project/MIC-680.md |
+| MIC-679 | bigMike | done | 2026-11-29 | Hub: the Chief of Staff conversation is only the chat — remove the five boxes from the feed | bigmike/lab/MIC-679.md |
+| MIC-678 | bigMike | done | 2026-11-30 | Hub: every conversation's message box must be bigMike's Chat box — same size, same round model butto… | bigmike/lab/MIC-678.md |
+| MIC-677 | bigMike | done | 2026-11-29 | New Lab agent Kent Brockman: Translator & Work Assistant (English business writing, rewriting and tr… | bigmike/lab/MIC-677.md |
+| MIC-676 | bigMike | done | 2026-11-29 | Test every agent: configuration with its applications, and that the agents really talk to each other | bigmike/lab/MIC-676.md |
+| MIC-675 | bigMike | done | 2026-11-29 | Per-application audit definitions: every app has its own visible, editable checks, each declaring wh… | bigmike/lab/MIC-675.md |
+| MIC-674 | bigMike | done | 2026-11-29 | Applications screen: say which button produced the result, list the findings, explain errors | bigmike/lab/MIC-674.md |
+| MIC-673 | bigMike | done | 2026-11-29 | Planner: one list per app, side lists filter agent proposals, agent icon and name on every row, corr… | bigmike/lab/MIC-673.md |
+| MIC-672 | bigMike | done | 2026-11-30 | Planner: first tab at the far left, opens below the top bar, no No-date list, no scheduler | bigmike/lab/MIC-672.md |
+| MIC-671 | bigMike | done | 2026-11-29 | App-owner checks read the right data: meals from the Health portal, not the empty Kitchen log; quiet… | bigmike/lab/MIC-671.md |
+| MIC-670 | bigMike | done | 2026-11-29 | To-do proposals from mail close themselves when the follow-up mail arrives (parcel collected, delive… | bigmike/lab/MIC-670.md |
+| MIC-669 | mail | done | 2026-11-29 | bigMail: fast mail search for the chat (full-text index + ready-made search and count tools) instead… | bigmike/lab/no-project/MIC-669.md |
+| MIC-668 | mail | done | 2026-11-29 | bigMail AI panel: bigger, resizable text boxes and a clear difference between Search in Natural Lang… | bigmike/lab/no-project/MIC-668.md |
+| MIC-667 | mail | done | 2026-11-29 | bigMail Senders: the 'Move suggested mail to the Trash' window lists every group with a checklist, l… | bigmike/lab/no-project/MIC-667.md |
+| MIC-666 | bigMike | done | 2026-11-29 | Agent profile cards: one shared definition per agent (Lab + Hub) so every agent knows its colleagues | bigmike/lab/MIC-666.md |
+| MIC-665 | bigMike | done | 2026-11-29 | Planner: separate full-screen page (Any.do style) with every to-do, deadline and agent proposal for… | bigmike/lab/MIC-665.md |
+| MIC-664 | mail | done | 2026-11-30 | bigMail: the engine and model are chosen only in Accounts & settings — no picker in the reply, compo… | bigmike/lab/no-project/MIC-664.md |
+| MIC-663 | mail | done | 2026-11-29 | bigMail counters must match Gmail: Inbox/Unread count conversations, Drafts only real drafts | bigmike/lab/no-project/MIC-663.md |
+| MIC-661 | bigMike | done | 2026-11-29 | Roaming auditors: developer and tester agents that walk every application, check numbers and data, a… | bigmike/lab/MIC-661.md |
+| MIC-660 | bigMike | done | 2026-11-29 | App owners: every Lab agent is responsible for its applications and proactively reports what is wron… | bigmike/lab/MIC-660.md |
+| MIC-659 | bigMike | done | 2026-11-29 | Hub: mini dashboard above the agent list — to-dos, deadlines, calendar and what is missing, always i… | bigmike/lab/MIC-659.md |
+| MIC-658 | bigMike | done | 2026-11-29 | New Lab agent Krusty: leisure, events, flights and travel research, wired to the Hub | bigmike/lab/MIC-658.md |
+| MIC-657 | bigMike | done | 2026-11-29 | Hub / Chat / Lab switcher as a big top mega-tab bar | bigmike/lab/MIC-657.md |
+| MIC-656 | bigMike | done | 2026-11-29 | Remove the dashboard cards from the Chat home | bigmike/lab/MIC-656.md |
+| MIC-655 | bigMike | done | 2026-11-29 | Agents read the to-do list in their loop and proactively propose items from your mail | bigmike/lab/MIC-655.md |
+| MIC-654 | bigMike | done | 2026-11-29 | Central to-do list for the whole of bigMike (Hub, Chat, Lab, Mail): store, API and Hub screen | bigmike/lab/MIC-654.md |
+| MIC-653 | mail | done | 2026-11-29 | Ask bigMike panel: restyle the engine picker like the dark theme and keep it inside the column | bigmike/lab/no-project/MIC-653.md |
+| MIC-652 | mail | done | 2026-11-29 | Mail: extracted actions are added to the central to-do list | bigmike/lab/no-project/MIC-652.md |
+| MIC-651 | mail | done | 2026-11-29 | AI side panel: spinners, Draft Reply and formatted output | bigmike/lab/no-project/MIC-651.md |
+| MIC-650 | mail | done | 2026-11-29 | Reply panel: Send directly from bigMail, next to Create Draft in Gmail | bigmike/lab/no-project/MIC-650.md |
+| MIC-649 | mail | done | 2026-11-29 | Reply, Reply all and Forward: editable To, Cc and Bcc like a normal mail client | bigmike/lab/no-project/MIC-649.md |
+| MIC-648 | mail | done | 2026-11-29 | Remove the daily Trash cap | bigmike/lab/no-project/MIC-648.md |
+| MIC-647 | bigMike | done | 2026-11-29 | Lab: a finished run is closed as done only when its report really delivers; fix the 'tasks in progre… | bigmike/lab/MIC-647.md |
+| MIC-646 | bigMike | done | 2026-11-29 | Raise the ZIP upload limit from 300 to 1000 files | bigmike/lab/MIC-646.md |
+| MIC-645 | bigMike | done | 2026-11-29 | Rename every Lab agent to its Simpsons character everywhere (no aliases) and add an image slot for t… | bigmike/lab/MIC-645.md |
+| MIC-644 | bigMike | done | 2026-11-29 | bigMike Hub 8/8: directives and group threads — 'organise my December' goes to Chief of Staff and th… | bigmike/lab/MIC-644.md |
+| MIC-643 | bigMike | done | 2026-11-29 | bigMike Hub 7/8: specialist agents of the Hub — Chief of Staff, Trainer, Mail, Finance — with their… | bigmike/lab/MIC-643.md |
+| MIC-642 | bigMike | done | 2026-11-28 | Model picker: application mode without default and fallback section (chat keeps the full picker) | bigmike/lab/MIC-642.md |
+| MIC-641 | bigMike | done | 2026-11-28 | Voice: search and read any bigMike chat (e.g. this morning's recipe) | bigmike/lab/MIC-641.md |
+| MIC-640 | bigMike | done | 2026-11-28 | Recent chats dropdown in every application that embeds the bigMike chat (Mail and Second Brain inclu… | bigmike/lab/MIC-640.md |
+| MIC-638 | bigMike | done | 2026-11-28 | Home Assistant: conversation agent that sends prompts to bigMike, test from phone | bigmike/lab/MIC-638.md |
+| MIC-637 | bigMike | done | 2026-11-28 | Voice tools: mail summary and drafts (never send) | bigmike/lab/MIC-637.md |
+| MIC-636 | bigMike | done | 2026-11-28 | Voice tools: questions, media library (Radarr/Sonarr/Lidarr), notes | bigmike/lab/MIC-636.md |
+| MIC-635 | bigMike | done | 2026-11-28 | Voice: save conversations in a new 'home-assistant' project | bigmike/lab/MIC-635.md |
+| MIC-634 | bigMike | done | 2026-11-28 | Voice endpoint: secure entry point for Home Assistant prompts | bigmike/lab/MIC-634.md |
+| MIC-629 | bigMike | done | 2026-11-28 | bigMike Hub 6/8: Hub directives to the Lab's agents — ask for development work from the Hub; Lab sta… | bigmike/lab/MIC-629.md |
+| MIC-628 | bigMike | done | 2026-11-28 | bigMike Hub 5/8: approvals and multi-step jobs — agents prepare the work, nothing irreversible leave… | bigmike/lab/MIC-628.md |
+| MIC-627 | bigMike | done | 2026-11-28 | bigMike Hub 4/8: heartbeat and monitors — each specialist watches its own data and speaks only when… | bigmike/lab/MIC-627.md |
+| MIC-626 | bigMike | done | 2026-11-28 | bigMike Hub 3/6: runtime tiles and quick capture — 'ricordami di…' becomes a tile with urgency and a… | bigmike/lab/MIC-626.md |
+| MIC-625 | bigMike | done | 2026-11-29 | bigMike Hub 2/8: conversations with the agents — a messaging-style Hub where the owner talks to Chie… | bigmike/lab/MIC-625.md |
+| MIC-624 | bigMike | done | 2026-11-28 | bigMike Hub 1/6: Hub / Chat / Lab switcher with Hub as the landing page | bigmike/lab/MIC-624.md |
+| MIC-623 | bigMike | done | 2026-11-29 | bigMike Hub: three surfaces (Hub, Chat, Lab) in one place — runtime tiles, reminders, monitors and m… | bigmike/lab/MIC-623.md |
+| MIC-622 | mail | done | 2026-11-28 | bigMail 4/4: quick action buttons on mail rows | bigmike/lab/no-project/MIC-622.md |
+| MIC-621 | mail | done | 2026-11-28 | bigMail 3/4: dashboard landing page with widgets | bigmike/lab/no-project/MIC-621.md |
+| MIC-620 | mail | done | 2026-11-28 | bigMail 2/4: compact Gmail-style Inbox list | bigmike/lab/no-project/MIC-620.md |
+| MIC-619 | mail | done | 2026-11-28 | bigMail 1/4: rename to bigMail and new logo | bigmike/lab/no-project/MIC-619.md |
+| MIC-618 | mail | done | 2026-11-28 | bigMail: rename, dashboard landing page, compact Inbox, quick actions | bigmike/lab/no-project/MIC-618.md |
+| MIC-617 | mail | done | 2026-11-28 | Mail senders 4/4: Send with explicit confirmation | bigmike/lab/no-project/MIC-617.md |
+| MIC-616 | mail | done | 2026-11-28 | Mail senders 3/4: unsubscribe suggestions | bigmike/lab/no-project/MIC-616.md |
+| MIC-615 | mail | done | 2026-11-28 | Mail senders 2/4: one-click Trash with live progress, Trash view and Restore | bigmike/lab/no-project/MIC-615.md |
+| MIC-614 | mail | done | 2026-11-28 | Mail senders 1/4: import and show Spam | bigmike/lab/no-project/MIC-614.md |
+| MIC-613 | mail | done | 2026-11-28 | Mail: senders screen with one-click Trash, unsubscribe suggestions, Spam import and Send | bigmike/lab/no-project/MIC-613.md |
+| MIC-612 | mail | done | 2026-11-28 | Mail compose: recipient autocomplete and editable AI body | bigmike/lab/no-project/MIC-612.md |
+| MIC-611 | mail | done | 2026-11-28 | Mail assistant 6/6: contextual bigMike assistant inside the open email | bigmike/lab/no-project/MIC-611.md |
+| MIC-610 | mail | done | 2026-11-28 | Mail features 5/6: search with filters and automatic rules | bigmike/lab/no-project/MIC-610.md |
+| MIC-609 | mail | done | 2026-11-28 | Mail features 4/6: read/unread, star, archive, snooze, unsubscribe | bigmike/lab/no-project/MIC-609.md |
+| MIC-608 | mail | done | 2026-11-28 | Mail labels 3/6: apply and remove labels on mails | bigmike/lab/no-project/MIC-608.md |
+| MIC-607 | mail | done | 2026-11-28 | Mail labels 2/6: create, rename, recolour, delete labels (Google re-authorisation) | bigmike/lab/no-project/MIC-607.md |
+| MIC-606 | mail | done | 2026-11-28 | Mail labels 1/6: clean the sidebar | bigmike/lab/no-project/MIC-606.md |
+| MIC-605 | mail | done | 2026-11-28 | Mail: labels and Gmail features, AI assistant inside the open email | bigmike/lab/no-project/MIC-605.md |
+| MIC-604 | mail | done | 2026-11-28 | Mail security 5/5: dependency audit, token revoke and security notes | bigmike/lab/no-project/MIC-604.md |
+| MIC-603 | mail | done | 2026-11-28 | Mail security 4/5: protect secrets and data files at rest | bigmike/lab/no-project/MIC-603.md |
+| MIC-602 | mail | done | 2026-11-28 | Mail security 3/5: security headers and API hardening | bigmike/lab/no-project/MIC-602.md |
+| MIC-601 | mail | done | 2026-11-28 | Mail security 2/5: replace the regex HTML sanitizer with a real parser plus CSP | bigmike/lab/no-project/MIC-601.md |
+| MIC-600 | mail | done | 2026-11-28 | Mail security 1/5: stop listening on the LAN | bigmike/lab/no-project/MIC-600.md |
+| MIC-599 | mail | done | 2026-11-28 | Mail security hardening (5 fixes from the security review) | bigmike/lab/no-project/MIC-599.md |
+| MIC-598 | bigMike | done | 2026-11-28 | bigMike Home: logo, greeting and prompt centred on the page with recent chats and Cockpit below | bigmike/lab/MIC-598.md |
+| MIC-597 | mail | done | 2026-11-28 | Mail: full-width responsive central column and compact email row with actions on first line | bigmike/lab/no-project/MIC-597.md |
+| MIC-596 | mail | done | 2026-11-28 | Mail: Open in Gmail link filtered on the sender in Senders screen and in bigMike replies | bigmike/lab/no-project/MIC-596.md |
+| MIC-595 | bigMike | done | 2026-11-28 | Picker loading audit: instant model/agent lists in every app (except Gantry) | bigmike/lab/MIC-595.md |
+| MIC-594 | Gantry | done | 2026-11-28 | Gantry: put MIC-570 (instant Default agents) back in the live build | gantry/lab/MIC-594.md |
+| MIC-593 | bigMike | done | 2026-11-28 | Lab progress: a task that is delivered/Done always shows 100%; fix stale progress on done tasks | bigmike/lab/MIC-593.md |
+| MIC-592 | bigMike | done | 2026-11-28 | Cockpit: wire real summary metrics and authentication for Finance, Health, Second Brain and Mail | bigmike/lab/MIC-592.md |
+| MIC-591 | bigMike | done | 2026-11-28 | bigMike Home: move composer and recent chats directly below the logo, with Cockpit below | bigmike/lab/MIC-591.md |
+| MIC-590 | bigMike | done | 2026-11-28 | bigMike Home: prompt and recent chats right under the logo, and working Cockpit summary indicators | bigmike/lab/MIC-590.md |
+| MIC-589 | bigMike | done | 2026-11-28 | Opening a chat from a completed-answer notification must show the final message at once, with no Thi… | bigmike/lab/MIC-589.md |
+| MIC-588 | bigMike | done | 2026-11-28 | Lab progress C: show percentage bar, current step and stall warning in the Lab UI | bigmike/lab/MIC-588.md |
+| MIC-587 | bigMike | done | 2026-11-28 | Lab progress B: central rule making agents publish a step plan and update progress | bigmike/lab/MIC-587.md |
+| MIC-586 | bigMike | done | 2026-11-28 | Lab progress A: progress record on tasks + 'bigmike-lab task progress' command | bigmike/lab/MIC-586.md |
+| MIC-585 | bigMike | done | 2026-11-28 | Lab: percentage progress on every task (plan steps, current step, stall warning) | bigmike/lab/MIC-585.md |
+| MIC-584 | mail | done | 2026-11-27 | Mail: the shared picker where the AI writes - choose the engine and model of a draft and see which m… | bigmike/lab/no-project/MIC-584.md |
+| MIC-583 | mail | done | 2026-11-28 | Mail: AI Engine settings like the other apps - engine selection, default model and the ordered fallb… | bigmike/lab/no-project/MIC-583.md |
+| MIC-582 | bigMike | done | 2026-11-28 | bigMike: shared model picker — restore the old picker's clear layout and modernize only its look, wi… | bigmike/lab/MIC-582.md |
+| MIC-581 | bigMike | done | 2026-11-27 | bigMike: a chat whose messages are still waiting in the queue stays visible in the sidebar (stuck An… | bigmike/lab/MIC-581.md |
+| MIC-580 | bigMike | done | 2026-11-27 | bigMike: a chat is held only when every fallback is blocked — the queue drains through the model tha… | bigmike/lab/MIC-580.md |
+| MIC-579 | bigMike | done | 2026-11-27 | bigMike: an agent chat falls back only inside its own engine and that agent's providers (never Antig… | bigmike/lab/MIC-579.md |
+| MIC-578 | second-brain-app | done | 2026-11-27 | Memory: move Data & Sync into Settings, collapse Graph settings by default, fix single-click buttons… | bigmike/lab/no-project/MIC-578.md |
+| MIC-577 | bigMike | done | 2026-11-27 | bigMike: add 'memory' (Second Brain) embed theme and hide robot face logo in embed=memory empty stat… | bigmike/lab/MIC-577.md |
+| MIC-576 | mail | done | 2026-11-27 | Mail: topbar cleanup, Autofit for sidebar + bigMike, and Appearance settings (Theme, Layout, Font) | bigmike/lab/no-project/MIC-576.md |
+| MIC-575 | mail | done | 2026-11-27 | Mail: fix Open in Gmail links (avoid 404) | bigmike/lab/no-project/MIC-575.md |
+| MIC-574 | Gantry | done | 2026-11-28 | Demo video (Version 2 - classic v3.7 without Paws & Co): full v3.7 tour with new UI, slimmer sidebar… | gantry/lab/MIC-574.md |
+| MIC-573 | Gantry | done | 2026-11-27 | Demo video (Version 1 - Paws & Co only): full v3.7 tour with new UI, slimmer sidebar, and working in… | gantry/lab/MIC-573.md |
+| MIC-572 | Gantry | done | 2026-11-27 | Gantry UI: make the left navigation sidebar slimmer/narrower | gantry/lab/MIC-572.md |
+| MIC-571 | bigMike | done | 2026-11-27 | bigMike: centralizzazione DefaultAgentSettings nel bundle condiviso con autofit e sizing | bigmike/lab/MIC-571.md |
+| MIC-570 | Gantry | done | 2026-11-27 | Gantry: velocizzazione caricamento Default Agent, cache locale e persistenza selezioni | gantry/lab/MIC-570.md |
+| MIC-569 | health | done | 2026-11-27 | Health: standardize Settings panel to Gantry grouped layout with resizable columns and auto-fit | bigmike/lab/no-project/MIC-569.md |
+| MIC-568 | personal-finance | done | 2026-11-28 | Finance: align Settings page to Gantry grouped layout with resizable sidebar and auto-fit | bigmike/lab/no-project/MIC-568.md |
+| MIC-567 | bigMike | done | 2026-11-27 | bigMike Lab: move AI Engines, Analysis, Skills and Connectors under Settings in Gantry grouped layou… | bigmike/lab/MIC-567.md |
+| MIC-566 | bigMike | done | 2026-11-27 | bigMike: render Memory page as an inline tab view inside the main workspace instead of full-screen o… | bigmike/lab/MIC-566.md |
+| MIC-565 | second-brain-app | done | 2026-11-27 | Second Brain: remove empty settings column, adopt Gantry grouped settings layout and auto-fit column… | bigmike/lab/no-project/MIC-565.md |
+| MIC-564 | Gantry | done | 2026-11-27 | Gantry: rename Integrations and AI integrations to AI Engines across navigation and headers | gantry/lab/MIC-564.md |
+| MIC-563 | bigMike | done | 2026-11-27 | bigMike: redesign EngineSettings to Gantry horizontal card layout with tabs and rename to AI Engines | bigmike/lab/MIC-563.md |
+| MIC-562 | bigMike | done | 2026-11-27 | AI Engines: uniform naming and Gantry horizontal card layout across all applications | bigmike/lab/MIC-562.md |
+| MIC-561 | mail | done | 2026-11-27 | Mail: Create draft expands inline menu with prompt input, AI draft, and Create draft buttons | bigmike/lab/no-project/MIC-561.md |
+| MIC-560 | mail | done | 2026-11-27 | Mail: hideable sidebar, auto-fit columns, and Gantry-style grouped settings layout | bigmike/lab/no-project/MIC-560.md |
+| MIC-559 | second-brain-app | done | 2026-11-27 | Second Brain: embed centralized bigMike chat in right panel and graph matching Finance & Health | bigmike/lab/no-project/MIC-559.md |
+| MIC-558 | bigMike | done | 2026-11-27 | bigMike: support 'memory' project display name and embed=memory alias for second-brain-app | bigmike/lab/MIC-558.md |
+| MIC-557 | mail | done | 2026-11-27 | Mail: full Gmail-style UI clone with reading view, folders and inline reply/forward box | bigmike/lab/no-project/MIC-557.md |
+| MIC-556 | mail | done | 2026-11-27 | Mail: on-demand email body endpoint and reply/forward draft support | bigmike/lab/no-project/MIC-556.md |
+| MIC-555 | mail | done | 2026-11-27 | Mail: fast batch deletion for trashed and 404 messages during sync | bigmike/lab/no-project/MIC-555.md |
+| MIC-554 | second-brain-app | done | 2026-11-27 | Memory: resilient /picker/bigmike-picker.js loading, visible error/retry UI, and cache-busting | bigmike/lab/no-project/MIC-554.md |
+| MIC-553 | mail | done | 2026-11-27 | Mail: optimize SQLite queries, add missing indexes and fix memory loading for 77k+ messages | bigmike/lab/no-project/MIC-553.md |
+| MIC-552 | bigMike | done | 2026-11-27 | bigMike: embed=mail active-email context and Gmail draft creation | bigmike/lab/MIC-552.md |
+| MIC-551 | mail | done | 2026-11-27 | Mail: bigMike side drawer with active email context and in-app AI draft prompt | bigmike/lab/no-project/MIC-551.md |
+| MIC-550 | mail | done | 2026-11-27 | Mail: AI drafts with custom instructions and compose endpoint | bigmike/lab/no-project/MIC-550.md |
+| MIC-549 | bigMike | done | 2026-11-27 | Ottimizzazione caricamento e performance Dashboard Lab | bigmike/lab/MIC-549.md |
+| MIC-548 | Gantry | done | 2026-11-27 | Demo video: intro Shuttle 3D v3.7, nuovo outro shuttle e registrazione portale ServiceNow | gantry/lab/MIC-548.md |
+| MIC-547 | Gantry | done | 2026-11-27 | Paws & Co: restyling portale stile Employee Center e scheda adozione con foto cane | gantry/lab/MIC-547.md |
+| MIC-546 | Finance app | done | 2026-11-27 | Finance: schema transazioni multivaluta (CHF, EUR, USD) e ricalcolo tassi storici nel database | finance/lab/MIC-546.md |
+| MIC-545 | bigMike | done | 2026-11-27 | Engine analysis: usage, speed, errors and fallbacks per engine and model | bigmike/lab/MIC-545.md |
+| MIC-544 | second-brain-app | done | 2026-11-27 | Memory: one Data & Sync page replaces Memory Operations; clean Settings; clear icons | bigmike/lab/no-project/MIC-544.md |
+| MIC-543 | Gantry | done | 2026-11-28 | Gantry: own its model picker - a copy inside the Gantry repo, never an import of bigMike's source | gantry/lab/MIC-543.md |
+| MIC-542 | health | done | 2026-11-27 | Health portal and Live camera: replace the hand-written engine selectors with the shared picker | bigmike/lab/no-project/MIC-542.md |
+| MIC-541 | second-brain-app | done | 2026-11-27 | Memory: centralize AI engine settings across apps (shared control with provider keys, full models ch… | bigmike/lab/no-project/MIC-541.md |
+| MIC-540 | bigMike | done | 2026-11-27 | bigMike: shared model picker — restore selecting the default model and the ordered fallback chain (f… | bigmike/lab/MIC-540.md |
+| MIC-539 | bigMike | done | 2026-11-27 | Second Brain: prove the split warehouse and the weekly job end to end, and record the decisions | bigmike/lab/MIC-539.md |
+| MIC-538 | second-brain-app | done | 2026-11-27 | Warehouse job: weekly sync on Friday at 03:00 instead of nightly | bigmike/lab/no-project/MIC-538.md |
+| MIC-537 | second-brain-app | done | 2026-11-27 | Warehouse: split the one database into per-application files with a compatibility layer | bigmike/lab/no-project/MIC-537.md |
+| MIC-536 | bigMike | done | 2026-11-27 | Sidebar embed: nascondere Space General e isolare la visualizzazione al solo progetto | bigmike/lab/MIC-536.md |
+| MIC-535 | Finance app | done | 2026-11-27 | Finance: responsive layout for foldable/mobile, touch & pointer column resizing, resizable AI drawer… | finance/lab/MIC-535.md |
+| MIC-534 | bigMike | done | 2026-11-27 | Second Brain end-to-end proof: four real questions in chat across applications | bigmike/lab/MIC-534.md |
+| MIC-533 | second-brain-app | done | 2026-11-27 | Second Brain panel: one row per application with connection, refresh, jobs and data browser | bigmike/lab/no-project/MIC-533.md |
+| MIC-532 | second-brain-app | done | 2026-11-27 | Warehouse: automatic discovery of every workspace folder, generic adapter, Gantry chats and requirem… | bigmike/lab/no-project/MIC-532.md |
+| MIC-531 | second-brain-app | done | 2026-11-27 | Warehouse: fix the Mail adapter (all 21,100 messages with real columns plus labels, classifications,… | bigmike/lab/no-project/MIC-531.md |
+| MIC-530 | second-brain-app | done | 2026-11-27 | Fix citation link navigation (:line jump and 404 fix) and expand Memory Operations view | bigmike/lab/no-project/MIC-530.md |
+| MIC-529 | bigMike | done | 2026-11-27 | bigMike answers data questions from the warehouse: read-only query tool, central rule, cross-applica… | bigmike/lab/MIC-529.md |
+| MIC-528 | second-brain-app | done | 2026-11-27 | Warehouse adapters: Cucina, Learning German, Live camera, Mail, Mail-live, Gantry data, beedme-serve… | bigmike/lab/no-project/MIC-528.md |
+| MIC-527 | health | done | 2026-11-27 | Warehouse adapter: Health (nutrition, food catalog, weight, workouts, jabs, energy history, side eff… | bigmike/lab/no-project/MIC-527.md |
+| MIC-526 | personal-finance | done | 2026-11-27 | Warehouse adapter: Finance (every transaction, merchants, overrides, FX rates, imports) into the cen… | bigmike/lab/no-project/MIC-526.md |
+| MIC-525 | bigMike | done | 2026-11-27 | Warehouse adapter: bigMike (all chats, messages, Lab tasks, comments, runs, decisions, goals, agents… | bigmike/lab/MIC-525.md |
+| MIC-524 | second-brain-app | done | 2026-11-27 | Warehouse: one central database for the atomic data of ALL applications, with sync framework, schema… | bigmike/lab/no-project/MIC-524.md |
+| MIC-523 | bigMike | done | 2026-11-27 | bigMike: supporto tema scuro e styling dedicato per embed Personal Finance | bigmike/lab/MIC-523.md |
+| MIC-522 | mail-live | done | 2026-11-27 | Mail: Deletable grouped by sender and category, with a link to Gmail filtered on the sender | bigmike/lab/no-project/MIC-522.md |
+| MIC-521 | mail-live | done | 2026-11-27 | Mail: make "Create draft" work with compose only (no modify) | bigmike/lab/no-project/MIC-521.md |
+| MIC-520 | mail-live | done | 2026-11-27 | Mail: fix "Open in Gmail" opening a blank error page | bigmike/lab/no-project/MIC-520.md |
+| MIC-519 | Finance app | done | 2026-11-27 | Finance: sidebar ridimensionabile con drag handle, collapse in alto e tasto Auto-fit columns | finance/lab/MIC-519.md |
+| MIC-518 | Finance app | done | 2026-11-27 | Finance: pannello laterale destro con istanza embedded di bigMike per Personal Finance | finance/lab/MIC-518.md |
+| MIC-517 | Finance app | done | 2026-11-27 | Finance: export CSV tabella dettagli categorie nel formato personalizzato | finance/lab/MIC-517.md |
+| MIC-516 | mail | done | 2026-11-27 | Mail: one bad message (Google 400) must not abort the whole Gmail sync | bigmike/lab/no-project/MIC-516.md |
+| MIC-515 | bigMike | done | 2026-11-26 | Cockpit: fix broken cards, links, fake urgent strip and home scrolling | bigmike/lab/MIC-515.md |
+| MIC-514 | mail | done | 2026-11-26 | Mail: make the app really live on port 4001 (service stopped, unit still on 3740) | bigmike/lab/no-project/MIC-514.md |
+| MIC-513 | bigMike | done | 2026-11-26 | Cockpit: central home in bigMike with one card per area (Mail, Finance, Health, Lab, Second Brain) | bigmike/lab/MIC-513.md |
+| MIC-512 | second-brain-app | done | 2026-11-26 | Second Brain review: make it the most powerful app, covering everything under data, and define who d… | bigmike/lab/no-project/MIC-512.md |
+| MIC-511 | mail | done | 2026-11-26 | Mail 6/6: summary endpoint for the central cockpit and the Second Brain | bigmike/lab/no-project/MIC-511.md |
+| MIC-510 | mail | done | 2026-11-27 | Mail 5/6: reply drafts in Gmail | bigmike/lab/no-project/MIC-510.md |
+| MIC-509 | mail | done | 2026-11-26 | Mail 4/6: bulk clean-up with confirmation (Trash only) | bigmike/lab/no-project/MIC-509.md |
+| MIC-508 | mail | done | 2026-11-26 | Mail 3/6: dashboard UI (triage, sender groups, accounts) | bigmike/lab/no-project/MIC-508.md |
+| MIC-507 | mail | done | 2026-11-26 | Mail 2/6: Gmail read-only connection, sync and triage classification | bigmike/lab/no-project/MIC-507.md |
+| MIC-506 | mail | done | 2026-11-26 | Mail 1/6: app skeleton, multi-account model, service and public address | bigmike/lab/no-project/MIC-506.md |
+| MIC-505 | second-brain-app | done | 2026-11-26 | Responsive layout for foldable/mobile: collapsible left & right sidebars, touch/mouse column resizin… | bigmike/lab/no-project/MIC-505.md |
+| MIC-504 | beedme-Server | done | 2026-11-26 | Update the Homepage (home.beedme.online) with all the apps | beedme-server/lab/MIC-504.md |
+| MIC-503 | bigMike | done | 2026-11-26 | bigMike: centred chat landing like Employee Works, with the composer sliding down on send | bigmike/lab/MIC-503.md |
+| MIC-502 | bigMike | done | 2026-11-26 | bigMike: Auto-fit button and text, and a chat column that collapses to icons or hides | bigmike/lab/MIC-502.md |
+| MIC-501 | bigMike | done | 2026-11-26 | bigMike layout: collapsible chat column, auto-fit and a centred chat like Employee Works | bigmike/lab/MIC-501.md |
+| MIC-500 | Gantry | done | 2026-11-26 | Demo video: preview copies (WebM Opus and MP4 Opus) so the video plays with sound in the VS Code pre… | gantry/lab/MIC-500.md |
+| MIC-499 | bigMike | done | 2026-11-26 | Costs page: show DeepSeek total spent so far, like OpenRouter | bigmike/lab/MIC-499.md |
+| MIC-498 | Gantry | done | 2026-11-26 | Gantry: no run starts while a validation point of the latest round is open (any severity, any caller… | gantry/lab/MIC-498.md |
+| MIC-497 | Gantry | done | 2026-11-26 | Requirement page Auto-fit: size the three columns from their real content, Conversation at least ~43… | gantry/lab/MIC-497.md |
+| MIC-496 | Gantry | done | 2026-11-26 | PBI form: show the default delivery agent at once, load the engines list in the background | gantry/lab/MIC-496.md |
+| MIC-495 | bigMike | done | 2026-11-26 | Enlarge the hard-to-read text and logo shown in the attached screenshot | bigmike/lab/MIC-495.md |
+| MIC-494 | Gantry | done | 2026-11-26 | Demo video 4/4: record, edit and render the 3-minute video, with an OCR check for company names | gantry/lab/MIC-494.md |
+| MIC-493 | Gantry | done | 2026-11-26 | Demo video 3/4: script, narration and subtitles for the 3-minute English video | gantry/lab/MIC-493.md |
+| MIC-492 | Gantry | done | 2026-11-26 | Demo video 2/4: audit every screen of the video for company names and limit it to the demo app | gantry/lab/MIC-492.md |
+| MIC-491 | Gantry | done | 2026-11-26 | Demo video 1/4: build the anonymous 'Paws & Co' demo app through Gantry (4 requirements, delivered e… | gantry/lab/MIC-491.md |
+| MIC-490 | Gantry | done | 2026-11-26 | Gantry: really remove the Activity panel and its sidebar button (asked on 23/11, never delivered) | gantry/lab/MIC-490.md |
+| MIC-489 | bigMike | done | 2026-11-26 | Lab Settings: one project list instead of two, and nothing lost in the merge | bigmike/lab/MIC-489.md |
+| MIC-488 | bigMike | done | 2026-11-26 | Lab Settings: remove what is no longer needed (Mission, old projectEngines key, stale seats text) | bigmike/lab/MIC-488.md |
+| MIC-487 | bigMike | done | 2026-11-26 | Lab Settings: sub-tabs like Gantry instead of one long page | bigmike/lab/MIC-487.md |
+| MIC-486 | bigMike | done | 2026-11-26 | Lab: the task page and seats line show where a run works (worktree) and whether it is landed and liv… | bigmike/lab/MIC-486.md |
+| MIC-485 | bigMike | done | 2026-11-26 | Lab: a run works in its own git worktree and lands on main when done, so two tasks of the same app r… | bigmike/lab/MIC-485.md |
+| MIC-484 | bigMike | done | 2026-11-26 | Lab: a task whose assignee is busy starts on a free agent of the same role instead of waiting (MIC-3… | bigmike/lab/MIC-484.md |
+| MIC-483 | bigMike | done | 2026-11-26 | bigMike chat: a used-up engine limit must never swallow the message — the warning is a banner, not a… | bigmike/lab/MIC-483.md |
+| MIC-482 | bigMike | done | 2026-11-26 | bigMike chat: a reply that lands while you type the next message must never disappear from the scree… | bigmike/lab/MIC-482.md |
+| MIC-481 | Gantry | done | 2026-11-26 | Gantry Sprint Backlog: the State column shows 'In progress' with a pulsing dot while a delivery runs… | gantry/lab/MIC-481.md |
+| MIC-480 | bigMike | done | 2026-11-26 | bigMike Lab: remove the Tester step end to end from the Lab | bigmike/lab/MIC-480.md |
+| MIC-479 | bigMike | done | 2026-11-26 | bigMike Lab: remove the PASS/FAIL verification tables from the requirement pages | bigmike/lab/MIC-479.md |
+| MIC-478 | bigMike | done | 2026-11-26 | bigMike Lab: the Columns menu and Auto-fit columns use nearly the same icon | bigmike/lab/MIC-478.md |
+| MIC-477 | Gantry | done | 2026-11-26 | Gantry: the table toolbar shows the same icon for Auto-fit columns and Columns | gantry/lab/MIC-477.md |
+| MIC-476 | Gantry | done | 2026-11-26 | Gantry: the chat's update flattens a bulleted description into one line with stray italics (#171) | gantry/lab/MIC-476.md |
+| MIC-475 | Gantry | done | 2026-11-25 | Gantry: Check on instance misreads the record of a form in a Global Update Set and reports 'unreadab… | gantry/lab/MIC-475.md |
+| MIC-474 | bigMike | done | 2026-11-25 | bigMike Lab: runs on the Gantry project get the SN_SDK_* variables of the dev instance in their envi… | bigmike/lab/MIC-474.md |
+| MIC-473 | Gantry | done | 2026-11-26 | Gantry: admin route that runs allowed SDK commands on the dev instance with its login, masked, for t… | gantry/lab/MIC-473.md |
+| MIC-472 | Gantry | done | 2026-11-25 | Gantry: end-to-end proof of a Global-scope requirement (create, release, Artifacts, delete) | gantry/lab/MIC-472.md |
+| MIC-471 | Gantry | done | 2026-11-25 | Gantry: deleting a Global-scope requirement also removes what it created on the instance | gantry/lab/MIC-471.md |
+| MIC-470 | Gantry | done | 2026-11-25 | Gantry spike: can Fluent install into the Global scope from a worktree (current and latest now-sdk)? | gantry/lab/MIC-470.md |
+| MIC-469 | Gantry | done | 2026-11-25 | Gantry: a Global-scope requirement produces its Update Set and shows it in Artifacts | gantry/lab/MIC-469.md |
+| MIC-468 | Gantry | done | 2026-11-25 | Gantry: the validation gate stays on after the owner applied the chat's update (Start run stays disa… | gantry/lab/MIC-468.md |
+| MIC-467 | Gantry | done | 2026-11-25 | Gantry: a Global-scope requirement finishes its run without an SDK install (no 'no project to releas… | gantry/lab/MIC-467.md |
+| MIC-466 | Gantry | done | 2026-11-25 | Gantry Artifacts page: Check on instance (exists / missing), and the delete hands over what is left… | gantry/lab/MIC-466.md |
+| MIC-465 | Gantry | done | 2026-11-25 | Gantry: update Process.md, agent prompts, help and the Gantry brief for the end-to-end release | gantry/lab/MIC-465.md |
+| MIC-464 | Gantry | done | 2026-11-25 | Gantry: end-to-end proof of the automatic release on the dev instance | gantry/lab/MIC-464.md |
+| MIC-463 | Gantry | done | 2026-11-25 | Gantry: remove 'Ready to release', the release banner and the Release button; redefine the Board col… | gantry/lab/MIC-463.md |
+| MIC-462 | Gantry | done | 2026-11-25 | Gantry: a run goes end to end to Release by itself (install from its worktree, read-back, land on ma… | gantry/lab/MIC-462.md |
+| MIC-461 | Gantry | done | 2026-11-25 | Gantry: put the requirements without an iteration into November 2026 and default new ones to the cur… | gantry/lab/MIC-461.md |
+| MIC-460 | Gantry | done | 2026-11-25 | Gantry Sprint Backlog table: same as the bigMike Lab task table (columns fit and autosize, Delivery… | gantry/lab/MIC-460.md |
+| MIC-459 | Gantry | done | 2026-11-25 | Gantry PBI chat: answer box you can resize with Send and Edit, better point buttons, icons for Valid… | gantry/lab/MIC-459.md |
+| MIC-458 | Gantry | done | 2026-11-25 | Gantry: clean up the leftovers of MIC-454 and unblock releases (record drift) | gantry/lab/MIC-458.md |
+| MIC-457 | bigMike | done | 2026-11-25 | bigMike: bigmike-gantry helper and agent instructions to use the Gantry service token | bigmike/lab/MIC-457.md |
+| MIC-456 | Gantry | done | 2026-11-25 | Gantry: Settings → Users shows service accounts and tokens; history marks service actions | gantry/lab/MIC-456.md |
+| MIC-455 | Gantry | done | 2026-11-25 | Gantry: service-account token (Bearer) for agents, admin power, hashed, revocable | gantry/lab/MIC-455.md |
+| MIC-454 | Gantry | done | 2026-11-25 | Gantry: end-to-end check of deleting a PBI on the dev instance | gantry/lab/MIC-454.md |
+| MIC-453 | Gantry | done | 2026-11-25 | Gantry: Delete button in every state with a preview of what will be removed | gantry/lab/MIC-453.md |
+| MIC-452 | Gantry | done | 2026-11-25 | Gantry: delete a PBI in any state with a cleanup release | gantry/lab/MIC-452.md |
+| MIC-451 | Gantry | done | 2026-11-25 | Gantry: footprint scan of a PBI (where its code and records are) | gantry/lab/MIC-451.md |
+| MIC-450 | bigMike | done | 2026-11-24 | bigMike Health app: pinned chats and recent chats missing from the left column | bigmike/lab/MIC-450.md |
+| MIC-449 | Gantry | done | 2026-11-24 | Gantry: requirement list rows on one line, no 'sub task' text, Run and Release columns never wrap | gantry/lab/MIC-449.md |
+| MIC-448 | bigMike | done | 2026-11-23 | Antigravity stays connected after sign-in: the credential reaches every chat and its models become u… | bigmike/lab/MIC-448.md |
+| MIC-447 | bigMike | done | 2026-11-23 | Antigravity sign-in works from the Accounts panel on a headless server (CLI 1.5.15) | bigmike/lab/MIC-447.md |
+| MIC-446 | Gantry | done | 2026-11-26 | Gantry: a released requirement can be iterated many times — resolve the validation points and Start… | gantry/lab/MIC-446.md |
+| MIC-445 | bigMike | done | 2026-11-23 | Lab intake: 'Describe what you want' always starts at once in parallel, follows the engine order, an… | bigmike/lab/MIC-445.md |
+| MIC-444 | Gantry | done | 2026-11-23 | Gantry: enable pasting and uploading attachments in requirement chat | gantry/lab/MIC-444.md |
+| MIC-443 | Gantry | done | 2026-11-23 | Gantry: open blank requirement page directly instead of popup for new requirement, bug, and API task | gantry/lab/MIC-443.md |
+| MIC-442 | Gantry | done | 2026-11-23 | Gantry: the cross-scope check runs already in the build run, so a forbidden operation is found befor… | gantry/lab/MIC-442.md |
+| MIC-441 | Gantry | done | 2026-11-23 | Gantry: the Release banner shows Installing, Failed or Installed live instead of staying on 'ready t… | gantry/lab/MIC-441.md |
+| MIC-440 | Gantry | done | 2026-11-23 | Gantry: the Release read-back waits for the background flow activation and never marks a good instal… | gantry/lab/MIC-440.md |
+| MIC-439 | Gantry | done | 2026-11-23 | Gantry: every requirement is built in its own worktree, created automatically, and Release repairs o… | gantry/lab/MIC-439.md |
+| MIC-438 | Gantry | done | 2026-11-23 | Gantry: the requirement page updates live when a run starts, progresses and ends (no manual refresh) | gantry/lab/MIC-438.md |
+| MIC-437 | Gantry | done | 2026-11-23 | Gantry: applying the changes proposed by the validation unlocks the delivery (no second validation r… | gantry/lab/MIC-437.md |
+| MIC-436 | bigMike | done | 2026-11-21 | Lab Tasks list: task row on two lines (key + engine/model on line 1, title on line 2) | bigmike/lab/MIC-436.md |
+| MIC-435 | bigMike | done | 2026-11-21 | Settings → Projects: remove only the per-project agent (engine) checkboxes | bigmike/lab/MIC-435.md |
+| MIC-434 | bigMike | done | 2026-11-21 | Lab Settings: choose which workspace folders appear as projects in the Lab (like Settings → Projects… | bigmike/lab/MIC-434.md |
+| MIC-433 | bigMike | done | 2026-11-21 | Lab: remove the empty duplicate 'bigMike' project and refuse two projects with the same name | bigmike/lab/MIC-433.md |
+| MIC-432 | Gantry | done | 2026-11-21 | Gantry: update Process.md, the agent prompts and the Gantry brief for the batch-release process | gantry/lab/MIC-432.md |
+| MIC-431 | Gantry | done | 2026-11-21 | Gantry: the chat advises 'update this PBI' or 'sub-task' and a bug after installation re-enters the… | gantry/lab/MIC-431.md |
+| MIC-430 | Gantry | done | 2026-11-21 | Gantry: prove that the agents consult the memory (wiki, lessons, best practices, knowledge base, pas… | gantry/lab/MIC-430.md |
+| MIC-429 | Gantry | done | 2026-11-21 | Gantry: validation with AI is mandatory before the first run and after every change | gantry/lab/MIC-429.md |
+| MIC-428 | Gantry | done | 2026-11-21 | Gantry: 'N requirements ready to release' notice in the Backlog and on the application page | gantry/lab/MIC-428.md |
+| MIC-427 | Gantry | done | 2026-11-21 | Gantry: Release batch, one build and one install for every requirement that is ready, in dependency… | gantry/lab/MIC-427.md |
+| MIC-426 | Gantry | done | 2026-11-21 | Gantry: a run stops at 'Ready to release' after build and static check, with no deploy and no live t… | gantry/lab/MIC-426.md |
+| MIC-425 | bigMike | done | 2026-11-21 | Describe What You Want panel: allow shrinking much smaller, with smooth resize and snap only at the… | bigmike/lab/MIC-425.md |
+| MIC-424 | bigMike | done | 2026-11-21 | Allow immediate task assignment without blocking on busy agents in Describe What You Want and Lab ch… | bigmike/lab/MIC-424.md |
+| MIC-423 | bigMike | done | 2026-11-21 | Never open a browser window automatically in bigMike or any app (Health included) | bigmike/lab/MIC-423.md |
+| MIC-421 | bigMike | done | 2026-11-20 | Intake tasks land with no project, no agent and no reviewer, so they are invisible in the board and… | bigmike/lab/MIC-421.md |
+| MIC-420 | bigMike | done | 2026-11-20 | Attachments lost: an image sent in a chat is uploaded on disk but the stored message keeps zero atta… | bigmike/lab/MIC-420.md |
+| MIC-419 | bigMike | done | 2026-11-20 | Restore the Projects screen in Settings: the checkbox list of workspace projects, where the owner de… | bigmike/lab/MIC-419.md |
+| MIC-418 | bigMike | done | 2026-11-20 | Remove the file-mode selector from the chat header and context menu: every space, project and All pr… | bigmike/lab/MIC-418.md |
+| MIC-417 | bigMike | done | 2026-11-21 | Lab task panel: drop the caption texts and the Run now/Delete row, keep the model, and give the live… | bigmike/lab/MIC-417.md |
+| MIC-416 | Gantry | done | 2026-11-20 | Gantry: changing a released requirement is a guided flow, validation is mandatory before the run, an… | gantry/lab/MIC-416.md |
+| MIC-415 | Gantry | done | 2026-11-20 | Gantry: the Action button is enabled only when there is something to release | gantry/lab/MIC-415.md |
+| MIC-414 | Gantry | done | 2026-11-20 | Gantry Sprint Backlog: the row Actions column keeps only the Action button; open/ask/delete move to… | gantry/lab/MIC-414.md |
+| MIC-413 | Second Brain | done | 2026-11-20 | Use MarkItDown in the Second Brain import for Office, HTML, CSV and JSON documents | second-brain/lab/MIC-413.md |
+| MIC-412 | bigMike | done | 2026-11-20 | Lab agents use every enabled skill by default, with Select all / Select none | bigmike/lab/MIC-412.md |
+| MIC-411 | Gantry | done | 2026-11-20 | Add MarkItDown as a Gantry-owned skill, switchable from Settings → Skills | gantry/lab/MIC-411.md |
+| MIC-410 | bigMike | done | 2026-11-20 | Add the central markitdown skill (Microsoft MarkItDown) to agent-skills for all agents | bigmike/lab/MIC-410.md |
+| MIC-409 | Gantry | done | 2026-11-20 | Gantry Sprint Backlog: add engine seats and active agent status banner above the table | gantry/lab/MIC-409.md |
+| MIC-408 | Gantry | done | 2026-11-20 | Gantry Sprint Backlog: align table styling, column search, Engine column, live dot, and hierarchy wi… | gantry/lab/MIC-408.md |
+| MIC-407 | Gantry | done | 2026-11-20 | Gantry Delivery Pipeline: remove list view and keep it exclusively in Sprint Backlog | gantry/lab/MIC-407.md |
+| MIC-406 | Gantry | done | 2026-11-20 | Gantry: align Sprint Backlog table and engine seats with Big Mike, and restrict list view to Sprint… | gantry/lab/MIC-406.md |
+| MIC-405 | bigMike | done | 2026-11-20 | Lab seats: the '0 of 3 agents working' line never leaves the owner guessing — it shows the intake in… | bigmike/lab/MIC-405.md |
+| MIC-404 | bigMike | done | 2026-11-20 | Lab intake: a request with a screenshot is split in seconds — no repository, no shell, and a missing… | bigmike/lab/MIC-404.md |
+| MIC-403 | Gantry | done | 2026-11-20 | Gantry requirement page: add the Lab's previous/next requirement control with the position counter a… | gantry/lab/MIC-403.md |
+| MIC-402 | bigMike | done | 2026-11-20 | Lab task header: the previous/next control gets a divider between the Previous chevron and the posit… | bigmike/lab/MIC-402.md |
+| MIC-401 | bigMike | done | 2026-11-20 | Previous/next control with the position: add it to Gantry and fix its dividers in Big Mike | bigmike/lab/MIC-401.md |
+| MIC-400 | Gantry | done | 2026-11-20 | Gantry requirement page: remove the yellow last-run strip next to the Start run button | gantry/lab/MIC-400.md |
+| MIC-399 | Gantry | done | 2026-11-20 | Gantry requirement page Live tab: stage timestamps and durations must match the run that produced th… | gantry/lab/MIC-399.md |
+| MIC-398 | Gantry | done | 2026-11-20 | Gantry requirement page: Live tab data is consistent and the stray last-run strip next to the button… | gantry/lab/MIC-398.md |
+| MIC-397 | Gantry | done | 2026-11-20 | Gantry requirement modal: transform inline field helper texts into label tooltips | gantry/lab/MIC-397.md |
+| MIC-396 | bigMike | done | 2026-11-20 | Lab Tasks table: add Engine column with engine logo only and remove inline engine text tag from Key… | bigmike/lab/MIC-396.md |
+| MIC-395 | bigMike | done | 2026-11-20 | Lab: a queued bigMike restart freezes every seat and its 10-minute valve kills a live run of another… | bigmike/lab/MIC-395.md |
+| MIC-394 | bigMike | done | 2026-11-20 | Lab: a task without acceptance criteria is never a dead end — one clear action instead of the same r… | bigmike/lab/MIC-394.md |
+| MIC-393 | bigMike | done | 2026-11-20 | Lab: no task can enter without its numbered acceptance criteria — every creation path refuses a desc… | bigmike/lab/MIC-393.md |
+| MIC-392 | bigMike | done | 2026-11-20 | Lab: the owner chooses how many runs work at once, and concurrent runs use the different available e… | bigmike/lab/MIC-392.md |
+| MIC-391 | bigMike | done | 2026-11-20 | Lab sidebar: responsive widths instead of fixed pixel values, re-clamped when the window is resized | bigmike/lab/MIC-391.md |
+| MIC-387 | Gantry | done | 2026-11-20 | Gantry sidebar resizer: double-click shrinks to fit content, width clamps on page resize, and the ha… | gantry/lab/MIC-387.md |
+| MIC-383 | bigMike | done | 2026-11-20 | Lab task detail: make conversation composer responsive and full-width with balanced margins like Gan… | bigmike/lab/MIC-383.md |
+| MIC-382 | bigMike | done | 2026-11-20 | Lab task detail: add movable column separators to resize description and conversation columns like G… | bigmike/lab/MIC-382.md |
+| MIC-381 | bigMike | done | 2026-11-20 | Lab task detail: resizable column separators and responsive full-width composer matching Gantry | bigmike/lab/MIC-381.md |
+| MIC-380 | bigMike | done | 2026-11-20 | Lab intake: the same request started twice never creates two sets of tasks - the second call attache… | bigmike/lab/MIC-380.md |
+| MIC-379 | bigMike | done | 2026-11-20 | Lab intake: the request runs in the background and the panel polls it, so a slow model can never tur… | bigmike/lab/MIC-379.md |
+| MIC-378 | bigMike | done | 2026-11-20 | Lab Tasks: make the existing top-right "New task" button pulse — do not add a second button | bigmike/lab/MIC-378.md |
+| MIC-377 | Gantry | done | 2026-11-20 | Gantry requirement page: move the Start run button into the top-right button group next to Close, Sa… | gantry/lab/MIC-377.md |
+| MIC-376 | bigMike | done | 2026-11-20 | Lab task detail: move the live command panel from the chat column into the right runs panel, under t… | bigmike/lab/MIC-376.md |
+| MIC-375 | Gantry | done | 2026-11-20 | Gantry requirement page: columns fill the width, the first column keeps the space, chat capped at 25… | gantry/lab/MIC-375.md |
+| MIC-374 | Gantry | done | 2026-11-20 | Gantry sidebar: restore the original logo next to the 'Gantry' name | gantry/lab/MIC-374.md |
+| MIC-373 | Gantry | done | 2026-11-20 | Gantry requirement page: restore the logo next to the name and rebalance the column sizing so the ch… | gantry/lab/MIC-373.md |
+| MIC-372 | beedme-Server | done | 2026-11-20 | Services: a crash loop can never run silently for hours — systemd limits plus a visible alert | beedme-server/lab/MIC-372.md |
+| MIC-371 | Gantry | done | 2026-11-20 | Gantry: a startup condition can never crash-loop the service — log it, keep serving, retry the migra… | gantry/lab/MIC-371.md |
+| MIC-370 | bigMike | done | 2026-11-20 | Lab memory: the files the Lab writes are committed and pushed, never left dirty for hours | bigmike/lab/MIC-370.md |
+| MIC-369 | bigMike | done | 2026-11-20 | Lab runs: repository gate before and after the run (behind at start, unpushed at end, any conflict s… | bigmike/lab/MIC-369.md |
+| MIC-368 | bigMike | done | 2026-11-20 | Lab: ship first, then start the next task — no run starts while a restart of its app is queued or in… | bigmike/lab/MIC-368.md |
+| MIC-367 | bigMike | done | 2026-11-20 | Lab restart: one request = one restart, never two mechanisms for the same ask | bigmike/lab/MIC-367.md |
+| MIC-366 | bigMike | done | 2026-11-19 | Lab run list: move the engine errors inside each run's Steps panel and make the failed label red | bigmike/lab/MIC-366.md |
+| MIC-365 | bigMike | done | 2026-11-20 | Lab tasks: never show 'Idle: no activity' while the task's run is alive, measure idle from the run,… | bigmike/lab/MIC-365.md |
+| MIC-364 | bigMike | done | 2026-11-19 | Lab Agents: one bulk editor applies the main model and the fallback chain to every agent at once | bigmike/lab/MIC-364.md |
+| MIC-363 | Gantry | done | 2026-11-20 | Gantry: numbered delivery runs on the same PBI (no 409), sub-task starts at parent release, edits lo… | gantry/lab/MIC-363.md |
+| MIC-362 | Gantry | done | 2026-11-19 | Gantry: the requirement chat as the single entry point (update in place or one sub-task) | gantry/lab/MIC-362.md |
+| MIC-361 | Gantry | done | 2026-11-19 | Gantry: numbered runs on the same PBI, Change log for every change, edits blocked during a run | gantry/lab/MIC-361.md |
+| MIC-360 | Gantry | done | 2026-11-19 | Gantry: one PBI.md per requirement instead of six document folders | gantry/lab/MIC-360.md |
+| MIC-359 | Gantry | done | 2026-11-19 | Gantry: limit the hierarchy to Feature plus two levels and re-hook the deep items | gantry/lab/MIC-359.md |
+| MIC-358 | Gantry | done | 2026-11-19 | Gantry: align Process.md, the two skills and the five agent prompts with the two-level + single-file… | gantry/lab/MIC-358.md |
+| MIC-357 | Gantry | done | 2026-11-19 | Gantry: changes like the Lab (chat updates the same PBI with a dated Change log, sub-tasks only one… | gantry/lab/MIC-357.md |
+| MIC-356 | Gantry | done | 2026-11-19 | Gantry: one single PBI.md per requirement instead of 8 documents in 6 folders | gantry/lab/MIC-356.md |
+| MIC-355 | Gantry | done | 2026-11-19 | Gantry: cap the requirement hierarchy at two levels below the Feature (Feature = project container) | gantry/lab/MIC-355.md |
+| MIC-354 | bigMike | done | 2026-11-19 | Lab intake: requests run on their own seat in parallel with task runs, so the panel never says bigMi… | bigmike/lab/MIC-354.md |
+| MIC-353 | bigMike | done | 2026-11-19 | Lab Tasks table: place column search icon immediately next to the column name | bigmike/lab/MIC-353.md |
+| MIC-352 | bigMike | done | 2026-11-19 | Lab runs: the per-run budget is a normal setting for every model (0 = no cap, no exception for provi… | bigmike/lab/MIC-352.md |
+| MIC-351 | Gantry | done | 2026-11-20 | Gantry requirement page: the Validate with AI column is never wider than the other columns and alway… | gantry/lab/MIC-351.md |
+| MIC-350 | bigMike | done | 2026-11-19 | Lab: an engine or infrastructure error is transient and never parks a task in Blocked | bigmike/lab/MIC-350.md |
+| MIC-349 | bigMike | done | 2026-11-20 | Lab: every task that is not moving says why, instead of a dash | bigmike/lab/MIC-349.md |
+| MIC-348 | bigMike | done | 2026-11-20 | Lab Tasks: a live dot on the task an agent is working on right now | bigmike/lab/MIC-348.md |
+| MIC-347 | bigMike | done | 2026-11-19 | Lab: a run that changes code must commit before it reports done and never leave the tree dirty | bigmike/lab/MIC-347.md |
+| MIC-346 | bigMike | done | 2026-11-20 | Lab checklist: validate it at creation and freeze the criteria while the Tester verifies | bigmike/lab/MIC-346.md |
+| MIC-345 | bigMike | done | 2026-11-19 | Lab umbrella: a parent task closes only when every sub-task is done | bigmike/lab/MIC-345.md |
+| MIC-344 | bigMike | done | 2026-11-19 | Lab dispatcher: the queue runs the most urgent task first, then the oldest | bigmike/lab/MIC-344.md |
+| MIC-343 | bigMike | done | 2026-11-19 | Lab restart: the service never starts a run while it is shutting down, and never kills a live one | bigmike/lab/MIC-343.md |
+| MIC-342 | bigMike | done | 2026-11-19 | Lab engines: a run never starts on an engine with no quota and picks the strongest one available | bigmike/lab/MIC-342.md |
+| MIC-341 | Second Brain | done | 2026-11-19 | Second Brain: multi-select files and folders with Ctrl/Cmd+click and act on all of them from one rig… | second-brain/lab/MIC-341.md |
+| MIC-340 | bigMike | done | 2026-11-19 | bigMike: add GitHub Copilot engine support matching Gantry implementation | bigmike/lab/MIC-340.md |
+| MIC-339 | bigMike | done | 2026-11-19 | bigMike: project chats never create Lab tasks - only Agents-tab chats do | bigmike/lab/MIC-339.md |
+| MIC-338 | bigMike | done | 2026-11-19 | bigMike: bring back the Projects section in the sidebar above Spaces, only for selected projects | bigmike/lab/MIC-338.md |
+| MIC-337 | Gantry | done | 2026-11-20 | Gantry: convert the remaining DataTable screens to the Lab table copy (MIC-289 follow-up) | gantry/lab/MIC-337.md |
+| MIC-335 | Gantry | done | 2026-11-19 | Gantry: move Change password and Log out into a menu opened by clicking the username | gantry/lab/MIC-335.md |
+| MIC-334 | Gantry | done | 2026-11-19 | Gantry requirement page: remove the empty white bands marked in the screenshot (Lab spacing, proven… | gantry/lab/MIC-334.md |
+| MIC-333 | bigMike | done | 2026-11-19 | Lab Dashboard: warning when apps are waiting for a restart, so done tasks that are not live yet are… | bigmike/lab/MIC-333.md |
+| MIC-332 | bigMike | done | 2026-11-19 | Lab Dashboard: show which engine and model each agent is using right now, fallbacks included | bigmike/lab/MIC-332.md |
+| MIC-331 | bigMike | done | 2026-11-19 | Lab Dashboard: cancel and retry a stuck or running agent from the Working now card | bigmike/lab/MIC-331.md |
+| MIC-330 | bigMike | done | 2026-11-19 | Lab: the Describe panel always keeps the right edge, every other panel opens to its left | bigmike/lab/MIC-330.md |
+| MIC-329 | Gantry | done | 2026-11-20 | Gantry: side-by-side comparison with the Lab on every screen, with real screenshots; fix every diffe… | gantry/lab/MIC-329.md |
+| MIC-328 | bigMike | done | 2026-11-19 | Lab task detail: navigate between tasks with top arrows following active filters | bigmike/lab/MIC-328.md |
+| MIC-327 | bigMike | done | 2026-11-19 | Lab Tasks: add a Project filter and put the Tasks/Trash switch on the same line as the toolbar | bigmike/lab/MIC-327.md |
+| MIC-326 | beedme-Server | done | 2026-11-19 | Server: delete Paperclip (the old external app) completely, never the bigMike Lab | beedme-server/lab/MIC-326.md |
+| MIC-325 | bigMike | done | 2026-11-19 | Lab task detail: remove the 'Hide description' button | bigmike/lab/MIC-325.md |
+| MIC-324 | Second Brain | done | 2026-11-19 | Second Brain: drag and drop to move files and folders in the file explorer on all devices | second-brain/lab/MIC-324.md |
+| MIC-323 | bigMike | done | 2026-11-19 | Lab: show the Tester's step-by-step report on each task and in the Inbox | bigmike/lab/MIC-323.md |
+| MIC-321 | bigMike | done | 2026-11-19 | Lab Tasks: keep the toolbar and filters visible in the Trash view, and restyle the Tasks/Trash switc… | bigmike/lab/MIC-321.md |
+| MIC-320 | Second Brain | done | 2026-11-19 | Second Brain: redesign the chat composer (graph view side panel) as a full-width text box with butto… | second-brain/lab/MIC-320.md |
+| MIC-319 | bigMike | done | 2026-11-19 | bigMike Lab: add 'Auto-fit columns' button (as in Gantry) and enable manual column resizing | bigmike/lab/MIC-319.md |
+| MIC-318 | Gantry | done | 2026-11-19 | Gantry: composer in the Describe panel and requirement chat uses the full width | gantry/lab/MIC-318.md |
+| MIC-317 | bigMike | done | 2026-11-19 | bigMike: composer in the 'Describe what you want' panel and all other chats uses the full width | bigmike/lab/MIC-317.md |
+| MIC-316 | bigMike | done | 2026-11-19 | Composer: use the full width of every chat panel and stop wasting side space | bigmike/lab/MIC-316.md |
+| MIC-315 | Gantry | done | 2026-11-19 | Merge duplicate MIC-312 back into MIC-311 (Gantry Documents tab fix) | gantry/lab/MIC-315.md |
+| MIC-314 | bigMike | done | 2026-11-19 | CEO and Lab: follow-ups on an existing task reopen it, no new task and no 'Create it?' question | bigmike/lab/MIC-314.md |
+| MIC-313 | bigMike | done | 2026-11-19 | Lab: reopen the same task for follow-ups instead of creating new ones | bigmike/lab/MIC-313.md |
+| MIC-311 | Gantry | done | 2026-11-19 | Gantry: make 'Auto-fit columns' also resize the columns inside each panel, including the Documents t… | gantry/lab/MIC-311.md |
+| MIC-310 | Gantry | done | 2026-11-19 | Gantry: redesign its chat composers (Describe panel and requirement chat) as a full-width rectangula… | gantry/lab/MIC-310.md |
+| MIC-309 | bigMike | done | 2026-11-19 | bigMike: redesign the chat composer as a full-width rectangular box with buttons, shared by all apps… | bigmike/lab/MIC-309.md |
+| MIC-308 | bigMike | done | 2026-11-19 | Chat composer redesign: full-width rectangular text box with buttons, in bigMike and Gantry (kept se… | bigmike/lab/MIC-308.md |
+| MIC-307 | bigMike | done | 2026-11-19 | Agents: stop ending reports with 'create a follow-up task?' offers; state leftover work in the text… | bigmike/lab/MIC-307.md |
+| MIC-306 | Gantry | done | 2026-11-18 | Gantry: add an 'Auto-fit columns' button in the top-right header that re-balances all open vertical… | gantry/lab/MIC-306.md |
+| MIC-305 | bigMike | done | 2026-11-19 | bigMike Lab: read every application brief and memory from the Second Brain when a task starts | bigmike/lab/MIC-305.md |
+| MIC-304 | Second Brain | done | 2026-11-18 | Second Brain: one short injectable brief per application (what it is, what was done, how to interven… | second-brain/lab/MIC-304.md |
+| MIC-303 | bigMike | done | 2026-11-18 | Lab history of each application goes inside that application's memory folder (memory/<app>/lab), not… | bigmike/lab/MIC-303.md |
+| MIC-301 | Gantry | done | 2026-11-18 | Gantry tables: add missing search toolbar, column resizing handles, and column min-width limits | gantry/lab/MIC-301.md |
+| MIC-300 | bigMike | done | 2026-11-18 | Lab Tasks table: enforce minimum column widths and prevent unreadable collapse on resize | bigmike/lab/MIC-300.md |
+| MIC-299 | No project | done | 2026-11-18 | Lab and Gantry tables: enforce column min-width limits and complete missing search and column sizing… | bigmike/lab/no-project/MIC-299.md |
+| MIC-298 | bigMike | done | 2026-11-18 | Lab Dashboard: add task metrics charts and remove reset activity section | bigmike/lab/MIC-298.md |
+| MIC-297 | bigMike | done | 2026-11-18 | Lab Tasks: add trash bin with soft-delete and recovery | bigmike/lab/MIC-297.md |
+| MIC-296 | bigMike | done | 2026-11-18 | Lab: task trash bin recovery and dashboard analytics revamp | bigmike/lab/MIC-296.md |
+| MIC-295 | bigMike | done | 2026-11-18 | Lab: agents must solve their own blockers and ask the owner only as a last resort, in plain words | bigmike/lab/MIC-295.md |
+| MIC-294 | Gantry | done | 2026-11-18 | Gantry: make the left sidebar resizable by dragging, exactly like the bigMike sidebar | gantry/lab/MIC-294.md |
+| MIC-293 | bigMike | done | 2026-11-18 | Lab: when changes are requested after a task is done, update the task text and keep a change log | bigmike/lab/MIC-293.md |
+| MIC-292 | bigMike | done | 2026-11-18 | Lab: never lose a point of a multi-part request (CEO splitting rule + reviewer checks every point) | bigmike/lab/MIC-292.md |
+| MIC-290 | Gantry | done | 2026-11-18 | Gantry: add the 'Describe what you want' side panel and global header toggle (copy of the Lab) | gantry/lab/MIC-290.md |
+| MIC-289 | Gantry | done | 2026-11-19 | Gantry: replace all tables with a separate copy of the Lab Tasks table (toolbar, selection, filters,… | gantry/lab/MIC-289.md |
+| MIC-288 | Gantry | done | 2026-11-18 | Gantry: contrast audit of header and unlabelled controls (dark and light) | gantry/lab/MIC-288.md |
+| MIC-287 | bigMike | done | 2026-11-18 | Agents: always add a free-text option when offering choices to the owner | bigmike/lab/MIC-287.md |
+| MIC-286 | Gantry | done | 2026-11-19 | Gantry: make the UI an exact copy of the bigMike Lab (header, PBI/requirement tables, search, descri… | gantry/lab/MIC-286.md |
+| MIC-285 | bigMike | done | 2026-11-18 | Lab 'Describe what you want' panel: keep working in background across page changes and preserve the… | bigmike/lab/MIC-285.md |
+| MIC-284 | bigMike | done | 2026-11-18 | Composer hint text: keep it, but truncate with ellipsis and show full text in a tooltip on hover whe… | bigmike/lab/MIC-284.md |
+| MIC-283 | Second Brain | done | 2026-11-18 | Second Brain: show live 'Deleting… N files' progress when deleting a folder in the file explorer | second-brain/lab/MIC-283.md |
+| MIC-282 | bigMike | done | 2026-11-18 | Lab Tasks: always show sub-tasks nested under their parent and remove the toggle that flattens them | bigmike/lab/MIC-282.md |
+| MIC-281 | No project | done | 2026-11-18 | Niente domande facoltative nei report finali: il seguito si indica nel testo e basta. | bigmike/lab/no-project/MIC-281.md |
+| MIC-280 | No project | done | 2026-11-18 | Domande agli altri agenti: solo se serve davvero per proseguire. | bigmike/lab/no-project/MIC-280.md |
+| MIC-279 | No project | done | 2026-11-18 | Se rispondi sì, il task va direttamente in `to do` e parte, senza passare dal backlog e senza un sec | bigmike/lab/no-project/MIC-279.md |
+| MIC-278 | No project | done | 2026-11-18 | Prima di creare un task scrivo titolo, responsabile e priorità, e ti faccio una sola domanda chiara:… | bigmike/lab/no-project/MIC-278.md |
+| MIC-277 | Gantry | done | 2026-11-18 | Gantry: collapsible left sidebar like bigMike, fix the labels (right panel and tabs), and resizable… | gantry/lab/MIC-277.md |
+| MIC-276 | Gantry | done | 2026-11-18 | Gantry: make the installed GitHub Copilot CLI visible to gantry.service | gantry/lab/MIC-276.md |
+| MIC-275 | bigMike | done | 2026-11-18 | Stop agents from asking the owner optional or follow-up questions in final reports | bigmike/lab/MIC-275.md |
+| MIC-274 | bigMike | done | 2026-11-18 | Make agents use needs_input when a report ends with a question for the owner | bigmike/lab/MIC-274.md |
+| MIC-273 | Gantry | done | 2026-11-18 | MIC-271 is built, committed as `5637e08` and pushed, but I have no screenshots. | gantry/lab/MIC-273.md |
+| MIC-272 | Second Brain | done | 2026-11-18 | Second Brain: Import History as first right tab, clickable history entries, and real Markdown output… | second-brain/lab/MIC-272.md |
+| MIC-271 | Gantry | done | 2026-11-18 | Gantry requirement screen: remove 'Delivery started by admin' text, replace native selects with bigM… | gantry/lab/MIC-271.md |
+| MIC-270 | bigMike | done | 2026-11-18 | Lab: make the bulk action bar non-floating and add a 'Describe another requirement' button after a t… | bigmike/lab/MIC-270.md |
+| MIC-269 | Second Brain | done | 2026-11-18 | Second Brain: replace the home page with a bigMike logo + 'Memory / Second Brain' branding, keep the… | second-brain/lab/MIC-269.md |
+| MIC-268 | Second Brain | done | 2026-11-18 | Second Brain: move Import History to a right-sidebar tab and remove right-panel icons that do nothin… | second-brain/lab/MIC-268.md |
+| MIC-267 | Gantry | done | 2026-11-18 | Gantry requirement screen: align remaining controls with the bigMike Lab and verify with screenshots | gantry/lab/MIC-267.md |
+| MIC-266 | Gantry | done | 2026-11-18 | Gantry requirement screen: move Start delivery, Add change and Add bug to the top and match the bigM… | gantry/lab/MIC-266.md |
+| MIC-265 | Gantry | done | 2026-11-18 | Gantry frontend: fix type error in RequirementRightPanel.test.tsx so npm run build passes | gantry/lab/MIC-265.md |
+| MIC-264 | Gantry | done | 2026-11-18 | Gantry requirement screen: copy the bigMike Lab controls (dropdowns, tabs, buttons) in dark and ligh… | gantry/lab/MIC-264.md |
+| MIC-263 | bigMike | done | 2026-11-18 | Lab task list: multi-select with checkbox and Cmd/Ctrl-click, bulk delete, and right-click context m… | bigmike/lab/MIC-263.md |
+| MIC-262 | bigMike | done | 2026-11-18 | Lab: frame the usage bar and add a bottom divider with spacing above the New task row | bigmike/lab/MIC-262.md |
+| MIC-255 | bigMike | done | 2026-11-18 | Lab: let agents queue a safe restart of any project app (bigMike, Gantry, others) when no other task… | bigmike/lab/MIC-255.md |
+| MIC-254 | bigMike | done | 2026-11-18 | Remove the Chat layouts settings page; keep the planet layouts as a fixed config changed only by req… | bigmike/lab/MIC-254.md |
+| MIC-253 | bigMike | done | 2026-11-18 | Chat agent Michele (CEO): give it read access everywhere, so it can inspect the system and then crea… | bigmike/lab/MIC-253.md |
+| MIC-252 | Gantry | done | 2026-11-18 | Check that Gantry is running the latest code after restart | gantry/lab/MIC-252.md |
+| MIC-251 | bigMike | done | 2026-11-18 | Lab: fix Inbox layout on Galaxy Z Fold 7 and make every Lab page responsive (no overlapping or clipp… | bigmike/lab/MIC-251.md |
+| MIC-250 | bigMike | done | 2026-11-18 | Chat page layout broken on Galaxy Z Fold 7 (unfolded) when sidebar and side panel are open | bigmike/lab/MIC-250.md |
+| MIC-249 | bigMike | done | 2026-11-18 | bigMike: remove the Settings page/entry (also inside the Lab) if no longer needed | bigmike/lab/MIC-249.md |
+| MIC-248 | bigMike | done | 2026-11-18 | Lab: side panel auto-closes like the left sidebar, and replace the close X on the Tasks page with a… | bigmike/lab/MIC-248.md |
+| MIC-247 | bigMike | done | 2026-11-18 | bigMike: chat layout templates named after planets (Earth = classic), with a dedicated Health layout | bigmike/lab/MIC-247.md |
+| MIC-246 | Second Brain | done | 2026-11-18 | Identify the skill in the YouTube short and assess feasibility for all agents and the Second Brain | second-brain/lab/MIC-246.md |
+| MIC-245 | bigMike | done | 2026-11-18 | Lab: three responsive layouts (phone, tablet/foldable, desktop) with a readable task list | bigmike/lab/MIC-245.md |
+| MIC-244 | Gantry | done | 2026-11-18 | Gantry: align PBI workspace and UI components with bigMike Lab design system | gantry/lab/MIC-244.md |
+| MIC-243 | bigMike | done | 2026-11-18 | Lab: add global header toggle to open 'Describe what you want' panel from anywhere | bigmike/lab/MIC-243.md |
+| MIC-242 | Second Brain | done | 2026-11-18 | Second Brain: two-panel Settings layout with model/fallback selection and file explorer delete fix | second-brain/lab/MIC-242.md |
+| MIC-241 | Second Brain | done | 2026-11-18 | Second Brain: persistent chat on Graph View with global memory search and bigMike composer controls | second-brain/lab/MIC-241.md |
+| MIC-240 | Second Brain | done | 2026-11-18 | Second Brain: persistent import history list, background progress tracking, and chat-triggered impor… | second-brain/lab/MIC-240.md |
+| MIC-239 | Second Brain | done | 2026-11-18 | Second Brain: persistent import history, Graph View chat with bigMike composer, and settings redesig… | second-brain/lab/MIC-239.md |
+| MIC-238 | Second Brain | done | 2026-11-18 | Second Brain: fix dropdown and context menu buttons in file explorer | second-brain/lab/MIC-238.md |
+| MIC-237 | Second Brain | done | 2026-11-18 | Second Brain: implement Obsidian-style Graph View with interactive force controls and filters | second-brain/lab/MIC-237.md |
+| MIC-236 | Gantry | done | 2026-11-18 | Gantry: reorganise the requirement screen so the centre column is only the AI chat | gantry/lab/MIC-236.md |
+| MIC-235 | bigMike | done | 2026-11-18 | Lab task screen: show attached screenshots as images and render all task content (code, images) as s… | bigmike/lab/MIC-235.md |
+| MIC-234 | Second Brain | done | 2026-11-18 | Memory app: copy the Obsidian left sidebar, tabs and right sidebar (file explorer, search, bookmarks… | second-brain/lab/MIC-234.md |
+| MIC-233 | No project | done | 2026-11-18 | Remove Khoj from the server | bigmike/lab/no-project/MIC-233.md |
+| MIC-232 | bigMike | done | 2026-11-18 | Lab: retry transient run failures (e.g. exit code 143) up to 3 times before moving a task to blocked | bigmike/lab/MIC-232.md |
+| MIC-231 | bigMike | done | 2026-11-18 | Lab task list: move the 'Collapse all' control into the top toolbar as an icon button | bigmike/lab/MIC-231.md |
+| MIC-230 | bigMike | done | 2026-11-18 | Lab: make every layout responsive inside the page; task table columns must fit and collapse leftward… | bigmike/lab/MIC-230.md |
+| MIC-229 | Gantry | done | 2026-11-18 | Gantry: test new requirement screen on desktop and mobile, deploy to dev | gantry/lab/MIC-229.md |
+| MIC-228 | Gantry | done | 2026-11-18 | Gantry: Board and Backlog open the page; remove RequirementDrawer | gantry/lab/MIC-228.md |
+| MIC-227 | Gantry | done | 2026-11-18 | Gantry: centre column with Live, Open Questions and Ask AI | gantry/lab/MIC-227.md |
+| MIC-226 | Gantry | done | 2026-11-18 | Gantry: secondary tabs (Documents, Artifacts, Evidence, Retrospective) under the centre | gantry/lab/MIC-226.md |
+| MIC-225 | Gantry | done | 2026-11-18 | Gantry: left column description and acceptance criteria | gantry/lab/MIC-225.md |
+| MIC-224 | Gantry | done | 2026-11-18 | Gantry: right column properties panel (PbiTab fields) | gantry/lab/MIC-224.md |
+| MIC-223 | Gantry | done | 2026-11-18 | Gantry: RequirementWorkspace skeleton (3 columns desktop, 3 tabs mobile) | gantry/lab/MIC-223.md |
+| MIC-222 | Gantry | done | 2026-11-18 | Gantry: design note on what a PBI chat can reach (Ask AI or agent channel) | gantry/lab/MIC-222.md |
+| MIC-221 | bigMike | done | 2026-11-18 | Lab: analysis tasks must end with clickable options, including 'create all proposed tasks' (e.g. MIC… | bigmike/lab/MIC-221.md |
+| MIC-220 | bigMike | done | 2026-11-18 | Build the server so the preview menu change is live, and make agents always build before restart | bigmike/lab/MIC-220.md |
+| MIC-219 | bigMike | done | 2026-11-18 | Lab agents: allow queued restart and push at the end of a task | bigmike/lab/MIC-219.md |
+| MIC-218 | bigMike | done | 2026-11-18 | Lab task list: fit all columns in view when the right side panel is open | bigmike/lab/MIC-218.md |
+| MIC-217 | Gantry | done | 2026-11-18 | Gantry: options to rebuild the sprint item popup as a Lab-style task screen | gantry/lab/MIC-217.md |
+| MIC-216 | bigMike | done | 2026-11-18 | Lab task list: per-column filters from the column header (magnifier icon) instead of the top filter… | bigmike/lab/MIC-216.md |
+| MIC-215 | bigMike | done | 2026-11-18 | Preview proxy: in-app navigation of proxied apps escapes to bigMike | bigmike/lab/MIC-215.md |
+| MIC-214 | Gantry | done | 2026-11-18 | Gantry: fix PBI #167 failing to load, find why artifacts are sometimes not created, show Delete only… | gantry/lab/MIC-214.md |
+| MIC-212 | bigMike | done | 2026-11-18 | Remove AnythingLLM (MIC-208) from the server and delete MIC-208 | bigmike/lab/MIC-212.md |
+| MIC-210 | No project | done | 2026-11-18 | Install Khoj directly (no Docker) in the server workspaces folder | bigmike/lab/no-project/MIC-210.md |
+| MIC-207 | Second Brain | done | 2026-11-18 | Memory app: rebuild an Obsidian-style web experience in the Second Brain app | second-brain/lab/MIC-207.md |
+| MIC-206 | Gantry | done | 2026-11-18 | Gantry: fix PBI #164 stuck on 'Loading...' and add a 'Delete PBI and discard all its changes' option… | gantry/lab/MIC-206.md |
+| MIC-205 | Gantry | done | 2026-11-18 | Deep analysis of Gantry: market alternatives and process improvements from logs | gantry/lab/MIC-205.md |
+| MIC-204 | bigMike | done | 2026-11-18 | Lab chat: replace always-visible action buttons with conversational follow-up proposals (sub-task or… | bigmike/lab/MIC-204.md |
+| MIC-203 | bigMike | done | 2026-11-17 | Lab task conversation: create tasks/subtasks from the chat and answer agent questions with clickable… | bigmike/lab/MIC-203.md |
+| MIC-202 | bigMike | done | 2026-11-17 | Lab: remove model selection from every screen and show the agent role in agent dropdowns | bigmike/lab/MIC-202.md |
+| MIC-201 | bigMike | done | 2026-11-17 | Replace native dropdowns in the Lab with a compact searchable select control | bigmike/lab/MIC-201.md |
+| MIC-200 | bigMike | done | 2026-11-17 | Chat agent selection and right-panel conversation history in bigMike | bigmike/lab/MIC-200.md |
+| MIC-199 | Gantry | done | 2026-11-17 | Requirements and frontend impact analysis for List/Kanban view toggle on Gantry Board | gantry/lab/MIC-199.md |
+| MIC-198 | bigMike | done | 2026-11-17 | Allow creating Lab tasks directly from chat in bigMike | bigmike/lab/MIC-198.md |
+| MIC-197 | bigMike | done | 2026-11-17 | Cache CapacityBanner provider quotas to avoid layout shift when opening Tasks | bigmike/lab/MIC-197.md |
+| MIC-196 | Second Brain | done | 2026-11-17 | Move every application memory under second-brain/memory (Gantry excluded) and show all of it in the… | second-brain/lab/MIC-196.md |
+| MIC-195 | Second Brain | done | 2026-11-17 | Fix the Memory app: memory operations 401 (login required) and engines falsely reported as not insta… | second-brain/lab/MIC-195.md |
+| MIC-194 | bigMike | done | 2026-11-17 | Fix Claude quota gauges in CapacityBanner overriding week usage to 100% | bigmike/lab/MIC-194.md |
+| MIC-193 | bigMike | done | 2026-11-17 | Composer status: show the model that actually answers when the selected one is at its limit | bigmike/lab/MIC-193.md |
+| MIC-192 | bigMike | done | 2026-11-17 | Never take the interface or the Lab queue down after a restart | bigmike/lab/MIC-192.md |
+| MIC-191 | bigMike | done | 2026-11-17 | Fix broken task detail side panel (property fields overlap and are cut off) on web and mobile | bigmike/lab/MIC-191.md |
+| MIC-190 | bigMike | done | 2026-11-17 | Verify queue button removal and send locking across Lab views | bigmike/lab/MIC-190.md |
+| MIC-189 | bigMike | done | 2026-11-17 | Review input component refactor and state handling | bigmike/lab/MIC-189.md |
+| MIC-188 | bigMike | done | 2026-11-17 | Refactor centralized input control to remove queue button and enforce single-flight sending | bigmike/lab/MIC-188.md |
+| MIC-187 | bigMike | done | 2026-11-17 | Identify all input component instances and state hooks in bigMike Lab | bigmike/lab/MIC-187.md |
+| MIC-186 | bigMike | done | 2026-11-17 | Remove queue button and lock message submission during active execution in bigMike Lab | bigmike/lab/MIC-186.md |
+| MIC-185 | bigMike | done | 2026-11-17 | Verify against acceptance criteria | bigmike/lab/MIC-185.md |
+| MIC-184 | bigMike | done | 2026-11-17 | Review the changes | bigmike/lab/MIC-184.md |
+| MIC-183 | bigMike | done | 2026-11-17 | Add collapse/expand all button to task list | bigmike/lab/MIC-183.md |
+| MIC-182 | bigMike | done | 2026-11-20 | Implement derived status for parent tasks | bigmike/lab/MIC-182.md |
+| MIC-181 | bigMike | done | 2026-11-17 | Define derived parent status rules | bigmike/lab/MIC-181.md |
+| MIC-180 | bigMike | done | 2026-11-20 | Task list: collapse/expand control and derived status on parent tasks | bigmike/lab/MIC-180.md |
+| MIC-179 | Second Brain | done | 2026-11-17 | Record the standing rule in the Second Brain | second-brain/lab/MIC-179.md |
+| MIC-178 | bigMike | done | 2026-11-17 | Verify auto-ship and ask-on-doubt behaviour for real | bigmike/lab/MIC-178.md |
+| MIC-177 | bigMike | cancelled | 2026-11-17 | Independent review of the auto-ship change | bigmike/lab/MIC-177.md |
+| MIC-176 | bigMike | cancelled | 2026-11-17 | Implement automatic ship without approval prompt | bigmike/lab/MIC-176.md |
+| MIC-175 | bigMike | done | 2026-11-17 | Design the auto-ship rule and the doubt criteria | bigmike/lab/MIC-175.md |
+| MIC-174 | bigMike | done | 2026-11-17 | Find every place that asks for approve and ship | bigmike/lab/MIC-174.md |
+| MIC-173 | bigMike | done | 2026-11-17 | Make approve-and-ship automatic unless there is a real doubt | bigmike/lab/MIC-173.md |
+| MIC-172 | bigMike | done | 2026-11-17 | Verify the Antigravity gauge and report the usable model | bigmike/lab/MIC-172.md |
+| MIC-171 | bigMike | done | 2026-11-17 | Fix the Antigravity gauge and show the active model | bigmike/lab/MIC-171.md |
+| MIC-170 | bigMike | done | 2026-11-17 | Investigate the Antigravity 100% usage gauge | bigmike/lab/MIC-170.md |
+| MIC-169 | bigMike | done | 2026-11-17 | Verify the Inbox works in the live Lab | bigmike/lab/MIC-169.md |
+| MIC-168 | bigMike | done | 2026-11-17 | Fix the Inbox endpoint or route | bigmike/lab/MIC-168.md |
+| MIC-167 | bigMike | done | 2026-11-17 | Diagnose Inbox 'not found' error | bigmike/lab/MIC-167.md |
+| MIC-166 | bigMike | done | 2026-11-17 | Fix Inbox 'not found' error and check Antigravity usage and active model | bigmike/lab/MIC-166.md |
+| MIC-165 | bigMike | done | 2026-11-17 | Verify FIFO order against acceptance criteria | bigmike/lab/MIC-165.md |
+| MIC-164 | bigMike | done | 2026-11-17 | Review the FIFO ordering change | bigmike/lab/MIC-164.md |
+| MIC-163 | bigMike | done | 2026-11-17 | Change task selection to oldest-created first (FIFO) | bigmike/lab/MIC-163.md |
+| MIC-162 | bigMike | done | 2026-11-17 | Find where the task pick order is decided | bigmike/lab/MIC-162.md |
+| MIC-161 | bigMike | done | 2026-11-17 | Process Lab tasks in FIFO order (oldest opened first) | bigmike/lab/MIC-161.md |
+| MIC-160 | bigMike | done | 2026-11-17 | Verify the layout fix with real screenshots | bigmike/lab/MIC-160.md |
+| MIC-159 | bigMike | done | 2026-11-17 | Review the layout fix | bigmike/lab/MIC-159.md |
+| MIC-158 | bigMike | done | 2026-11-17 | Fix the message list and composer layout | bigmike/lab/MIC-158.md |
+| MIC-157 | bigMike | done | 2026-11-17 | Find the cause of the overlapping chat layout | bigmike/lab/MIC-157.md |
+| MIC-156 | bigMike | done | 2026-11-17 | Fix broken chat layout: overlapping text near the composer | bigmike/lab/MIC-156.md |
+| MIC-155 | bigMike | done | 2026-11-17 | Verify Delete placement and New task bar alignment | bigmike/lab/MIC-155.md |
+| MIC-154 | bigMike | done | 2026-11-17 | Restore right alignment of the New task bar under the engines | bigmike/lab/MIC-154.md |
+| MIC-153 | bigMike | done | 2026-11-17 | Remove Delete from table rows and add it to the item detail view | bigmike/lab/MIC-153.md |
+| MIC-152 | bigMike | done | 2026-11-17 | Lab: remove Delete from task table, keep it only in item detail, and right-align the New task bar | bigmike/lab/MIC-152.md |
+| MIC-151 | bigMike | done | 2026-11-17 | Verify all UI changes on the live site against acceptance criteria | bigmike/lab/MIC-151.md |
+| MIC-150 | bigMike | done | 2026-11-17 | Code review of the UI changes | bigmike/lab/MIC-150.md |
+| MIC-149 | bigMike | done | 2026-11-17 | In-chat approval card with clear summary and options | bigmike/lab/MIC-149.md |
+| MIC-148 | bigMike | done | 2026-11-17 | Redesign the mobile interface from scratch | bigmike/lab/MIC-148.md |
+| MIC-147 | bigMike | done | 2026-11-17 | Fix Lab table columns: Waiting for shows only the blocking key; no overlap | bigmike/lab/MIC-147.md |
+| MIC-146 | bigMike | done | 2026-11-17 | Keep side panel open across navigation, including Describe what you want | bigmike/lab/MIC-146.md |
+| MIC-145 | bigMike | done | 2026-11-17 | Design plan: persistent panel, mobile redesign and in-chat approval card | bigmike/lab/MIC-145.md |
+| MIC-144 | bigMike | done | 2026-11-17 | Analyse current side panel, table, mobile and approval UI against the request | bigmike/lab/MIC-144.md |
+| MIC-143 | bigMike | done | 2026-11-17 | bigMike UI: persistent side panel, table layout, mobile redesign and clearer approvals | bigmike/lab/MIC-143.md |
+| MIC-142 | bigMike | cancelled | 2026-11-17 | Verify tables against acceptance criteria | bigmike/lab/MIC-142.md |
+| MIC-141 | bigMike | done | 2026-11-17 | Review the table layout and inline editing code | bigmike/lab/MIC-141.md |
+| MIC-140 | bigMike | done | 2026-11-17 | Implement double-click editing of status, priority and assignee | bigmike/lab/MIC-140.md |
+| MIC-139 | bigMike | done | 2026-11-17 | Implement the shared table layout fix | bigmike/lab/MIC-139.md |
+| MIC-138 | bigMike | done | 2026-11-17 | Audit the Lab tables and design the shared table layout | bigmike/lab/MIC-138.md |
+| MIC-137 | bigMike | done | 2026-11-17 | Lab tables: edit status, priority and assignee in place, and fix the column layout with a side panel… | bigmike/lab/MIC-137.md |
+| MIC-136 | Second Brain | done | 2026-11-17 | Verify on the live site against the acceptance criteria | second-brain/lab/MIC-136.md |
+| MIC-135 | Second Brain | done | 2026-11-17 | Review code of the memory changes | second-brain/lab/MIC-135.md |
+| MIC-134 | Second Brain | done | 2026-11-17 | Redesign the Second Brain UI and declutter the memory graph | second-brain/lab/MIC-134.md |
+| MIC-133 | Second Brain | done | 2026-11-17 | Add a bigMike-only memory refresh button at top centre | second-brain/lab/MIC-133.md |
+| MIC-132 | Second Brain | done | 2026-11-17 | Fix login and add the engine panel with agent connection | second-brain/lab/MIC-132.md |
+| MIC-131 | Second Brain | done | 2026-11-17 | Research modern UI patterns for a memory and wiki app | second-brain/lab/MIC-131.md |
+| MIC-130 | Second Brain | done | 2026-11-17 | Design plan: engine panel, agent connection, auth and bigMike-only refresh | second-brain/lab/MIC-130.md |
+| MIC-129 | Second Brain | done | 2026-11-17 | Analyse the login-required error and the existing engine panel | second-brain/lab/MIC-129.md |
+| MIC-128 | Second Brain | done | 2026-11-17 | Second Brain: engine panel, agents link, UI redesign and bigMike memory refresh | second-brain/lab/MIC-128.md |
+| MIC-127 | bigMike | done | 2026-11-17 | Lab: new tasks must start by themselves; backlog only when Michele parks a task | bigmike/lab/MIC-127.md |
+| MIC-126 | bigMike | done | 2026-11-17 | Verify the Tasks page layout against acceptance criteria | bigmike/lab/MIC-126.md |
+| MIC-125 | bigMike | done | 2026-11-17 | Review the Tasks page layout change | bigmike/lab/MIC-125.md |
+| MIC-124 | bigMike | done | 2026-11-17 | Move the capacity strip under the top bar and remove the duplicate TASKS heading | bigmike/lab/MIC-124.md |
+| MIC-123 | bigMike | done | 2026-11-17 | Check Tasks page layout and impact of moving the capacity strip | bigmike/lab/MIC-123.md |
+| MIC-122 | bigMike | done | 2026-11-17 | Lab Tasks page: capacity bar under header, single-line scrolling, remove duplicate 'TASKS' title | bigmike/lab/MIC-122.md |
+| MIC-121 | bigMike | done | 2026-11-17 | Fix "unknown attachment" error when sending a chat message with an image | bigmike/lab/MIC-121.md |
+| MIC-120 | bigMike | done | 2026-11-17 | Lab task page: redesign layout (fewer scrollbars, two-column center) and shrink the composer | bigmike/lab/MIC-120.md |
+| MIC-119 | bigMike | done | 2026-11-17 | Shared composer: built-in layout variants (page, side panel, inbox reply) and short placeholder | bigmike/lab/MIC-119.md |
+| MIC-118 | bigMike | done | 2026-11-17 | Describe what you want: show a clear loading screen in the side panel while the CEO plans the tasks | bigmike/lab/MIC-118.md |
+| MIC-117 | bigMike | done | 2026-11-17 | Verify history feature against acceptance criteria | bigmike/lab/MIC-117.md |
+| MIC-116 | bigMike | done | 2026-11-17 | Review the history feature code | bigmike/lab/MIC-116.md |
+| MIC-115 | bigMike | done | 2026-11-17 | Implement history API and the collapsed Inbox section | bigmike/lab/MIC-115.md |
+| MIC-114 | bigMike | done | 2026-11-17 | Design the Inbox history section | bigmike/lab/MIC-114.md |
+| MIC-113 | bigMike | done | 2026-11-17 | Check existing decision data and Inbox impact | bigmike/lab/MIC-113.md |
+| MIC-112 | bigMike | done | 2026-11-17 | Inbox: collapsed history of Michele's decisions | bigmike/lab/MIC-112.md |
+| MIC-111 | bigMike | done | 2026-11-17 | Capacity banner: show the same numbers as the chat status line, full 'Session'/'Week' labels, small… | bigmike/lab/MIC-111.md |
+| MIC-110 | bigMike | done | 2026-11-17 | Describe what you want: use the one shared Ask Big Mike composer (paste, voice, send) in the right-h… | bigmike/lab/MIC-110.md |
+| MIC-109 | bigMike | done | 2026-11-17 | Tasks capacity banner: compact single line, active providers only, money balance for credit provider… | bigmike/lab/MIC-109.md |
+| MIC-108 | bigMike | done | 2026-11-17 | Draft resurrection regression tests and build verification | bigmike/lab/MIC-108.md |
+| MIC-107 | bigMike | done | 2026-11-17 | Frontend draft suppression: block re-save on send and check last message on hydrate | bigmike/lab/MIC-107.md |
+| MIC-106 | bigMike | done | 2026-11-17 | Backend draft guard: reject and discard drafts matching thread last message | bigmike/lab/MIC-106.md |
+| MIC-105 | bigMike | done | 2026-11-17 | Fix composer draft resurrection once and for all (client and server guard) | bigmike/lab/MIC-105.md |
+| MIC-104 | bigMike | done | 2026-11-17 | Lab Tasks: add date-range filter (Today, This week, This month, This year, ...) | bigmike/lab/MIC-104.md |
+| MIC-103 | bigMike | done | 2026-11-17 | Verify dashboard widgets, update web tests, and build web bundle | bigmike/lab/MIC-103.md |
+| MIC-102 | bigMike | done | 2026-11-17 | Costs dashboard: KPI metric cards, visual gauges, and polished provider panels | bigmike/lab/MIC-102.md |
+| MIC-101 | bigMike | done | 2026-11-17 | Tasks top summary: agent capacity banner with circular usage gauges | bigmike/lab/MIC-101.md |
+| MIC-100 | bigMike | done | 2026-11-17 | Usage dashboards: rich Costs dashboard and top agent usage summary banner in Tasks | bigmike/lab/MIC-100.md |
+| MIC-99 | bigMike | done | 2026-11-17 | Update tests for icon-based ViewToggle and verify web build | bigmike/lab/MIC-99.md |
+| MIC-98 | bigMike | done | 2026-11-17 | Harmonize toolbar layout and controls across all Lab sections | bigmike/lab/MIC-98.md |
+| MIC-97 | bigMike | done | 2026-11-17 | Update ViewToggle in ui.tsx to use Lucide icons (List and LayoutGrid) | bigmike/lab/MIC-97.md |
+| MIC-96 | bigMike | done | 2026-11-17 | Consistent toolbar layout and icons across all Lab sections | bigmike/lab/MIC-96.md |
+| MIC-95 | bigMike | done | 2026-11-17 | Intake verification: unit tests for intake attachments, sub-task creation, and web build | bigmike/lab/MIC-95.md |
+| MIC-94 | bigMike | done | 2026-11-17 | Intake frontend: file/image upload button and drag-drop in 'Describe what you want' drawer | bigmike/lab/MIC-94.md |
+| MIC-93 | bigMike | done | 2026-11-17 | Intake backend: support attachments and parent + sub-task generation | bigmike/lab/MIC-93.md |
+| MIC-92 | bigMike | done | 2026-11-17 | Intake: file attachments and automatic sub-task breakdown by Michele | bigmike/lab/MIC-92.md |
+| MIC-91 | bigMike | done | 2026-11-17 | Audit recent done tasks (MIC-61 to MIC-83): what is really committed, pushed, built and live | bigmike/lab/MIC-91.md |
+| MIC-88 | bigMike | done | 2026-11-17 | Definition of Done: a code change never goes to done without commit, build and Michele's approval to… | bigmike/lab/MIC-88.md |
+| MIC-87 | Second Brain | done | 2026-11-17 | Audit done tasks: what is really committed, pushed, built and live (Second Brain project) | second-brain/lab/MIC-87.md |
+| MIC-86 | bigMike | done | 2026-11-17 | Audit done tasks: what is really committed, pushed, built and live (bigMike project) | bigmike/lab/MIC-86.md |
+| MIC-85 | bigMike | done | 2026-11-17 | Chat drafts still resurrect old attachments: fix client-side persistence (follow-up of MIC-77) | bigmike/lab/MIC-85.md |
+| MIC-84 | bigMike | done | 2026-11-17 | Lab > Tasks: add 'Active' and 'Completed' status presets in Filter menu and chips | bigmike/lab/MIC-84.md |
+| MIC-83 | bigMike | done | 2026-11-17 | Lab TaskPage: persistent Conversation header bar, avatar top alignment, and smart scroll to message… | bigmike/lab/MIC-83.md |
+| MIC-82 | bigMike | done | 2026-11-17 | Parent task status: parent task must never show 'Idle' while any sub-task is in progress | bigmike/lab/MIC-82.md |
+| MIC-81 | Second Brain | done | 2026-11-17 | Second Brain 3/3 (UI polish, Tree fix, all-file Viewer, and Settings & Connectors panel) | second-brain/lab/MIC-81.md |
+| MIC-80 | Second Brain | done | 2026-11-17 | Second Brain 2/3 (Import & Staging view): dedicated folder/file drag-and-drop staging area with per-… | second-brain/lab/MIC-80.md |
+| MIC-79 | bigMike | done | 2026-11-17 | Second Brain 1/3 (bigMike + Memory auth & ask API): fix 'login required' on /api/memory/* and implem… | bigmike/lab/MIC-79.md |
+| MIC-78 | bigMike | done | 2026-11-17 | Lab TaskPage & respond API: never keep sent reply in composer when agent is busy; pin Requirement at… | bigmike/lab/MIC-78.md |
+| MIC-77 | bigMike | done | 2026-11-17 | Fix chat drafts: keep only while they are the latest unsent input, clear after any send | bigmike/lab/MIC-77.md |
+| MIC-76 | bigMike | done | 2026-11-17 | Lab tables: single-line no-wrap cells/headers, truncating Title column, fit to width, and resizable… | bigmike/lab/MIC-76.md |
+| MIC-75 | bigMike | done | 2026-11-17 | Lab HTML descriptions (RichText): full support for images (auto-embed, editor upload/paste, lightbox… | bigmike/lab/MIC-75.md |
+| MIC-74 | bigMike | done | 2026-11-17 | Lab > Costs: format Provider usage cards with grouped sections and circular ring gauges like 'View u… | bigmike/lab/MIC-74.md |
+| MIC-73 | bigMike | done | 2026-11-17 | Chat composer drafts: fix localStorage + attachment resurrection on reload and explicitly clear draf… | bigmike/lab/MIC-73.md |
+| MIC-72 | bigMike | done | 2026-11-17 | Lab parent tasks: setting a parent task to 'To do' (or 'Backlog') automatically cascades to its sub-… | bigmike/lab/MIC-72.md |
+| MIC-71 | bigMike | done | 2026-11-17 | Lab parent tasks: auto-complete parent task to 'done' when all its sub-tasks are done (no redundant… | bigmike/lab/MIC-71.md |
+| MIC-70 | bigMike | done | 2026-11-17 | Lab status label: change 'Agent working' to 'In progress' and keep status badges on a single line | bigmike/lab/MIC-70.md |
+| MIC-69 | bigMike | done | 2026-11-17 | Lab Inbox & Tasks: remove useless 'Failed runs (last 7 days)' from Inbox, and render attached screen… | bigmike/lab/MIC-69.md |
+| MIC-68 | bigMike | done | 2026-11-17 | Lab refresh: remove 'Updated just now' label, add 1–5 min auto-refresh options, and refresh silently… | bigmike/lab/MIC-68.md |
+| MIC-67 | bigMike | done | 2026-11-17 | Lab 'Describe what you want' (intake): fix CEO prompt/scope so it always returns JSON tasks instead… | bigmike/lab/MIC-67.md |
+| MIC-66 | bigMike | done | 2026-11-17 | Lab statuses: unify 'Needs your answer' and 'Ready for your approval' into 'In Review', and rename '… | bigmike/lab/MIC-66.md |
+| MIC-65 | bigMike | done | 2026-11-17 | Chat composer drafts: always clear saved draft on send or queue (server + client) and fix hydration… | bigmike/lab/MIC-65.md |
+| MIC-64 | bigMike | done | 2026-11-17 | Lab: a refresh icon on every page where it makes sense | bigmike/lab/MIC-64.md |
+| MIC-63 | bigMike | done | 2026-11-17 | Lab layout: everything opens in the right-hand page, the sidebar always stays; icon-only rail; every… | bigmike/lab/MIC-63.md |
+| MIC-62 | bigMike | done | 2026-11-17 | Lab: sorting on every table and list, and every active filter shown as a chip with an X | bigmike/lab/MIC-62.md |
+| MIC-61 | bigMike | done | 2026-11-17 | Lab: see live what an agent is doing (activity box like bigMike's), and keep the steps of each run | bigmike/lab/MIC-61.md |
+| MIC-60 | bigMike | done | 2026-11-17 | Lab > Projects: the open project page like Paperclip's (opened from the list, not the side menu) | bigmike/lab/MIC-60.md |
+| MIC-59 | bigMike | done | 2026-11-17 | Lab > Projects: list like Paperclip's (search, sort, favourites, task counts) | bigmike/lab/MIC-59.md |
+| MIC-58 | bigMike | done | 2026-11-17 | Lab > Tasks: copy Paperclip's toolbar (view, nesting, columns, filter, sort, group) with the same fu… | bigmike/lab/MIC-58.md |
+| MIC-57 | bigMike | done | 2026-11-17 | Lab: a face icon for each agent (Saint Seiya inspired) | bigmike/lab/MIC-57.md |
+| MIC-56 | bigMike | done | 2026-11-17 | Lab: every Lab chat uses bigMike's composer, model choice included | bigmike/lab/MIC-56.md |
+| MIC-55 | bigMike | done | 2026-11-17 | Lab: task conversations rendered with the quality of bigMike's chat | bigmike/lab/MIC-55.md |
+| MIC-54 | bigMike | done | 2026-11-17 | Lab: description fields are HTML (rich text editor, safe rendering) | bigmike/lab/MIC-54.md |
+| MIC-53 | bigMike | done | 2026-11-17 | Lab: sub-tasks shown as a tree in the task list and on the task page | bigmike/lab/MIC-53.md |
+| MIC-52 | bigMike | done | 2026-11-17 | Lab polish: umbrella (sub-tasks, HTML descriptions, chat quality, composer, agent icons) | bigmike/lab/MIC-52.md |
+| MIC-51 | bigMike | done | 2026-11-17 | Costs: usage of all agents and providers (final check) | bigmike/lab/MIC-51.md |
+| MIC-50 | bigMike | done | 2026-11-17 | Costs 3/3: Providers and per-agent usage screens in the Lab | bigmike/lab/MIC-50.md |
+| MIC-49 | bigMike | done | 2026-11-17 | Costs 2/3: backend for provider usage and subscription prices | bigmike/lab/MIC-49.md |
+| MIC-48 | bigMike | done | 2026-11-17 | Costs 1/3: record engine, model, duration and tokens for every agent run | bigmike/lab/MIC-48.md |
+| MIC-47 | bigMike | done | 2026-11-17 | Tasks list: Project column and grouping by project or agent | bigmike/lab/MIC-47.md |
+| MIC-46 | bigMike | done | 2026-11-17 | Lab like Paperclip: agents start by themselves (assignment, comments, dependencies); Claude only cre… | bigmike/lab/MIC-46.md |
+| MIC-45 | bigMike | done | 2026-11-17 | Lab: complete every task field (agent impersonation) + status clarity + fallback engines/models per… | bigmike/lab/MIC-45.md |
+| MIC-44 | bigMike | done | 2026-11-17 | Lab Connectors and Skills: logo, publisher and trust info | bigmike/lab/MIC-44.md |
+| MIC-43 | bigMike | done | 2026-11-17 | Lab: approvals only upfront (questions with options); finished work goes to done | bigmike/lab/MIC-43.md |
+| MIC-42 | bigMike | done | 2026-11-17 | Lab sidebar: count badges on each item | bigmike/lab/MIC-42.md |
+| MIC-41 | bigMike | done | 2026-11-17 | Lab: browser Back steps through Lab screens, not out to the chat | bigmike/lab/MIC-41.md |
+| MIC-40 | bigMike | done | 2026-11-17 | Build web bundle and verify layout | bigmike/lab/MIC-40.md |
+| MIC-39 | bigMike | done | 2026-11-17 | Enlarge toolbar buttons and optimize mobile bottom spacing | bigmike/lab/MIC-39.md |
+| MIC-38 | bigMike | done | 2026-11-17 | Enlarge bottom preview toolbar buttons and adjust container spacing | bigmike/lab/MIC-38.md |
+| MIC-37 | bigMike | done | 2026-11-17 | Build and verify | bigmike/lab/MIC-37.md |
+| MIC-36 | bigMike | done | 2026-11-17 | Auto-detect dev server ports in preview-info | bigmike/lab/MIC-36.md |
+| MIC-35 | bigMike | done | 2026-11-17 | Auto-discover workspace project folders | bigmike/lab/MIC-35.md |
+| MIC-34 | bigMike | done | 2026-11-17 | Register second-brain-app in config and settings | bigmike/lab/MIC-34.md |
+| MIC-33 | bigMike | done | 2026-11-17 | Auto-discover workspace projects and add Memory application | bigmike/lab/MIC-33.md |
+| MIC-32 | bigMike | done | 2026-11-17 | Test, build web bundle, and queue service restart | bigmike/lab/MIC-32.md |
+| MIC-31 | bigMike | done | 2026-11-17 | Enable immediate visual feedback and expansion when dragging from collapsed rail | bigmike/lab/MIC-31.md |
+| MIC-30 | bigMike | done | 2026-11-17 | Add smooth animated transition when collapsing to icons | bigmike/lab/MIC-30.md |
+| MIC-29 | bigMike | done | 2026-11-17 | Sidebar: smooth transition on collapse and immediate drag feedback on expand | bigmike/lab/MIC-29.md |
+| MIC-28 | bigMike | done | 2026-11-17 | Build and verify | bigmike/lab/MIC-28.md |
+| MIC-27 | bigMike | done | 2026-11-17 | Integrate annotation and screenshot toolbar into PreviewPanel | bigmike/lab/MIC-27.md |
+| MIC-26 | bigMike | done | 2026-11-17 | Add screenshot support for preview apps | bigmike/lab/MIC-26.md |
+| MIC-25 | bigMike | done | 2026-11-17 | Set Project preview as default mode | bigmike/lab/MIC-25.md |
+| MIC-24 | bigMike | done | 2026-11-17 | Default to Project preview and add drawing/screenshot toolbar | bigmike/lab/MIC-24.md |
+| MIC-23 | bigMike | done | 2026-11-17 | Run tests, build web app, commit, push, and restart bigmike.service | bigmike/lab/MIC-23.md |
+| MIC-22 | bigMike | done | 2026-11-17 | Update App.tsx railWidth handling and clean up persisted rail widths | bigmike/lab/MIC-22.md |
+| MIC-21 | bigMike | done | 2026-11-17 | Update SidebarResizer logic to immediately snap to RAIL_WIDTH upon collapse | bigmike/lab/MIC-21.md |
+| MIC-20 | bigMike | done | 2026-11-17 | Sidebar: collapse immediately to rail width on icon mode | bigmike/lab/MIC-20.md |
+| MIC-19 | bigMike | done | 2026-11-17 | Lab: make clear whose turn it is; every ask to Michele lands in the Inbox with what is asked | bigmike/lab/MIC-19.md |
+| MIC-18 | bigMike | done | 2026-11-17 | Move the four engines' settings (Claude, Antigravity, OpenCode, Codex) from Settings into the Lab | bigmike/lab/MIC-18.md |
+| MIC-17 | bigMike | done | 2026-11-17 | Lab chat: task numbers must be clickable and explain what they are | bigmike/lab/MIC-17.md |
+| MIC-16 | Second Brain | done | 2026-11-17 | Restructure: everything that feeds the wiki goes under second-brain/memory | second-brain/lab/MIC-16.md |
+| MIC-15 | Second Brain | done | 2026-11-17 | Second Brain app: fix Not found, show all file types, conversion inbox, modern UI | second-brain/lab/MIC-15.md |
+| MIC-14 | Second Brain | done | 2026-11-17 | Switch on the nightly wiki routine after the move | second-brain/lab/MIC-14.md |
+| MIC-13 | Second Brain | done | 2026-11-17 | Decide how the Gantry memory reaches the Second Brain | second-brain/lab/MIC-13.md |
+| MIC-12 | Second Brain | done | 2026-11-17 | Cross-domain pages: Proteins and Nutrition, and the protein intake versus cost question | second-brain/lab/MIC-12.md |
+| MIC-11 | Second Brain | done | 2026-11-17 | Nightly freshness and health check of the Second Brain | second-brain/lab/MIC-11.md |
+| MIC-10 | Second Brain | done | 2026-11-17 | Nightly generators: Health and Finance monthly summaries as Markdown (no AI) | second-brain/lab/MIC-10.md |
+| MIC-9 | Second Brain | done | 2026-11-17 | Point bigMike memory at the Second Brain and retire the old Settings memory screens | second-brain/lab/MIC-9.md |
+| MIC-8 | Second Brain | done | 2026-11-17 | App phase 5: security review of write paths and Health access | second-brain/lab/MIC-8.md |
+| MIC-7 | Second Brain | done | 2026-11-17 | App phase 4: question box (including Health and Finance summaries) | second-brain/lab/MIC-7.md |
+| MIC-6 | Second Brain | done | 2026-11-17 | Make memory.beedme.online reachable | second-brain/lab/MIC-6.md |
+| MIC-5 | Second Brain | done | 2026-11-17 | Rebuild the memory: Second Brain app live and bigMike reading from it | second-brain/lab/MIC-5.md |
+| MIC-4 | bigMike | done | 2026-11-17 | Enforce it in the tool list | bigmike/lab/MIC-4.md |
+| MIC-3 | bigMike | done | 2026-11-17 | Write the rule everywhere | bigmike/lab/MIC-3.md |
+| MIC-2 | bigMike | done | 2026-11-17 | bigmike-lab command for coding agents | bigmike/lab/MIC-2.md |
+| MIC-1 | bigMike | done | 2026-11-17 | Every request becomes a Lab task; never subagents | bigmike/lab/MIC-1.md |
