@@ -4,7 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-824 | mail | todo | 2026-12-05 | Mail: bigMike → Smithers | bigmike/lab/no-project/MIC-824.md |
+| MIC-825 | bigMike | in_progress | 2026-12-05 | Review: Skinner reviews the MIC-823 dictation history change | bigmike/lab/MIC-825.md |
+| MIC-824 | mail | in_progress | 2026-12-05 | Mail: bigMike → Smithers | bigmike/lab/no-project/MIC-824.md |
 | MIC-823 | bigMike | todo | 2026-12-05 | bigMike Hub: long-press or right-click the microphone to browse all past transcripts, loading 20 at… | bigmike/lab/MIC-823.md |
 | MIC-822 | bigMike | done | 2026-12-05 | Terminal commands claude-deepseek and claude-openrouter, and opencode, using the bigMike API keys | bigmike/lab/MIC-822.md |
 | MIC-821 | bigMike | done | 2026-12-05 | Keep bigMike and Gantry running: Restart=always on both user services | bigmike/lab/MIC-821.md |
