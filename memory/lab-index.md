@@ -4,9 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-848 | bigMike | todo | 2026-12-05 | Lab: a finished task closes at once and the next one starts (remove the steps after the work) | bigmike/lab/MIC-848.md |
+| MIC-848 | bigMike | done | 2026-12-05 | Lab: a finished task closes at once and the next one starts (remove the steps after the work) | bigmike/lab/MIC-848.md |
 | MIC-847 | bigMike | cancelled | 2026-12-05 | Hub agents work as before: live end-to-end check of tasks, approval cards, conversation resume and f… | bigmike/lab/MIC-847.md |
-| MIC-846 | bigMike | in_progress | 2026-12-05 | Fix the red server test suite on main (45 failing tests) | bigmike/lab/MIC-846.md |
+| MIC-846 | bigMike | done | 2026-12-05 | Fix the red server test suite on main (45 failing tests) | bigmike/lab/MIC-846.md |
 | MIC-845 | bigMike | done | 2026-12-05 | Free disk space: delete the safe list (stale /tmp scratch, rebuildable caches, closed-task worktrees… | bigmike/lab/MIC-845.md |
 | MIC-844 | bigMike | done | 2026-12-05 | Hub and Lab: one live line saying what an agent is doing right now, with the time | bigmike/lab/MIC-844.md |
 | MIC-843 | mail | done | 2026-12-05 | Review: Skinner reviews the MIC-827 shared microphone in Mail | bigmike/lab/no-project/MIC-843.md |
