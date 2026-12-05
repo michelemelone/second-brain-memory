@@ -4,7 +4,6 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-836 | bigMike | todo | 2026-12-05 | Hub: find out how agent and model selection works, and add saved defaults | bigmike/lab/MIC-836.md |
 | MIC-835 | bigMike | todo | 2026-12-05 | Hub and Lab: one quota circle with a live remaining-quota panel, and remove quota info from the prom… | bigmike/lab/MIC-835.md |
 | MIC-834 | bigMike | todo | 2026-12-05 | Audit API keys and configuration, and centralise local config in the AI Agent folder | bigmike/lab/MIC-834.md |
 | MIC-833 | bigMike | todo | 2026-12-05 | bigMike: Settings → AI Voice (Deepgram key) and screen wake lock while dictating | bigmike/lab/MIC-833.md |
@@ -20,7 +19,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-823 | bigMike | todo | 2026-12-05 | bigMike Hub: long-press or right-click the microphone to browse all past transcripts, loading 20 at… | bigmike/lab/MIC-823.md |
 | MIC-822 | bigMike | done | 2026-12-05 | Terminal commands claude-deepseek and claude-openrouter, and opencode, using the bigMike API keys | bigmike/lab/MIC-822.md |
 | MIC-821 | bigMike | done | 2026-12-05 | Keep bigMike and Gantry running: Restart=always on both user services | bigmike/lab/MIC-821.md |
-| MIC-820 | bigMike | in_review | 2026-12-05 | bigMike Hub: live streaming dictation with Deepgram Nova-3 (EU endpoint) | bigmike/lab/MIC-820.md |
+| MIC-820 | bigMike | done | 2026-12-05 | bigMike Hub: live streaming dictation with Deepgram Nova-3 (EU endpoint) | bigmike/lab/MIC-820.md |
 | MIC-819 | mail | done | 2026-12-04 | Review: Skinner checks the MIC-818 Mail ownership section (MIC-815 trial) | bigmike/lab/no-project/MIC-819.md |
 | MIC-818 | mail | done | 2026-12-04 | Mail: document the full-stack ownership in docs/agent-rules.md | bigmike/lab/no-project/MIC-818.md |
 | MIC-817 | bigMike | done | 2026-12-04 | Lab: agent settings at a glance — an icon gallery and every field the owner can edit | bigmike/lab/MIC-817.md |
