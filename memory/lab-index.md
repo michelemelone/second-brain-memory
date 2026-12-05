@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-822 | bigMike | in_progress | 2026-12-05 | Terminal commands claude-deepseek and claude-openrouter, and opencode, using the bigMike API keys | bigmike/lab/MIC-822.md |
 | MIC-821 | bigMike | done | 2026-12-05 | Keep bigMike and Gantry running: Restart=always on both user services | bigmike/lab/MIC-821.md |
 | MIC-820 | bigMike | in_review | 2026-12-05 | bigMike Hub: live streaming dictation with Deepgram Nova-3 (EU endpoint) | bigmike/lab/MIC-820.md |
 | MIC-819 | mail | done | 2026-12-04 | Review: Skinner checks the MIC-818 Mail ownership section (MIC-815 trial) | bigmike/lab/no-project/MIC-819.md |
