@@ -13,8 +13,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-835 | bigMike | todo | 2026-12-05 | One quota circle in Chat, Hub and Lab with a live remaining-quota panel; remove the other quota rows | bigmike/lab/MIC-835.md |
 | MIC-834 | bigMike | done | 2026-12-05 | Audit API keys and configuration, and centralise local config in the AI Agent folder | bigmike/lab/MIC-834.md |
 | MIC-833 | bigMike | todo | 2026-12-05 | bigMike: AI Voice settings, screen stays on while dictating, recordings up to 10 minutes | bigmike/lab/MIC-833.md |
-| MIC-832 | bigMike | todo | 2026-12-05 | bigMike Hub: a message waits for attachments that are still uploading, then sends | bigmike/lab/MIC-832.md |
-| MIC-831 | second-brain-app | in_progress | 2026-12-05 | Second Brain: remove the unused chat and voice code | bigmike/lab/no-project/MIC-831.md |
+| MIC-832 | bigMike | in_progress | 2026-12-05 | bigMike Hub: a message waits for attachments that are still uploading, then sends | bigmike/lab/MIC-832.md |
+| MIC-831 | second-brain-app | todo | 2026-12-05 | Second Brain: remove the unused chat and voice code | bigmike/lab/no-project/MIC-831.md |
 | MIC-830 | bigMike | todo | 2026-12-05 | bigMike Hub: add the microphone to the remaining prompt fields | bigmike/lab/MIC-830.md |
 | MIC-829 | Gantry | done | 2026-12-05 | Gantry: switch the chat input to the shared dictation widget | gantry/lab/MIC-829.md |
 | MIC-828 | Health portal | done | 2026-12-05 | Health: replace the built-in chat's old microphone with the shared widget | health/lab/MIC-828.md |
