@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-843 | mail | done | 2026-12-05 | Review: Skinner reviews the MIC-827 shared microphone in Mail | bigmike/lab/no-project/MIC-843.md |
-| MIC-842 | bigMike | todo | 2026-12-05 | Permissions: beedme leaves the docker, lxd and libvirt groups; agents use a short list of allowed co… | bigmike/lab/MIC-842.md |
+| MIC-842 | bigMike | in_progress | 2026-12-05 | Permissions: beedme leaves the docker, lxd and libvirt groups; agents use a short list of allowed co… | bigmike/lab/MIC-842.md |
 | MIC-841 | bigMike | done | 2026-12-05 | API keys held by a separate system user: agents use them through commands, never read them | bigmike/lab/MIC-841.md |
 | MIC-840 | bigMike | done | 2026-12-05 | Review: Skinner reviews the second MIC-823 dictation history change | bigmike/lab/MIC-840.md |
 | MIC-839 | bigMike | todo | 2026-12-05 | Hub: bigMike's conversation is the real Chat, with the same powers | bigmike/lab/MIC-839.md |
