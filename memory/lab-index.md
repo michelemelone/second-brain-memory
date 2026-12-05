@@ -7,13 +7,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-835 | bigMike | todo | 2026-12-05 | Hub and Lab: one quota circle with a live remaining-quota panel, and remove quota info from the prom… | bigmike/lab/MIC-835.md |
 | MIC-834 | bigMike | todo | 2026-12-05 | Audit API keys and configuration, and centralise local config in the AI Agent folder | bigmike/lab/MIC-834.md |
 | MIC-833 | bigMike | todo | 2026-12-05 | bigMike: Settings → AI Voice (Deepgram key) and screen wake lock while dictating | bigmike/lab/MIC-833.md |
-| MIC-832 | bigMike | todo | 2026-12-05 | bigMike Hub: a message waits for attachments that are still uploading, then sends | bigmike/lab/MIC-832.md |
+| MIC-832 | bigMike | in_progress | 2026-12-05 | bigMike Hub: a message waits for attachments that are still uploading, then sends | bigmike/lab/MIC-832.md |
 | MIC-831 | second-brain-app | todo | 2026-12-05 | Second Brain: remove the unused chat and voice code | bigmike/lab/no-project/MIC-831.md |
 | MIC-830 | bigMike | todo | 2026-12-05 | bigMike Hub: add the microphone to the remaining prompt fields | bigmike/lab/MIC-830.md |
 | MIC-829 | Gantry | todo | 2026-12-05 | Gantry: switch the chat input to the shared dictation widget | gantry/lab/MIC-829.md |
 | MIC-828 | Health portal | todo | 2026-12-05 | Health: replace the built-in chat's old microphone with the shared widget | health/lab/MIC-828.md |
 | MIC-827 | mail | todo | 2026-12-05 | Mail: add the shared microphone to the three AI prompt fields | bigmike/lab/no-project/MIC-827.md |
-| MIC-826 | bigMike | todo | 2026-12-05 | Publish the shared dictation widget (/embed/mic) in bigMike as the workspace template | bigmike/lab/MIC-826.md |
+| MIC-826 | bigMike | in_progress | 2026-12-05 | Publish the shared dictation widget (/embed/mic) in bigMike as the workspace template | bigmike/lab/MIC-826.md |
 | MIC-825 | bigMike | done | 2026-12-05 | Review: Skinner reviews the MIC-823 dictation history change | bigmike/lab/MIC-825.md |
 | MIC-824 | mail | done | 2026-12-05 | Mail: bigMike → Smithers | bigmike/lab/no-project/MIC-824.md |
 | MIC-823 | bigMike | todo | 2026-12-05 | bigMike Hub: long-press or right-click the microphone to browse all past transcripts, loading 20 at… | bigmike/lab/MIC-823.md |
