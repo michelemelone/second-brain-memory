@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-835 | bigMike | todo | 2026-12-05 | Hub and Lab: one quota circle with a live remaining-quota panel, and remove quota info from the prom… | bigmike/lab/MIC-835.md |
-| MIC-834 | bigMike | todo | 2026-12-05 | Audit API keys and configuration, and centralise local config in the AI Agent folder | bigmike/lab/MIC-834.md |
+| MIC-834 | bigMike | in_progress | 2026-12-05 | Audit API keys and configuration, and centralise local config in the AI Agent folder | bigmike/lab/MIC-834.md |
 | MIC-833 | bigMike | todo | 2026-12-05 | bigMike: Settings → AI Voice (Deepgram key) and screen wake lock while dictating | bigmike/lab/MIC-833.md |
 | MIC-832 | bigMike | todo | 2026-12-05 | bigMike Hub: a message waits for attachments that are still uploading, then sends | bigmike/lab/MIC-832.md |
 | MIC-831 | second-brain-app | todo | 2026-12-05 | Second Brain: remove the unused chat and voice code | bigmike/lab/no-project/MIC-831.md |
