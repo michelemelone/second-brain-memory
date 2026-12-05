@@ -8,7 +8,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-842 | bigMike | done | 2026-12-05 | Permissions: beedme leaves the docker, lxd and libvirt groups; agents use a short list of allowed co… | bigmike/lab/MIC-842.md |
 | MIC-841 | bigMike | done | 2026-12-05 | API keys held by a separate system user: agents use them through commands, never read them | bigmike/lab/MIC-841.md |
 | MIC-840 | bigMike | done | 2026-12-05 | Review: Skinner reviews the second MIC-823 dictation history change | bigmike/lab/MIC-840.md |
-| MIC-839 | bigMike | todo | 2026-12-05 | Hub: bigMike's conversation is the real Chat, with the same powers | bigmike/lab/MIC-839.md |
+| MIC-839 | bigMike | done | 2026-12-05 | Hub: bigMike's conversation is the real Chat, with the same powers | bigmike/lab/MIC-839.md |
 | MIC-838 | bigMike | done | 2026-12-05 | One rule for models: a single global chain for Chat, Hub and Lab, with a readable no-secrets view | bigmike/lab/MIC-838.md |
 | MIC-837 | bigMike | done | 2026-12-05 | Review: Skinner reviews the MIC-826 shared dictation widget | bigmike/lab/MIC-837.md |
 | MIC-835 | bigMike | done | 2026-12-05 | One quota circle in Chat, Hub and Lab with a live remaining-quota panel; remove the other quota rows | bigmike/lab/MIC-835.md |
