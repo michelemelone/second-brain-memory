@@ -9,7 +9,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-852 | bigMike | done | 2026-12-06 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
 | MIC-851 | bigMike | done | 2026-12-06 | Planner: simpler layout, drop the left filters | bigmike/lab/MIC-851.md |
 | MIC-850 | bigMike | done | 2026-12-06 | Agents: compact and clean the context sent with each request | bigmike/lab/MIC-850.md |
-| MIC-849 | bigMike | done | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
+| MIC-849 | bigMike | in_progress | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
 | MIC-848 | bigMike | done | 2026-12-05 | Lab: a finished task closes at once and the next one starts (remove the steps after the work) | bigmike/lab/MIC-848.md |
 | MIC-847 | bigMike | cancelled | 2026-12-05 | Hub agents work as before: live end-to-end check of tasks, approval cards, conversation resume and f… | bigmike/lab/MIC-847.md |
 | MIC-846 | bigMike | done | 2026-12-05 | Fix the red server test suite on main (45 failing tests) | bigmike/lab/MIC-846.md |
@@ -71,7 +71,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-789 | mail | done | 2026-12-02 | Mail app: move Restart service to right-click / long-press menu on Accounts & settings | bigmike/lab/no-project/MIC-789.md |
 | MIC-788 | mail | done | 2026-12-02 | Mail app: add a service restart button in Accounts & settings like in bigMike | bigmike/lab/no-project/MIC-788.md |
 | MIC-787 | bigMike | done | 2026-12-02 | Lab: prevent Code Reviewer from taking developer tasks and allow up to 2 parallel runs per developer… | bigmike/lab/MIC-787.md |
-| MIC-786 | Finance app | done | 2026-12-02 | Finance: No spending recorded this month | finance/lab/MIC-786.md |
+| MIC-786 | Finance app | blocked | 2026-12-06 | Finance: No spending recorded this month | finance/lab/MIC-786.md |
 | MIC-785 | bigMike | done | 2026-12-02 | Hub: remove pin icon from agent cards and use right-click / long-press menu | bigmike/lab/MIC-785.md |
 | MIC-784 | bigMike | done | 2026-12-02 | bigMike: always display attached screenshots visibly in every chat view | bigmike/lab/MIC-784.md |
 | MIC-783 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | finance/lab/MIC-783.md |
@@ -109,7 +109,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-751 | bigMike | done | 2026-12-01 | Agents hand work to the right colleague: routing follows the skill (development goes to the Developm… | bigmike/lab/MIC-751.md |
 | MIC-750 | bigMike | done | 2026-12-01 | Hub: make both sidebars resizable by dragging and add auto-sizing (auto-fit) of the columns, like MI… | bigmike/lab/MIC-750.md |
 | MIC-749 | bigMike | done | 2026-12-02 | Chat: remove the 'Send as a directive to the specialists' checkbox and use the bigMike robot logo as… | bigmike/lab/MIC-749.md |
-| MIC-748 | Health portal | done | 2026-12-01 | Allow Lunchlady Doris to log meals in nutrition.csv with a safe write path | health/lab/MIC-748.md |
+| MIC-748 | Health portal | done | 2026-12-06 | Allow Lunchlady Doris to log meals in nutrition.csv with a safe write path | health/lab/MIC-748.md |
 | MIC-747 | bigMike | done | 2026-12-02 | Hub: let the owner pin chosen agents to the top and group agents by org-chart area | bigmike/lab/MIC-747.md |
 | MIC-746 | bigMike | done | 2026-12-01 | Redesign the screen shown in the owner's screenshot (it looks ugly) | bigmike/lab/MIC-746.md |
 | MIC-745 | mail | done | 2026-12-01 | Home chart: rename 'To read' and separate the mails you sent | bigmike/lab/no-project/MIC-745.md |
@@ -165,14 +165,14 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-695 | bigMike | done | 2026-11-30 | Lab: a lessons register for the whole portal - every error and every owner decision becomes a dated… | bigmike/lab/MIC-695.md |
 | MIC-694 | bigMike | done | 2026-11-30 | Lab agents: no run may wait forever on a background command (no marker waits, bounded commands, and… | bigmike/lab/MIC-694.md |
 | MIC-693 | bigMike | done | 2026-11-30 | Lab: a task waiting for the model quota restarts by itself at the reset, and a silent run goes back… | bigmike/lab/MIC-693.md |
-| MIC-692 | mail | done | 2026-11-29 | bigMail: Reconnect stripped the clean-up and draft permissions (read-only downgrade) - a consent mus… | bigmike/lab/no-project/MIC-692.md |
+| MIC-692 | mail | todo | 2026-12-06 | bigMail: Reconnect stripped the clean-up and draft permissions (read-only downgrade) - a consent mus… | bigmike/lab/no-project/MIC-692.md |
 | MIC-691 | mail | done | 2026-11-29 | bigMail: the Gmail sync must never storm the quota (page checkpoints, no metadata for label-only cha… | bigmike/lab/no-project/MIC-691.md |
 | MIC-690 | bigMike | done | 2026-11-29 | Lab flow: ask the owner only to test; wait for restart by itself; replace 'Possible stall' with the… | bigmike/lab/MIC-690.md |
 | MIC-689 | bigMike | done | 2026-11-29 | Register Home Assistant and Media center in the warehouse (developer work, not the owner's) | bigmike/lab/MIC-689.md |
 | MIC-688 | bigMike | done | 2026-11-29 | Image preview viewer: open images large, not in a small box | bigmike/lab/MIC-688.md |
 | MIC-687 | mail | done | 2026-11-30 | bigMail: use bigMike's current Home icon (BotMark) in the header, tab, app icons and manifest, repla… | bigmike/lab/no-project/MIC-687.md |
 | MIC-686 | mail | done | 2026-11-30 | bigMail: sender logo next to the name (fetched and cached by the server) and a contacts register | bigmike/lab/no-project/MIC-686.md |
-| MIC-685 | mail | done | 2026-11-29 | bigMail: unread vs read mails clearly different in dark and light theme (brighter row, bar, dot, mea… | bigmike/lab/no-project/MIC-685.md |
+| MIC-685 | mail | done | 2026-12-06 | bigMail: unread vs read mails clearly different in dark and light theme (brighter row, bar, dot, mea… | bigmike/lab/no-project/MIC-685.md |
 | MIC-684 | mail | done | 2026-11-30 | bigMail: executor 'mark newsletters, promotions and notices as read' for the 'Clear the unread inbox… | bigmike/lab/no-project/MIC-684.md |
 | MIC-683 | bigMike | done | 2026-11-29 | To-dos: 'Accept & do it' - an agent executes an accepted to-do with progress, report and undo | bigmike/lab/MIC-683.md |
 | MIC-682 | mail | done | 2026-11-29 | bigMail: Gmail-style advanced search (panel + missing operators: exclude, size, date within, folder,… | bigmike/lab/no-project/MIC-682.md |
