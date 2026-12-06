@@ -165,7 +165,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-695 | bigMike | done | 2026-11-30 | Lab: a lessons register for the whole portal - every error and every owner decision becomes a dated… | bigmike/lab/MIC-695.md |
 | MIC-694 | bigMike | done | 2026-11-30 | Lab agents: no run may wait forever on a background command (no marker waits, bounded commands, and… | bigmike/lab/MIC-694.md |
 | MIC-693 | bigMike | done | 2026-11-30 | Lab: a task waiting for the model quota restarts by itself at the reset, and a silent run goes back… | bigmike/lab/MIC-693.md |
-| MIC-692 | mail | in_progress | 2026-12-06 | bigMail: Reconnect stripped the clean-up and draft permissions (read-only downgrade) - a consent mus… | bigmike/lab/no-project/MIC-692.md |
+| MIC-692 | mail | todo | 2026-12-06 | bigMail: Reconnect stripped the clean-up and draft permissions (read-only downgrade) - a consent mus… | bigmike/lab/no-project/MIC-692.md |
 | MIC-691 | mail | done | 2026-11-29 | bigMail: the Gmail sync must never storm the quota (page checkpoints, no metadata for label-only cha… | bigmike/lab/no-project/MIC-691.md |
 | MIC-690 | bigMike | done | 2026-11-29 | Lab flow: ask the owner only to test; wait for restart by itself; replace 'Possible stall' with the… | bigmike/lab/MIC-690.md |
 | MIC-689 | bigMike | done | 2026-11-29 | Register Home Assistant and Media center in the warehouse (developer work, not the owner's) | bigmike/lab/MIC-689.md |
