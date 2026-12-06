@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-853 | bigMike | todo | 2026-12-06 | Dictation: Deepgram says no key since the key service install; add the Deepgram balance to the quota… | bigmike/lab/MIC-853.md |
+| MIC-853 | bigMike | in_progress | 2026-12-06 | Dictation: Deepgram says no key since the key service install; add the Deepgram balance to the quota… | bigmike/lab/MIC-853.md |
 | MIC-852 | bigMike | todo | 2026-12-06 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
 | MIC-851 | bigMike | todo | 2026-12-06 | Planner: simpler layout, drop the left filters | bigmike/lab/MIC-851.md |
 | MIC-850 | bigMike | todo | 2026-12-06 | Agents: compact and clean the context sent with each request | bigmike/lab/MIC-850.md |
