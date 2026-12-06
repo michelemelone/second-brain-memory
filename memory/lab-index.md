@@ -21,7 +21,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-839 | bigMike | done | 2026-12-05 | Hub: bigMike's conversation is the real Chat, with the same powers | bigmike/lab/MIC-839.md |
 | MIC-838 | bigMike | done | 2026-12-05 | One rule for models: a single global chain for Chat, Hub and Lab, with a readable no-secrets view | bigmike/lab/MIC-838.md |
 | MIC-837 | bigMike | done | 2026-12-05 | Review: Skinner reviews the MIC-826 shared dictation widget | bigmike/lab/MIC-837.md |
-| MIC-835 | bigMike | todo | 2026-12-06 | One quota circle in Chat, Hub and Lab with a live remaining-quota panel; remove the other quota rows | bigmike/lab/MIC-835.md |
+| MIC-835 | bigMike | done | 2026-12-06 | One quota circle in Chat, Hub and Lab with a live remaining-quota panel; remove the other quota rows | bigmike/lab/MIC-835.md |
 | MIC-834 | bigMike | done | 2026-12-05 | Audit API keys and configuration, and centralise local config in the AI Agent folder | bigmike/lab/MIC-834.md |
 | MIC-833 | bigMike | done | 2026-12-05 | bigMike: AI Voice settings, screen stays on while dictating, recordings up to 10 minutes | bigmike/lab/MIC-833.md |
 | MIC-832 | bigMike | done | 2026-12-05 | bigMike Hub: a message waits for attachments that are still uploading, then sends | bigmike/lab/MIC-832.md |
