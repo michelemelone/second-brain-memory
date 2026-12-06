@@ -8,7 +8,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-852 | bigMike | done | 2026-12-06 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
 | MIC-851 | bigMike | todo | 2026-12-06 | Planner: simpler layout, drop the left filters | bigmike/lab/MIC-851.md |
 | MIC-850 | bigMike | todo | 2026-12-06 | Agents: compact and clean the context sent with each request | bigmike/lab/MIC-850.md |
-| MIC-849 | bigMike | todo | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
+| MIC-849 | bigMike | in_progress | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
 | MIC-848 | bigMike | done | 2026-12-05 | Lab: a finished task closes at once and the next one starts (remove the steps after the work) | bigmike/lab/MIC-848.md |
 | MIC-847 | bigMike | cancelled | 2026-12-05 | Hub agents work as before: live end-to-end check of tasks, approval cards, conversation resume and f… | bigmike/lab/MIC-847.md |
 | MIC-846 | bigMike | done | 2026-12-05 | Fix the red server test suite on main (45 failing tests) | bigmike/lab/MIC-846.md |
@@ -27,7 +27,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-832 | bigMike | done | 2026-12-05 | bigMike Hub: a message waits for attachments that are still uploading, then sends | bigmike/lab/MIC-832.md |
 | MIC-831 | second-brain-app | done | 2026-12-05 | Second Brain: remove the unused chat and voice code | bigmike/lab/no-project/MIC-831.md |
 | MIC-830 | bigMike | done | 2026-12-05 | bigMike Hub: add the microphone to the remaining prompt fields | bigmike/lab/MIC-830.md |
-| MIC-829 | Gantry | in_progress | 2026-12-06 | Gantry: live Deepgram dictation in the chat input, with its own Settings > AI Voice page and key | gantry/lab/MIC-829.md |
+| MIC-829 | Gantry | done | 2026-12-06 | Gantry: live Deepgram dictation in the chat input, with its own Settings > AI Voice page and key | gantry/lab/MIC-829.md |
 | MIC-828 | Health portal | done | 2026-12-05 | Health: replace the built-in chat's old microphone with the shared widget | health/lab/MIC-828.md |
 | MIC-827 | mail | done | 2026-12-05 | Mail: add the shared microphone to the three AI prompt fields | bigmike/lab/no-project/MIC-827.md |
 | MIC-826 | bigMike | done | 2026-12-05 | Publish the shared dictation widget (/embed/mic) in bigMike as the workspace template | bigmike/lab/MIC-826.md |
