@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-856 | Health portal | todo | 2026-12-06 | Health: Lunchlady Doris → Dr. Hibbert | health/lab/MIC-856.md |
 | MIC-855 | bigMike | done | 2026-12-06 | Application audits: stop false alarms on monthly habits (finance-month first) | bigmike/lab/MIC-855.md |
 | MIC-854 | bigMike | done | 2026-12-06 | Hub: remove the day summary bar (date, to-dos, overdue, deadlines) | bigmike/lab/MIC-854.md |
 | MIC-853 | bigMike | done | 2026-12-06 | Dictation: Deepgram says no key since the key service install; add the Deepgram balance to the quota… | bigmike/lab/MIC-853.md |
