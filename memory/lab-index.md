@@ -27,7 +27,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-832 | bigMike | done | 2026-12-05 | bigMike Hub: a message waits for attachments that are still uploading, then sends | bigmike/lab/MIC-832.md |
 | MIC-831 | second-brain-app | done | 2026-12-05 | Second Brain: remove the unused chat and voice code | bigmike/lab/no-project/MIC-831.md |
 | MIC-830 | bigMike | done | 2026-12-05 | bigMike Hub: add the microphone to the remaining prompt fields | bigmike/lab/MIC-830.md |
-| MIC-829 | Gantry | done | 2026-12-05 | Gantry: switch the chat input to the shared dictation widget | gantry/lab/MIC-829.md |
+| MIC-829 | Gantry | todo | 2026-12-06 | Gantry: live Deepgram dictation in the chat input, with its own Settings > AI Voice page and key | gantry/lab/MIC-829.md |
 | MIC-828 | Health portal | done | 2026-12-05 | Health: replace the built-in chat's old microphone with the shared widget | health/lab/MIC-828.md |
 | MIC-827 | mail | done | 2026-12-05 | Mail: add the shared microphone to the three AI prompt fields | bigmike/lab/no-project/MIC-827.md |
 | MIC-826 | bigMike | done | 2026-12-05 | Publish the shared dictation widget (/embed/mic) in bigMike as the workspace template | bigmike/lab/MIC-826.md |
