@@ -5,7 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-829 | Gantry | in_progress | 2026-12-06 | Gantry: live Deepgram dictation in the chat input, with its own Settings > AI Voice page and key | MIC-829.md |
+| MIC-829 | Gantry | todo | 2026-12-06 | Gantry: live Deepgram dictation in the chat input, with its own Settings > AI Voice page and key | MIC-829.md |
 | MIC-718 | Gantry | done | 2026-11-30 | Gantry: release access token so the update check reads the private releases and updates become autom… | MIC-718.md |
 | MIC-717 | Gantry | done | 2026-11-30 | Gantry: release v1.2.2 from origin/main (6fd98e50) and publish the package on GitHub and Codeberg | MIC-717.md |
 | MIC-715 | Gantry | done | 2026-11-30 | Model picker must hide turned-off engines | MIC-715.md |
