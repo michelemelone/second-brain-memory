@@ -4,6 +4,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-852 | bigMike | todo | 2026-12-06 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
+| MIC-851 | bigMike | todo | 2026-12-06 | Planner: simpler layout, drop the left filters | bigmike/lab/MIC-851.md |
+| MIC-850 | bigMike | todo | 2026-12-06 | Agents: compact and clean the context sent with each request | bigmike/lab/MIC-850.md |
+| MIC-849 | bigMike | todo | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
 | MIC-848 | bigMike | done | 2026-12-05 | Lab: a finished task closes at once and the next one starts (remove the steps after the work) | bigmike/lab/MIC-848.md |
 | MIC-847 | bigMike | cancelled | 2026-12-05 | Hub agents work as before: live end-to-end check of tasks, approval cards, conversation resume and f… | bigmike/lab/MIC-847.md |
 | MIC-846 | bigMike | done | 2026-12-05 | Fix the red server test suite on main (45 failing tests) | bigmike/lab/MIC-846.md |
@@ -16,7 +20,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-839 | bigMike | done | 2026-12-05 | Hub: bigMike's conversation is the real Chat, with the same powers | bigmike/lab/MIC-839.md |
 | MIC-838 | bigMike | done | 2026-12-05 | One rule for models: a single global chain for Chat, Hub and Lab, with a readable no-secrets view | bigmike/lab/MIC-838.md |
 | MIC-837 | bigMike | done | 2026-12-05 | Review: Skinner reviews the MIC-826 shared dictation widget | bigmike/lab/MIC-837.md |
-| MIC-835 | bigMike | done | 2026-12-05 | One quota circle in Chat, Hub and Lab with a live remaining-quota panel; remove the other quota rows | bigmike/lab/MIC-835.md |
+| MIC-835 | bigMike | in_progress | 2026-12-06 | One quota circle in Chat, Hub and Lab with a live remaining-quota panel; remove the other quota rows | bigmike/lab/MIC-835.md |
 | MIC-834 | bigMike | done | 2026-12-05 | Audit API keys and configuration, and centralise local config in the AI Agent folder | bigmike/lab/MIC-834.md |
 | MIC-833 | bigMike | done | 2026-12-05 | bigMike: AI Voice settings, screen stays on while dictating, recordings up to 10 minutes | bigmike/lab/MIC-833.md |
 | MIC-832 | bigMike | done | 2026-12-05 | bigMike Hub: a message waits for attachments that are still uploading, then sends | bigmike/lab/MIC-832.md |
