@@ -7,8 +7,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-853 | bigMike | done | 2026-12-06 | Dictation: Deepgram says no key since the key service install; add the Deepgram balance to the quota… | bigmike/lab/MIC-853.md |
 | MIC-852 | bigMike | done | 2026-12-06 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
 | MIC-851 | bigMike | todo | 2026-12-06 | Planner: simpler layout, drop the left filters | bigmike/lab/MIC-851.md |
-| MIC-850 | bigMike | in_progress | 2026-12-06 | Agents: compact and clean the context sent with each request | bigmike/lab/MIC-850.md |
-| MIC-849 | bigMike | todo | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
+| MIC-850 | bigMike | todo | 2026-12-06 | Agents: compact and clean the context sent with each request | bigmike/lab/MIC-850.md |
+| MIC-849 | bigMike | in_progress | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
 | MIC-848 | bigMike | done | 2026-12-05 | Lab: a finished task closes at once and the next one starts (remove the steps after the work) | bigmike/lab/MIC-848.md |
 | MIC-847 | bigMike | cancelled | 2026-12-05 | Hub agents work as before: live end-to-end check of tasks, approval cards, conversation resume and f… | bigmike/lab/MIC-847.md |
 | MIC-846 | bigMike | done | 2026-12-05 | Fix the red server test suite on main (45 failing tests) | bigmike/lab/MIC-846.md |
