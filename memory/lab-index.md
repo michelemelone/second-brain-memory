@@ -7,7 +7,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-864 | bigMike | todo | 2026-12-07 | Agents talking in a chat: short messages, one final summary, a different colour for the other agent | bigmike/lab/MIC-864.md |
 | MIC-863 | bigMike | todo | 2026-12-07 | Hub chat answers have no browser session (bigmike-browser refuses) | bigmike/lab/MIC-863.md |
 | MIC-862 | bigMike | todo | 2026-12-07 | Model chain: a working free model as the last fallback | bigmike/lab/MIC-862.md |
-| MIC-861 | bigMike | in_progress | 2026-12-07 | Routines from any agent chat: card, 5-minute test run, result on the phone | bigmike/lab/MIC-861.md |
+| MIC-861 | bigMike | todo | 2026-12-07 | Routines from any agent chat: card, 5-minute test run, result on the phone | bigmike/lab/MIC-861.md |
 | MIC-860 | Health portal | done | 2026-12-07 | Health: Lunchlady Doris → Dr. Hibbert | health/lab/MIC-860.md |
 | MIC-859 | bigMike | done | 2026-12-07 | Planner: show each day's meals from cucina/meal-plan.md in Today and Week | bigmike/lab/MIC-859.md |
 | MIC-858 | cucina | done | 2026-12-07 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-858.md |
