@@ -4,11 +4,11 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-860 | Health portal | todo | 2026-12-07 | Health: Lunchlady Doris → Dr. Hibbert | health/lab/MIC-860.md |
+| MIC-860 | Health portal | done | 2026-12-07 | Health: Lunchlady Doris → Dr. Hibbert | health/lab/MIC-860.md |
 | MIC-859 | bigMike | done | 2026-12-07 | Planner: show each day's meals from cucina/meal-plan.md in Today and Week | bigmike/lab/MIC-859.md |
 | MIC-858 | cucina | done | 2026-12-07 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-858.md |
 | MIC-857 | cucina | done | 2026-12-07 | Kitchen: Rainier Wolfcastle → Luigi | bigmike/lab/no-project/MIC-857.md |
-| MIC-856 | Health portal | done | 2026-12-06 | Health: Lunchlady Doris → Dr. Hibbert | health/lab/MIC-856.md |
+| MIC-856 | Health portal | done | 2026-12-07 | Health: Lunchlady Doris → Dr. Hibbert | health/lab/MIC-856.md |
 | MIC-855 | bigMike | done | 2026-12-06 | Application audits: stop false alarms on monthly habits (finance-month first) | bigmike/lab/MIC-855.md |
 | MIC-854 | bigMike | done | 2026-12-06 | Hub: remove the day summary bar (date, to-dos, overdue, deadlines) | bigmike/lab/MIC-854.md |
 | MIC-853 | bigMike | done | 2026-12-06 | Dictation: Deepgram says no key since the key service install; add the Deepgram balance to the quota… | bigmike/lab/MIC-853.md |
