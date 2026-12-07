@@ -4,6 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-859 | bigMike | in_progress | 2026-12-07 | Planner: show each day's meals from cucina/meal-plan.md in Today and Week | bigmike/lab/MIC-859.md |
+| MIC-858 | cucina | todo | 2026-12-07 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-858.md |
 | MIC-857 | cucina | done | 2026-12-07 | Kitchen: Rainier Wolfcastle → Luigi | bigmike/lab/no-project/MIC-857.md |
 | MIC-856 | Health portal | done | 2026-12-06 | Health: Lunchlady Doris → Dr. Hibbert | health/lab/MIC-856.md |
 | MIC-855 | bigMike | done | 2026-12-06 | Application audits: stop false alarms on monthly habits (finance-month first) | bigmike/lab/MIC-855.md |
@@ -74,7 +76,6 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-789 | mail | done | 2026-12-02 | Mail app: move Restart service to right-click / long-press menu on Accounts & settings | bigmike/lab/no-project/MIC-789.md |
 | MIC-788 | mail | done | 2026-12-02 | Mail app: add a service restart button in Accounts & settings like in bigMike | bigmike/lab/no-project/MIC-788.md |
 | MIC-787 | bigMike | done | 2026-12-02 | Lab: prevent Code Reviewer from taking developer tasks and allow up to 2 parallel runs per developer… | bigmike/lab/MIC-787.md |
-| MIC-786 | Finance app | cancelled | 2026-12-06 | Finance: No spending recorded this month | finance/lab/MIC-786.md |
 | MIC-785 | bigMike | done | 2026-12-02 | Hub: remove pin icon from agent cards and use right-click / long-press menu | bigmike/lab/MIC-785.md |
 | MIC-784 | bigMike | done | 2026-12-02 | bigMike: always display attached screenshots visibly in every chat view | bigmike/lab/MIC-784.md |
 | MIC-783 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | finance/lab/MIC-783.md |
