@@ -4,6 +4,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-864 | bigMike | todo | 2026-12-07 | Agents talking in a chat: short messages, one final summary, a different colour for the other agent | bigmike/lab/MIC-864.md |
+| MIC-863 | bigMike | todo | 2026-12-07 | Hub chat answers have no browser session (bigmike-browser refuses) | bigmike/lab/MIC-863.md |
+| MIC-862 | bigMike | todo | 2026-12-07 | Model chain: a working free model as the last fallback | bigmike/lab/MIC-862.md |
+| MIC-861 | bigMike | in_progress | 2026-12-07 | Routines from any agent chat: card, 5-minute test run, result on the phone | bigmike/lab/MIC-861.md |
 | MIC-860 | Health portal | done | 2026-12-07 | Health: Lunchlady Doris → Dr. Hibbert | health/lab/MIC-860.md |
 | MIC-859 | bigMike | done | 2026-12-07 | Planner: show each day's meals from cucina/meal-plan.md in Today and Week | bigmike/lab/MIC-859.md |
 | MIC-858 | cucina | done | 2026-12-07 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-858.md |
@@ -23,7 +27,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-844 | bigMike | done | 2026-12-05 | Hub and Lab: one live line saying what an agent is doing right now, with the time | bigmike/lab/MIC-844.md |
 | MIC-843 | mail | done | 2026-12-05 | Review: Skinner reviews the MIC-827 shared microphone in Mail | bigmike/lab/no-project/MIC-843.md |
 | MIC-842 | bigMike | done | 2026-12-05 | Permissions: beedme leaves the docker, lxd and libvirt groups; agents use a short list of allowed co… | bigmike/lab/MIC-842.md |
-| MIC-841 | bigMike | done | 2026-12-05 | API keys held by a separate system user: agents use them through commands, never read them | bigmike/lab/MIC-841.md |
+| MIC-841 | bigMike | todo | 2026-12-07 | API keys held by a separate system user: agents use them through commands, never read them | bigmike/lab/MIC-841.md |
 | MIC-840 | bigMike | done | 2026-12-05 | Review: Skinner reviews the second MIC-823 dictation history change | bigmike/lab/MIC-840.md |
 | MIC-839 | bigMike | done | 2026-12-05 | Hub: bigMike's conversation is the real Chat, with the same powers | bigmike/lab/MIC-839.md |
 | MIC-838 | bigMike | done | 2026-12-05 | One rule for models: a single global chain for Chat, Hub and Lab, with a readable no-secrets view | bigmike/lab/MIC-838.md |
@@ -151,7 +155,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-714 | Gantry | done | 2026-11-30 | Gantry: show the models of EVERY provider configured in OpenCode (automatic groups) in Settings → AI… | gantry/lab/MIC-714.md |
 | MIC-713 | bigMike | done | 2026-11-30 | Every log line shows the date and time of the step (Lab live panel, saved run Steps, chat live log) | bigmike/lab/MIC-713.md |
 | MIC-712 | bigMike | done | 2026-11-30 | Decide, don't hang 3/3: every open finding shows its state (fixed, fix in progress, waiting for your… | bigmike/lab/MIC-712.md |
-| MIC-711 | bigMike | done | 2026-12-02 | Hub product-choice card: buttons on the last message, gone once decided, and a 'Reply instead' butto… | bigmike/lab/MIC-711.md |
+| MIC-711 | bigMike | todo | 2026-12-07 | Hub product-choice card: buttons on the last message, gone once decided, and a 'Reply instead' butto… | bigmike/lab/MIC-711.md |
 | MIC-710 | bigMike | done | 2026-11-30 | Decide, don't hang 1/3: every check is a defect or a product choice, and a defect is fixed on the sp… | bigmike/lab/MIC-710.md |
 | MIC-709 | mail | done | 2026-11-30 | bigMail: Gmail-style bulk selection toolbar (select all, page banner, archive/delete/read/unread/sta… | bigmike/lab/no-project/MIC-709.md |
 | MIC-708 | bigMike | done | 2026-11-30 | Hub group threads: prove the option live, never drop a file, and make the checkbox honest | bigmike/lab/MIC-708.md |
