@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-866 | bigMike | todo | 2026-12-07 | Reopening the app: back where you were, no splash chain, no forced reload | bigmike/lab/MIC-866.md |
 | MIC-865 | bigMike | done | 2026-12-07 | Lab scheduler: start as many tasks as memory allows, one per application, spread over the engines | bigmike/lab/MIC-865.md |
-| MIC-864 | bigMike | todo | 2026-12-07 | Agents talking in a chat: short messages, one final summary, a different colour for the other agent | bigmike/lab/MIC-864.md |
+| MIC-864 | bigMike | done | 2026-12-07 | Agents talking in a chat: short messages, one final summary, a different colour for the other agent | bigmike/lab/MIC-864.md |
 | MIC-863 | bigMike | done | 2026-12-07 | Hub chat answers have no browser session (bigmike-browser refuses) | bigmike/lab/MIC-863.md |
 | MIC-862 | bigMike | todo | 2026-12-07 | Model chain: a working free model as the last fallback | bigmike/lab/MIC-862.md |
 | MIC-861 | bigMike | in_review | 2026-12-07 | Routines from any agent chat: card, 5-minute test run, result on the phone | bigmike/lab/MIC-861.md |
