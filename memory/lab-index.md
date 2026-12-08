@@ -11,7 +11,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-868 | learning-german | done | 2026-12-08 | German programme: A2 to spoken B1 for naturalisation, 3 hours a week | bigmike/lab/no-project/MIC-868.md |
 | MIC-867 | bigMike | done | 2026-12-08 | Restore the travel agent as Otto (flights, trains, trips) | bigmike/lab/MIC-867.md |
 | MIC-866 | bigMike | done | 2026-12-07 | Reopening the app: back where you were, no splash chain, no forced reload | bigmike/lab/MIC-866.md |
-| MIC-865 | bigMike | in_progress | 2026-12-08 | Lab scheduler: start as many tasks as memory allows, one per application, spread over the engines | bigmike/lab/MIC-865.md |
+| MIC-865 | bigMike | done | 2026-12-08 | Lab scheduler: start as many tasks as memory allows, one per application, spread over the engines | bigmike/lab/MIC-865.md |
 | MIC-864 | bigMike | done | 2026-12-07 | Agents talking in a chat: short messages, one final summary, a different colour for the other agent | bigmike/lab/MIC-864.md |
 | MIC-863 | bigMike | done | 2026-12-07 | Hub chat answers have no browser session (bigmike-browser refuses) | bigmike/lab/MIC-863.md |
 | MIC-862 | bigMike | done | 2026-12-07 | Model chain: a working free model as the last fallback | bigmike/lab/MIC-862.md |
