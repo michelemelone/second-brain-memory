@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-871 | mail | todo | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-871.md |
+| MIC-871 | personal-assistant | todo | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-871.md |
 | MIC-870 | mail | todo | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-870.md |
 | MIC-869 | learning-german | done | 2026-12-08 | German voice conversation: speak with Edna, hear her answer, get the mistakes at the end | bigmike/lab/no-project/MIC-869.md |
 | MIC-868 | learning-german | done | 2026-12-08 | German programme: A2 to spoken B1 for naturalisation, 3 hours a week | bigmike/lab/no-project/MIC-868.md |
