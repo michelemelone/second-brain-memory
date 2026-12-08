@@ -23,7 +23,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-855 | bigMike | done | 2026-12-06 | Application audits: stop false alarms on monthly habits (finance-month first) | bigmike/lab/MIC-855.md |
 | MIC-854 | bigMike | done | 2026-12-06 | Hub: remove the day summary bar (date, to-dos, overdue, deadlines) | bigmike/lab/MIC-854.md |
 | MIC-853 | bigMike | done | 2026-12-06 | Dictation: Deepgram says no key since the key service install; add the Deepgram balance to the quota… | bigmike/lab/MIC-853.md |
-| MIC-852 | bigMike | todo | 2026-12-08 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
+| MIC-852 | bigMike | done | 2026-12-08 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
 | MIC-851 | bigMike | done | 2026-12-06 | Planner: simpler layout, drop the left filters | bigmike/lab/MIC-851.md |
 | MIC-850 | bigMike | done | 2026-12-06 | Agents: compact and clean the context sent with each request | bigmike/lab/MIC-850.md |
 | MIC-849 | bigMike | done | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
