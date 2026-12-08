@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-872 | bigMike | in_progress | 2026-12-08 | In Review: one clear box saying what you must do, with the exact command and a Copy button | bigmike/lab/MIC-872.md |
 | MIC-871 | personal-assistant | done | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-871.md |
-| MIC-870 | mail | todo | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-870.md |
+| MIC-870 | mail | done | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-870.md |
 | MIC-869 | learning-german | done | 2026-12-08 | German voice conversation: speak with Edna, hear her answer, get the mistakes at the end | bigmike/lab/no-project/MIC-869.md |
 | MIC-868 | learning-german | done | 2026-12-08 | German programme: A2 to spoken B1 for naturalisation, 3 hours a week | bigmike/lab/no-project/MIC-868.md |
 | MIC-867 | bigMike | done | 2026-12-08 | Restore the travel agent as Otto (flights, trains, trips) | bigmike/lab/MIC-867.md |
