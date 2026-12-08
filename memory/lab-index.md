@@ -6,8 +6,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-870 | mail | todo | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-870.md |
 | MIC-869 | learning-german | todo | 2026-12-08 | German voice conversation: speak with Edna, hear her answer, get the mistakes at the end | bigmike/lab/no-project/MIC-869.md |
-| MIC-868 | learning-german | todo | 2026-12-08 | German programme: A2 to spoken B1 for naturalisation, 3 hours a week | bigmike/lab/no-project/MIC-868.md |
-| MIC-867 | bigMike | in_progress | 2026-12-08 | Restore the travel agent as Otto (flights, trains, trips) | bigmike/lab/MIC-867.md |
+| MIC-868 | learning-german | in_progress | 2026-12-08 | German programme: A2 to spoken B1 for naturalisation, 3 hours a week | bigmike/lab/no-project/MIC-868.md |
+| MIC-867 | bigMike | done | 2026-12-08 | Restore the travel agent as Otto (flights, trains, trips) | bigmike/lab/MIC-867.md |
 | MIC-866 | bigMike | done | 2026-12-07 | Reopening the app: back where you were, no splash chain, no forced reload | bigmike/lab/MIC-866.md |
 | MIC-865 | bigMike | done | 2026-12-07 | Lab scheduler: start as many tasks as memory allows, one per application, spread over the engines | bigmike/lab/MIC-865.md |
 | MIC-864 | bigMike | done | 2026-12-07 | Agents talking in a chat: short messages, one final summary, a different colour for the other agent | bigmike/lab/MIC-864.md |
