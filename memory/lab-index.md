@@ -4,9 +4,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-871 | mail | todo | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-871.md |
 | MIC-870 | mail | todo | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-870.md |
 | MIC-869 | learning-german | todo | 2026-12-08 | German voice conversation: speak with Edna, hear her answer, get the mistakes at the end | bigmike/lab/no-project/MIC-869.md |
-| MIC-868 | learning-german | in_progress | 2026-12-08 | German programme: A2 to spoken B1 for naturalisation, 3 hours a week | bigmike/lab/no-project/MIC-868.md |
+| MIC-868 | learning-german | done | 2026-12-08 | German programme: A2 to spoken B1 for naturalisation, 3 hours a week | bigmike/lab/no-project/MIC-868.md |
 | MIC-867 | bigMike | done | 2026-12-08 | Restore the travel agent as Otto (flights, trains, trips) | bigmike/lab/MIC-867.md |
 | MIC-866 | bigMike | done | 2026-12-07 | Reopening the app: back where you were, no splash chain, no forced reload | bigmike/lab/MIC-866.md |
 | MIC-865 | bigMike | done | 2026-12-07 | Lab scheduler: start as many tasks as memory allows, one per application, spread over the engines | bigmike/lab/MIC-865.md |
@@ -22,7 +23,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-855 | bigMike | done | 2026-12-06 | Application audits: stop false alarms on monthly habits (finance-month first) | bigmike/lab/MIC-855.md |
 | MIC-854 | bigMike | done | 2026-12-06 | Hub: remove the day summary bar (date, to-dos, overdue, deadlines) | bigmike/lab/MIC-854.md |
 | MIC-853 | bigMike | done | 2026-12-06 | Dictation: Deepgram says no key since the key service install; add the Deepgram balance to the quota… | bigmike/lab/MIC-853.md |
-| MIC-852 | bigMike | done | 2026-12-06 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
+| MIC-852 | bigMike | todo | 2026-12-08 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
 | MIC-851 | bigMike | done | 2026-12-06 | Planner: simpler layout, drop the left filters | bigmike/lab/MIC-851.md |
 | MIC-850 | bigMike | done | 2026-12-06 | Agents: compact and clean the context sent with each request | bigmike/lab/MIC-850.md |
 | MIC-849 | bigMike | done | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
