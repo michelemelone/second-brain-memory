@@ -4,7 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-871 | personal-assistant | todo | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-871.md |
+| MIC-872 | bigMike | todo | 2026-12-08 | In Review: one clear box saying what you must do, with the exact command and a Copy button | bigmike/lab/MIC-872.md |
+| MIC-871 | personal-assistant | done | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-871.md |
 | MIC-870 | mail | todo | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-870.md |
 | MIC-869 | learning-german | done | 2026-12-08 | German voice conversation: speak with Edna, hear her answer, get the mistakes at the end | bigmike/lab/no-project/MIC-869.md |
 | MIC-868 | learning-german | done | 2026-12-08 | German programme: A2 to spoken B1 for naturalisation, 3 hours a week | bigmike/lab/no-project/MIC-868.md |
@@ -34,7 +35,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-844 | bigMike | done | 2026-12-05 | Hub and Lab: one live line saying what an agent is doing right now, with the time | bigmike/lab/MIC-844.md |
 | MIC-843 | mail | done | 2026-12-05 | Review: Skinner reviews the MIC-827 shared microphone in Mail | bigmike/lab/no-project/MIC-843.md |
 | MIC-842 | bigMike | done | 2026-12-05 | Permissions: beedme leaves the docker, lxd and libvirt groups; agents use a short list of allowed co… | bigmike/lab/MIC-842.md |
-| MIC-841 | bigMike | in_review | 2026-12-07 | API keys held by a separate system user: agents use them through commands, never read them | bigmike/lab/MIC-841.md |
+| MIC-841 | bigMike | done | 2026-12-08 | API keys held by a separate system user: agents use them through commands, never read them | bigmike/lab/MIC-841.md |
 | MIC-840 | bigMike | done | 2026-12-05 | Review: Skinner reviews the second MIC-823 dictation history change | bigmike/lab/MIC-840.md |
 | MIC-839 | bigMike | done | 2026-12-05 | Hub: bigMike's conversation is the real Chat, with the same powers | bigmike/lab/MIC-839.md |
 | MIC-838 | bigMike | done | 2026-12-05 | One rule for models: a single global chain for Chat, Hub and Lab, with a readable no-secrets view | bigmike/lab/MIC-838.md |
