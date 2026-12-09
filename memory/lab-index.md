@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-876 | Gantry | todo | 2026-12-09 | Gantry Applications: delete an application installed nowhere (with requirements), 30-day restorable… | gantry/lab/MIC-876.md |
+| MIC-876 | Gantry | done | 2026-12-09 | Gantry Applications: delete an application installed nowhere (with requirements), 30-day restorable… | gantry/lab/MIC-876.md |
 | MIC-875 | mail | done | 2026-12-09 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-875.md |
 | MIC-874 | mail | done | 2026-12-09 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-874.md |
 | MIC-873 | mail | done | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-873.md |
