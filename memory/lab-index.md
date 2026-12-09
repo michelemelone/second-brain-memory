@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-875 | mail | done | 2026-12-09 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-875.md |
+| MIC-875 | mail | todo | 2026-12-09 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-875.md |
 | MIC-874 | mail | done | 2026-12-09 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-874.md |
 | MIC-873 | mail | done | 2026-12-08 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-873.md |
 | MIC-872 | bigMike | done | 2026-12-08 | In Review: one clear box saying what you must do, with the exact command and a Copy button | bigmike/lab/MIC-872.md |
