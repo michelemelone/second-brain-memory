@@ -4,8 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-878 | bigMike | todo | 2026-12-09 | Shared mic /embed/mic: batch live slices, stop the backlog after a drain timeout, and give the offli… | bigmike/lab/MIC-878.md |
-| MIC-877 | mail | todo | 2026-12-09 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-877.md |
+| MIC-878 | bigMike | done | 2026-12-09 | Shared mic /embed/mic: batch live slices, stop the backlog after a drain timeout, and give the offli… | bigmike/lab/MIC-878.md |
+| MIC-877 | mail | done | 2026-12-09 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-877.md |
 | MIC-876 | Gantry | done | 2026-12-09 | Gantry Applications: delete an application installed nowhere (with requirements), 30-day restorable… | gantry/lab/MIC-876.md |
 | MIC-875 | mail | done | 2026-12-09 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-875.md |
 | MIC-874 | mail | done | 2026-12-09 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-874.md |
