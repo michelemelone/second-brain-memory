@@ -4,7 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-879 | Gantry | done | 2026-12-10 | Gantry 1.3.5: delete guard for requirements in delivery, change runs not marked failed, worktree sco… | gantry/lab/MIC-879.md |
+| MIC-880 | Gantry | todo | 2026-12-10 | Gantry AI Voice: use another Gantry (the server) as dictation relay with a dictation-only token, rel… | gantry/lab/MIC-880.md |
+| MIC-879 | Gantry | in_progress | 2026-12-10 | Gantry 1.3.6: one scope identity for main and worktrees, honest merge-conflict message, re-install w… | gantry/lab/MIC-879.md |
 | MIC-878 | bigMike | done | 2026-12-09 | Shared mic /embed/mic: batch live slices, stop the backlog after a drain timeout, and give the offli… | bigmike/lab/MIC-878.md |
 | MIC-877 | mail | done | 2026-12-09 | Mail: Lisa → Smithers | bigmike/lab/no-project/MIC-877.md |
 | MIC-876 | Gantry | done | 2026-12-09 | Gantry Applications: delete an application installed nowhere (with requirements), 30-day restorable… | gantry/lab/MIC-876.md |

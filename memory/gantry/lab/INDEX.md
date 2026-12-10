@@ -5,7 +5,8 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-879 | Gantry | done | 2026-12-10 | Gantry 1.3.5: delete guard for requirements in delivery, change runs not marked failed, worktree sco… | MIC-879.md |
+| MIC-880 | Gantry | todo | 2026-12-10 | Gantry AI Voice: use another Gantry (the server) as dictation relay with a dictation-only token, rel… | MIC-880.md |
+| MIC-879 | Gantry | in_progress | 2026-12-10 | Gantry 1.3.6: one scope identity for main and worktrees, honest merge-conflict message, re-install w… | MIC-879.md |
 | MIC-876 | Gantry | done | 2026-12-09 | Gantry Applications: delete an application installed nowhere (with requirements), 30-day restorable… | MIC-876.md |
 | MIC-829 | Gantry | done | 2026-12-06 | Gantry: live Deepgram dictation in the chat input, with its own Settings > AI Voice page and key | MIC-829.md |
 | MIC-718 | Gantry | done | 2026-11-30 | Gantry: release access token so the update check reads the private releases and updates become autom… | MIC-718.md |
