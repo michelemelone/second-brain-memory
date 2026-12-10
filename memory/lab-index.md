@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-885 | Gantry | done | 2026-12-10 | Gantry AI Voice: choose Deepgram or a local faster-whisper model (download from Gantry, server and W… | gantry/lab/MIC-885.md |
+| MIC-885 | Gantry | in_progress | 2026-12-10 | Gantry AI Voice: choose Deepgram or a local faster-whisper model (download from Gantry, server and W… | gantry/lab/MIC-885.md |
 | MIC-884 | Gantry | done | 2026-12-10 | Gantry: a refused engine (OpenCode without model) never makes a silent empty run | gantry/lab/MIC-884.md |
 | MIC-883 | Gantry | done | 2026-12-10 | Gantry 1.3.14: release package fits Codeberg (413 Payload Too Large, 63 MB tour video), robust uploa… | gantry/lab/MIC-883.md |
 | MIC-882 | Gantry | done | 2026-12-10 | Gantry 1.3.10-1.3.12: released requirements never block deploys; no silent wait in the instance queu… | gantry/lab/MIC-882.md |
