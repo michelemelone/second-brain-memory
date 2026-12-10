@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-881 | Gantry | todo | 2026-12-10 | Gantry AI Voice relay through the browser's own Cloudflare login (no service token), release 1.3.9 | gantry/lab/MIC-881.md |
+| MIC-881 | Gantry | in_review | 2026-12-10 | Gantry AI Voice relay through the browser's own Cloudflare login (no service token), release 1.3.9 | gantry/lab/MIC-881.md |
 | MIC-880 | Gantry | done | 2026-12-10 | Gantry 1.3.8: remembered vendor prefix, parity ignores SDK package files, read-back accepts unchange… | gantry/lab/MIC-880.md |
 | MIC-879 | Gantry | done | 2026-12-10 | Gantry 1.3.6: one scope identity for main and worktrees, honest merge-conflict message, re-install w… | gantry/lab/MIC-879.md |
 | MIC-878 | bigMike | done | 2026-12-09 | Shared mic /embed/mic: batch live slices, stop the backlog after a drain timeout, and give the offli… | bigmike/lab/MIC-878.md |
