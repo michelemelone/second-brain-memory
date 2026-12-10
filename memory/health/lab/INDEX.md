@@ -5,8 +5,3 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-860 | Health portal | done | 2026-12-07 | Health: Lunchlady Doris → Dr. Hibbert | MIC-860.md |
-| MIC-856 | Health portal | done | 2026-12-07 | Health: Lunchlady Doris → Dr. Hibbert | MIC-856.md |
-| MIC-828 | Health portal | done | 2026-12-05 | Health: replace the built-in chat's old microphone with the shared widget | MIC-828.md |
-| MIC-755 | Health portal | done | 2026-12-01 | Health: Rainier Wolfcastle → Dr. Hibbert, Dr. Nick, bigMike | MIC-755.md |
-| MIC-748 | Health portal | done | 2026-12-06 | Allow Lunchlady Doris to log meals in nutrition.csv with a safe write path | MIC-748.md |
