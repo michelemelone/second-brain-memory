@@ -5,6 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-882 | Gantry | todo | 2026-12-10 | Gantry 1.3.10: a released requirement never makes another deploy wait (stale deployed ref, keys.ts m… | MIC-882.md |
 | MIC-881 | Gantry | in_review | 2026-12-10 | Gantry AI Voice relay through the browser's own Cloudflare login (no service token), release 1.3.9 | MIC-881.md |
 | MIC-880 | Gantry | done | 2026-12-10 | Gantry 1.3.8: remembered vendor prefix, parity ignores SDK package files, read-back accepts unchange… | MIC-880.md |
 | MIC-879 | Gantry | done | 2026-12-10 | Gantry 1.3.6: one scope identity for main and worktrees, honest merge-conflict message, re-install w… | MIC-879.md |
