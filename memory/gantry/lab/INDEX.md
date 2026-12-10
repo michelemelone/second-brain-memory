@@ -5,6 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-883 | Gantry | todo | 2026-12-10 | Gantry 1.3.14: release package fits Codeberg (413 Payload Too Large, 63 MB tour video), robust uploa… | MIC-883.md |
 | MIC-882 | Gantry | done | 2026-12-10 | Gantry 1.3.10-1.3.12: released requirements never block deploys; no silent wait in the instance queu… | MIC-882.md |
 | MIC-880 | Gantry | done | 2026-12-10 | Gantry 1.3.8: remembered vendor prefix, parity ignores SDK package files, read-back accepts unchange… | MIC-880.md |
 | MIC-879 | Gantry | done | 2026-12-10 | Gantry 1.3.6: one scope identity for main and worktrees, honest merge-conflict message, re-install w… | MIC-879.md |
