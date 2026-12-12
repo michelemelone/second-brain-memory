@@ -4,8 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-889 | bigMike | todo | 2026-12-12 | Fix Antigravity (agy) turns falsely killed by 30s firstIdleMs silent timeout after running tools | bigmike/lab/MIC-889.md |
-| MIC-888 | bigMike | done | 2026-12-12 | Fix Chat sync chat export failed and re-run memory sync | bigmike/lab/MIC-888.md |
+| MIC-889 | bigMike | done | 2026-12-12 | Fix Antigravity (agy) turns falsely killed by 30s firstIdleMs silent timeout after running tools | bigmike/lab/MIC-889.md |
+| MIC-888 | bigMike | todo | 2026-12-12 | Fix Chat sync chat export failed and re-run memory sync | bigmike/lab/MIC-888.md |
 | MIC-887 | bigMike | done | 2026-12-12 | Memory wiki cron: use a model from the selected agent and run manual memory update | bigmike/lab/MIC-887.md |
 | MIC-886 | bigMike | done | 2026-12-10 | Composer: auto-convert pasted multi-line text into Claude-style attachment chips with Expand into bo… | bigmike/lab/MIC-886.md |
 | MIC-885 | Gantry | done | 2026-12-10 | Gantry AI Voice: choose Deepgram or a local faster-whisper model (download from Gantry, server and W… | gantry/lab/MIC-885.md |
