@@ -5,7 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-893 | Health portal | todo | 2026-12-13 | Health: Lisa → Dr. Hibbert | MIC-893.md |
+| MIC-893 | Health portal | done | 2026-12-13 | Health: Lisa → Dr. Hibbert | MIC-893.md |
 | MIC-860 | Health portal | done | 2026-12-07 | Health: Lunchlady Doris → Dr. Hibbert | MIC-860.md |
 | MIC-856 | Health portal | done | 2026-12-07 | Health: Lunchlady Doris → Dr. Hibbert | MIC-856.md |
 | MIC-828 | Health portal | done | 2026-12-05 | Health: replace the built-in chat's old microphone with the shared widget | MIC-828.md |

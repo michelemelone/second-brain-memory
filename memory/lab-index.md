@@ -4,7 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-893 | Health portal | todo | 2026-12-13 | Health: Lisa → Dr. Hibbert | health/lab/MIC-893.md |
+| MIC-894 | bigMike | in_progress | 2026-12-13 | bigMike: fix mobile and iPad label overlap with collapsible icon pills | bigmike/lab/MIC-894.md |
+| MIC-893 | Health portal | done | 2026-12-13 | Health: Lisa → Dr. Hibbert | health/lab/MIC-893.md |
 | MIC-892 | bigMike | done | 2026-12-13 | bigMike: Lisa → Artie Ziff | bigmike/lab/MIC-892.md |
 | MIC-891 | beedme-Server | done | 2026-12-13 | Security: investigate 2 outbound HTTPS findings and 48 exposed listening ports | beedme-server/lab/MIC-891.md |
 | MIC-890 | beedme-Server | done | 2026-12-13 | Media Center: delete watched movies (Back to the Future, Free Guy) to free ~8.1 GB | beedme-server/lab/MIC-890.md |
