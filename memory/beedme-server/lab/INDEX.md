@@ -5,7 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-891 | beedme-Server | todo | 2026-12-13 | Security: investigate 2 outbound HTTPS findings and 48 exposed listening ports | MIC-891.md |
+| MIC-891 | beedme-Server | done | 2026-12-13 | Security: investigate 2 outbound HTTPS findings and 48 exposed listening ports | MIC-891.md |
 | MIC-890 | beedme-Server | done | 2026-12-13 | Media Center: delete watched movies (Back to the Future, Free Guy) to free ~8.1 GB | MIC-890.md |
 | MIC-805 | beedme-Server | done | 2026-12-03 | Clean up safe-to-delete caches and stale files in /home/beedme | MIC-805.md |
 | MIC-504 | beedme-Server | done | 2026-11-26 | Update the Homepage (home.beedme.online) with all the apps | MIC-504.md |
