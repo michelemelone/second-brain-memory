@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-899 | bigMike | todo | 2026-12-13 | Agents: standardize structured needs_input format across agent instructions | bigmike/lab/MIC-899.md |
-| MIC-898 | bigMike | todo | 2026-12-13 | bigMike: structured Action Needed card for needs_input in Hub chat, Lab Inbox and Lab task page | bigmike/lab/MIC-898.md |
+| MIC-898 | bigMike | in_progress | 2026-12-13 | bigMike: structured Action Needed card for needs_input in Hub chat, Lab Inbox and Lab task page | bigmike/lab/MIC-898.md |
 | MIC-897 | beedme-Server | done | 2026-12-13 | Security (MIC-891): restrict localserver Docker postgres_database (5432) and admin UIs to 127.0.0.1 | beedme-server/lab/MIC-897.md |
 | MIC-896 | beedme-Server | done | 2026-12-13 | Security (MIC-891): bind opencode-web.service port 4096 to 127.0.0.1 and/or require auth | beedme-server/lab/MIC-896.md |
 | MIC-895 | bigMike | done | 2026-12-13 | bigMike Hub: wake coordinating agent on task delivery and support multiple HANDOFF lines per turn | bigmike/lab/MIC-895.md |
