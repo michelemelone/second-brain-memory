@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-892 | bigMike | todo | 2026-12-13 | bigMike: Lisa → Artie Ziff | bigmike/lab/MIC-892.md |
 | MIC-891 | beedme-Server | todo | 2026-12-13 | Security: investigate 2 outbound HTTPS findings and 48 exposed listening ports | beedme-server/lab/MIC-891.md |
 | MIC-890 | beedme-Server | done | 2026-12-13 | Media Center: delete watched movies (Back to the Future, Free Guy) to free ~8.1 GB | beedme-server/lab/MIC-890.md |
 | MIC-889 | bigMike | done | 2026-12-12 | Fix Antigravity (agy) turns falsely killed by 30s firstIdleMs silent timeout after running tools | bigmike/lab/MIC-889.md |
