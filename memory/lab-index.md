@@ -9,7 +9,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-897 | beedme-Server | done | 2026-12-13 | Security (MIC-891): restrict localserver Docker postgres_database (5432) and admin UIs to 127.0.0.1 | beedme-server/lab/MIC-897.md |
 | MIC-896 | beedme-Server | done | 2026-12-13 | Security (MIC-891): bind opencode-web.service port 4096 to 127.0.0.1 and/or require auth | beedme-server/lab/MIC-896.md |
 | MIC-895 | bigMike | done | 2026-12-13 | bigMike Hub: wake coordinating agent on task delivery and support multiple HANDOFF lines per turn | bigmike/lab/MIC-895.md |
-| MIC-894 | bigMike | in_progress | 2026-12-13 | bigMike: fix mobile and iPad label overlap with collapsible icon pills | bigmike/lab/MIC-894.md |
+| MIC-894 | bigMike | done | 2026-12-13 | bigMike: fix mobile and iPad label overlap with collapsible icon pills | bigmike/lab/MIC-894.md |
 | MIC-893 | Health portal | done | 2026-12-13 | Health: Lisa → Dr. Hibbert | health/lab/MIC-893.md |
 | MIC-892 | bigMike | done | 2026-12-13 | bigMike: Lisa → Artie Ziff | bigmike/lab/MIC-892.md |
 | MIC-891 | beedme-Server | done | 2026-12-13 | Security: investigate 2 outbound HTTPS findings and 48 exposed listening ports | beedme-server/lab/MIC-891.md |
