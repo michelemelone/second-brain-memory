@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-910 | bigMike | todo | 2026-12-14 | bigMike: Otto → Otto | bigmike/lab/MIC-910.md |
+| MIC-910 | bigMike | done | 2026-12-14 | bigMike: Otto → Otto | bigmike/lab/MIC-910.md |
 | MIC-909 | bigMike | done | 2026-12-14 | bigMike: Otto → Otto | bigmike/lab/MIC-909.md |
 | MIC-908 | bigMike | done | 2026-12-14 | bigMike: Otto → Otto | bigmike/lab/MIC-908.md |
 | MIC-907 | personal-assistant | done | 2026-12-14 | Remote browser: faster, smoother live view (hardware H.264, lower resolution, CPU priority) | bigmike/lab/no-project/MIC-907.md |
