@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-902 | bigMike | todo | 2026-12-14 | bigMike: Lisa → bigMike | bigmike/lab/MIC-902.md |
 | MIC-901 | bigMike | done | 2026-12-14 | Voice Assistant: use global agent model chain and route through bigMike orchestrator | bigmike/lab/MIC-901.md |
 | MIC-900 | home-assistant | done | 2026-12-14 | Update Home Assistant container to 2026.12.2 and integrate into lifecycle scripts | bigmike/lab/no-project/MIC-900.md |
 | MIC-899 | bigMike | done | 2026-12-13 | Agents: standardize structured needs_input format across agent instructions | bigmike/lab/MIC-899.md |
