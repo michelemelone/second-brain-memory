@@ -4,6 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-905 | bigMike | todo | 2026-12-14 | bigMike: Lisa → Artie Ziff | bigmike/lab/MIC-905.md |
+| MIC-904 | bigMike | in_progress | 2026-12-14 | bigMike: Otto → bigMike | bigmike/lab/MIC-904.md |
 | MIC-903 | bigMike | done | 2026-12-14 | Home Assistant: Lisa → Comic Book Guy | bigmike/lab/MIC-903.md |
 | MIC-902 | bigMike | done | 2026-12-14 | bigMike: Lisa → bigMike | bigmike/lab/MIC-902.md |
 | MIC-901 | bigMike | done | 2026-12-14 | Voice Assistant: use global agent model chain and route through bigMike orchestrator | bigmike/lab/MIC-901.md |
