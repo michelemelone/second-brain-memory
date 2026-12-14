@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-911 | bigMike | done | 2026-12-14 | bigMike: Otto → Artie Ziff | bigmike/lab/MIC-911.md |
 | MIC-910 | bigMike | done | 2026-12-14 | bigMike: Otto → Otto | bigmike/lab/MIC-910.md |
 | MIC-909 | bigMike | done | 2026-12-14 | bigMike: Otto → Otto | bigmike/lab/MIC-909.md |
 | MIC-908 | bigMike | done | 2026-12-14 | bigMike: Otto → Otto | bigmike/lab/MIC-908.md |
