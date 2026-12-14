@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-900 | home-assistant | needs_input | 2026-12-14 | Update Home Assistant container to 2026.12.2 and integrate into lifecycle scripts | bigmike/lab/no-project/MIC-900.md |
+| MIC-900 | home-assistant | done | 2026-12-14 | Update Home Assistant container to 2026.12.2 and integrate into lifecycle scripts | bigmike/lab/no-project/MIC-900.md |
 | MIC-899 | bigMike | done | 2026-12-13 | Agents: standardize structured needs_input format across agent instructions | bigmike/lab/MIC-899.md |
 | MIC-898 | bigMike | done | 2026-12-13 | bigMike: structured Action Needed card for needs_input in Hub chat, Lab Inbox and Lab task page | bigmike/lab/MIC-898.md |
 | MIC-897 | beedme-Server | done | 2026-12-13 | Security (MIC-891): restrict localserver Docker postgres_database (5432) and admin UIs to 127.0.0.1 | beedme-server/lab/MIC-897.md |
