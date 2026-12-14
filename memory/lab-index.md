@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-906 | bigMike | done | 2026-12-14 | bigMike: Otto → Otto | bigmike/lab/MIC-906.md |
 | MIC-905 | bigMike | done | 2026-12-14 | bigMike: Lisa → Artie Ziff | bigmike/lab/MIC-905.md |
 | MIC-904 | bigMike | done | 2026-12-14 | bigMike: Otto → bigMike | bigmike/lab/MIC-904.md |
 | MIC-903 | bigMike | done | 2026-12-14 | Home Assistant: Lisa → Comic Book Guy | bigmike/lab/MIC-903.md |
