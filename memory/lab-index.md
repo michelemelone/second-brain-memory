@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-914 | bigMike | todo | 2026-12-15 | Fix the layout of the screen shown in the attached screenshot so it is easier to read | bigmike/lab/MIC-914.md |
 | MIC-913 | bigMike | done | 2026-12-15 | bigmike-trains: print verified SBB links; every link in Hub chat must be clickable | bigmike/lab/MIC-913.md |
 | MIC-912 | bigMike | done | 2026-12-15 | bigMike: Otto → Artie Ziff | bigmike/lab/MIC-912.md |
 | MIC-911 | bigMike | done | 2026-12-14 | bigMike: Otto → Artie Ziff | bigmike/lab/MIC-911.md |
