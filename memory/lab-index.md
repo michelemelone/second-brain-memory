@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-915 | bigMike | todo | 2026-12-16 | Voice Assistant: deliver the message into the routed agent's own Hub chat with a 'via Voice' label | bigmike/lab/MIC-915.md |
+| MIC-915 | bigMike | done | 2026-12-16 | Voice Assistant: deliver the message into the routed agent's own Hub chat with a 'via Voice' label | bigmike/lab/MIC-915.md |
 | MIC-914 | bigMike | done | 2026-12-15 | Fix the layout of the screen shown in the attached screenshot so it is easier to read | bigmike/lab/MIC-914.md |
 | MIC-913 | bigMike | done | 2026-12-15 | bigmike-trains: print verified SBB links; every link in Hub chat must be clickable | bigmike/lab/MIC-913.md |
 | MIC-912 | bigMike | done | 2026-12-15 | bigMike: Otto → Artie Ziff | bigmike/lab/MIC-912.md |
