@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-919 | cucina | todo | 2026-12-16 | Cucina app v2: one recipe library with filters and bin, full-page simulator, clearer charts and crum… | bigmike/lab/no-project/MIC-919.md |
 | MIC-918 | cucina | done | 2026-12-16 | Cucina app: dough calculator with visual simulation for bread and pizza (web + mobile) | bigmike/lab/no-project/MIC-918.md |
 | MIC-917 | Gantry | done | 2026-12-16 | Gantry: validation question buttons follow the question (Apply/Decline/Answer, options or answer onl… | gantry/lab/MIC-917.md |
 | MIC-916 | Gantry | done | 2026-12-16 | Gantry: bulk 'Import into Fluent' + Import all, REST step best practice, release 1.3.27 | gantry/lab/MIC-916.md |
