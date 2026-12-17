@@ -9,7 +9,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-924 | bigMike | todo | 2026-12-17 | Lab: the repository sweep closes leftovers, and a weekly audit of closed tasks | bigmike/lab/MIC-924.md |
 | MIC-923 | bigMike | todo | 2026-12-17 | Lab: proof per criterion, the owner's words, and a narrow independent check for visible changes | bigmike/lab/MIC-923.md |
 | MIC-922 | bigMike | todo | 2026-12-17 | Lab: merge-and-live gate before a code task is done | bigmike/lab/MIC-922.md |
-| MIC-921 | bigMike | todo | 2026-12-17 | Lab: failure circuit breaker and reopen cap | bigmike/lab/MIC-921.md |
+| MIC-921 | bigMike | done | 2026-12-17 | Lab: failure circuit breaker and reopen cap | bigmike/lab/MIC-921.md |
 | MIC-920 | bigMike | todo | 2026-12-17 | Lab quality and Hub collaboration: done must mean live | bigmike/lab/MIC-920.md |
 | MIC-919 | cucina | done | 2026-12-16 | Cucina app v2: one recipe library with filters and bin, full-page simulator, clearer charts and crum… | bigmike/lab/no-project/MIC-919.md |
 | MIC-918 | cucina | done | 2026-12-16 | Cucina app: dough calculator with visual simulation for bread and pizza (web + mobile) | bigmike/lab/no-project/MIC-918.md |
