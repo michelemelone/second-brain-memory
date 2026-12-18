@@ -4,6 +4,15 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-936 | Gantry | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Gantry | gantry/lab/MIC-936.md |
+| MIC-935 | learning-german | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to learning-german | bigmike/lab/no-project/MIC-935.md |
+| MIC-934 | live-camera | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to live-camera | bigmike/lab/no-project/MIC-934.md |
+| MIC-933 | second-brain-app | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to second-brain-app | bigmike/lab/no-project/MIC-933.md |
+| MIC-932 | mail | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to mail | bigmike/lab/no-project/MIC-932.md |
+| MIC-931 | Finance app | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Finance app | finance/lab/MIC-931.md |
+| MIC-930 | Health portal | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Health portal | health/lab/MIC-930.md |
+| MIC-929 | cucina | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to cucina | bigmike/lab/no-project/MIC-929.md |
+| MIC-928 | bigMike | todo | 2026-12-18 | Update banner + changelog + pending indicator: one shared module, in bigMike first | bigmike/lab/MIC-928.md |
 | MIC-927 | cucina | done | 2026-12-18 | Cucina: small Settings panel with Restart and Reload-app buttons and build info | bigmike/lab/no-project/MIC-927.md |
 | MIC-926 | bigMike | done | 2026-12-17 | Hub: consultation record with timeout, one CONSULT path for everyone, handoffs followed to live | bigmike/lab/MIC-926.md |
 | MIC-925 | bigMike | done | 2026-12-17 | Hub chat: quiet while agents work, one final summary, a colour per agent | bigmike/lab/MIC-925.md |
@@ -12,7 +21,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-922 | bigMike | done | 2026-12-17 | Lab: merge-and-live gate before a code task is done | bigmike/lab/MIC-922.md |
 | MIC-921 | bigMike | done | 2026-12-17 | Lab: failure circuit breaker and reopen cap | bigmike/lab/MIC-921.md |
 | MIC-920 | bigMike | done | 2026-12-17 | Lab quality and Hub collaboration: done must mean live | bigmike/lab/MIC-920.md |
-| MIC-919 | cucina | todo | 2026-12-18 | Cucina app v2: one recipe library with filters and bin, full-page simulator, clearer charts and crum… | bigmike/lab/no-project/MIC-919.md |
+| MIC-919 | cucina | in_progress | 2026-12-18 | Cucina app v2: one recipe library with filters and bin, full-page simulator, clearer charts and crum… | bigmike/lab/no-project/MIC-919.md |
 | MIC-918 | cucina | done | 2026-12-17 | Cucina app: dough calculator with visual simulation for bread and pizza (web + mobile) | bigmike/lab/no-project/MIC-918.md |
 | MIC-917 | Gantry | done | 2026-12-16 | Gantry: validation question buttons follow the question (Apply/Decline/Answer, options or answer onl… | gantry/lab/MIC-917.md |
 | MIC-916 | Gantry | done | 2026-12-16 | Gantry: bulk 'Import into Fluent' + Import all, REST step best practice, release 1.3.27 | gantry/lab/MIC-916.md |
