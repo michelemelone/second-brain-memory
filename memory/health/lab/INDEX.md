@@ -5,7 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-941 | Health portal | in_progress | 2026-12-18 | Use shared attachment picker module in Health portal (after MIC-938) | MIC-941.md |
+| MIC-941 | Health portal | todo | 2026-12-18 | Use shared attachment picker module in Health portal (after MIC-938) | MIC-941.md |
 | MIC-930 | Health portal | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Health portal | MIC-930.md |
 | MIC-893 | Health portal | done | 2026-12-13 | Health: Lisa → Dr. Hibbert | MIC-893.md |
 | MIC-860 | Health portal | done | 2026-12-07 | Health: Lunchlady Doris → Dr. Hibbert | MIC-860.md |
