@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-927 | cucina | in_progress | 2026-12-18 | Cucina: small Settings panel with Restart and Reload-app buttons and build info | bigmike/lab/no-project/MIC-927.md |
+| MIC-927 | cucina | done | 2026-12-18 | Cucina: small Settings panel with Restart and Reload-app buttons and build info | bigmike/lab/no-project/MIC-927.md |
 | MIC-926 | bigMike | done | 2026-12-17 | Hub: consultation record with timeout, one CONSULT path for everyone, handoffs followed to live | bigmike/lab/MIC-926.md |
 | MIC-925 | bigMike | done | 2026-12-17 | Hub chat: quiet while agents work, one final summary, a colour per agent | bigmike/lab/MIC-925.md |
 | MIC-924 | bigMike | done | 2026-12-17 | Lab: the repository sweep closes leftovers, and a weekly audit of closed tasks | bigmike/lab/MIC-924.md |
