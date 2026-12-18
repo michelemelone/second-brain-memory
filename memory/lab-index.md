@@ -21,7 +21,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-922 | bigMike | done | 2026-12-17 | Lab: merge-and-live gate before a code task is done | bigmike/lab/MIC-922.md |
 | MIC-921 | bigMike | done | 2026-12-17 | Lab: failure circuit breaker and reopen cap | bigmike/lab/MIC-921.md |
 | MIC-920 | bigMike | done | 2026-12-17 | Lab quality and Hub collaboration: done must mean live | bigmike/lab/MIC-920.md |
-| MIC-919 | cucina | in_progress | 2026-12-18 | Cucina app v2: one recipe library with filters and bin, full-page simulator, clearer charts and crum… | bigmike/lab/no-project/MIC-919.md |
+| MIC-919 | cucina | done | 2026-12-18 | Cucina app v2: one recipe library with filters and bin, full-page simulator, clearer charts and crum… | bigmike/lab/no-project/MIC-919.md |
 | MIC-918 | cucina | done | 2026-12-17 | Cucina app: dough calculator with visual simulation for bread and pizza (web + mobile) | bigmike/lab/no-project/MIC-918.md |
 | MIC-917 | Gantry | done | 2026-12-16 | Gantry: validation question buttons follow the question (Apply/Decline/Answer, options or answer onl… | gantry/lab/MIC-917.md |
 | MIC-916 | Gantry | done | 2026-12-16 | Gantry: bulk 'Import into Fluent' + Import all, REST step best practice, release 1.3.27 | gantry/lab/MIC-916.md |
