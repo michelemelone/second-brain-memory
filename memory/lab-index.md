@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-947 | cucina | done | 2026-12-18 | Kitchen: record tonight's pizza in the diary from the photos (Luigi does it himself) | bigmike/lab/no-project/MIC-947.md |
 | MIC-946 | learning-german | done | 2026-12-18 | Use shared attachment picker module in German (after MIC-938) | bigmike/lab/no-project/MIC-946.md |
 | MIC-945 | live-camera | done | 2026-12-18 | Use shared attachment picker module in Live camera (after MIC-938) | bigmike/lab/no-project/MIC-945.md |
 | MIC-944 | second-brain-app | done | 2026-12-18 | Use shared attachment picker module in Second Brain (after MIC-938) | bigmike/lab/no-project/MIC-944.md |
