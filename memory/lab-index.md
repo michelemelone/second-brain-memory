@@ -4,13 +4,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-946 | learning-german | todo | 2026-12-18 | Use shared attachment picker module in German (after MIC-938) | bigmike/lab/no-project/MIC-946.md |
-| MIC-945 | live-camera | todo | 2026-12-18 | Use shared attachment picker module in Live camera (after MIC-938) | bigmike/lab/no-project/MIC-945.md |
-| MIC-944 | second-brain-app | todo | 2026-12-18 | Use shared attachment picker module in Second Brain (after MIC-938) | bigmike/lab/no-project/MIC-944.md |
+| MIC-946 | learning-german | in_progress | 2026-12-18 | Use shared attachment picker module in German (after MIC-938) | bigmike/lab/no-project/MIC-946.md |
+| MIC-945 | live-camera | in_progress | 2026-12-18 | Use shared attachment picker module in Live camera (after MIC-938) | bigmike/lab/no-project/MIC-945.md |
+| MIC-944 | second-brain-app | in_progress | 2026-12-18 | Use shared attachment picker module in Second Brain (after MIC-938) | bigmike/lab/no-project/MIC-944.md |
 | MIC-943 | mail | in_progress | 2026-12-18 | Use shared attachment picker module in Mail (after MIC-938) | bigmike/lab/no-project/MIC-943.md |
 | MIC-942 | Finance app | done | 2026-12-18 | Use shared attachment picker module in Finance app (after MIC-938) | finance/lab/MIC-942.md |
 | MIC-941 | Health portal | in_progress | 2026-12-18 | Use shared attachment picker module in Health portal (after MIC-938) | health/lab/MIC-941.md |
-| MIC-940 | cucina | in_progress | 2026-12-18 | Use shared attachment picker module in Cucina (after MIC-938) | bigmike/lab/no-project/MIC-940.md |
+| MIC-940 | cucina | done | 2026-12-18 | Use shared attachment picker module in Cucina (after MIC-938) | bigmike/lab/no-project/MIC-940.md |
 | MIC-938 | bigMike | done | 2026-12-18 | Shared attachment picker module (Camera, Photo, Video, File, Paste): one bundle for all apps | bigmike/lab/MIC-938.md |
 | MIC-937 | cucina | done | 2026-12-18 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-937.md |
 | MIC-936 | Gantry | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Gantry | gantry/lab/MIC-936.md |
