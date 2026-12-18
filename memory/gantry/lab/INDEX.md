@@ -5,7 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-936 | Gantry | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Gantry | MIC-936.md |
+| MIC-936 | Gantry | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Gantry | MIC-936.md |
 | MIC-917 | Gantry | done | 2026-12-16 | Gantry: validation question buttons follow the question (Apply/Decline/Answer, options or answer onl… | MIC-917.md |
 | MIC-916 | Gantry | done | 2026-12-16 | Gantry: bulk 'Import into Fluent' + Import all, REST step best practice, release 1.3.27 | MIC-916.md |
 | MIC-885 | Gantry | done | 2026-12-10 | Gantry AI Voice: choose Deepgram or a local faster-whisper model (download from Gantry, server and W… | MIC-885.md |
