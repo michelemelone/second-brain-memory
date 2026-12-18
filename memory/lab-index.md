@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-937 | cucina | todo | 2026-12-18 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-937.md |
+| MIC-937 | cucina | done | 2026-12-18 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-937.md |
 | MIC-936 | Gantry | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Gantry | gantry/lab/MIC-936.md |
 | MIC-935 | learning-german | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to learning-german | bigmike/lab/no-project/MIC-935.md |
 | MIC-934 | live-camera | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to live-camera | bigmike/lab/no-project/MIC-934.md |
