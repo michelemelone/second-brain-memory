@@ -6,7 +6,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-942 | Finance app | todo | 2026-12-18 | Use shared attachment picker module in Finance app (after MIC-938) | MIC-942.md |
-| MIC-931 | Finance app | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Finance app | MIC-931.md |
+| MIC-931 | Finance app | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Finance app | MIC-931.md |
 | MIC-791 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | MIC-791.md |
 | MIC-783 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | MIC-783.md |
 | MIC-735 | Finance app | done | 2026-12-01 | Finance app: replace every dropdown with a modern searchable picker | MIC-735.md |
