@@ -11,8 +11,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-922 | bigMike | done | 2026-12-17 | Lab: merge-and-live gate before a code task is done | bigmike/lab/MIC-922.md |
 | MIC-921 | bigMike | done | 2026-12-17 | Lab: failure circuit breaker and reopen cap | bigmike/lab/MIC-921.md |
 | MIC-920 | bigMike | done | 2026-12-17 | Lab quality and Hub collaboration: done must mean live | bigmike/lab/MIC-920.md |
-| MIC-919 | cucina | done | 2026-12-16 | Cucina app v2: one recipe library with filters and bin, full-page simulator, clearer charts and crum… | bigmike/lab/no-project/MIC-919.md |
-| MIC-918 | cucina | done | 2026-12-16 | Cucina app: dough calculator with visual simulation for bread and pizza (web + mobile) | bigmike/lab/no-project/MIC-918.md |
+| MIC-919 | cucina | done | 2026-12-18 | Cucina app v2: one recipe library with filters and bin, full-page simulator, clearer charts and crum… | bigmike/lab/no-project/MIC-919.md |
+| MIC-918 | cucina | done | 2026-12-17 | Cucina app: dough calculator with visual simulation for bread and pizza (web + mobile) | bigmike/lab/no-project/MIC-918.md |
 | MIC-917 | Gantry | done | 2026-12-16 | Gantry: validation question buttons follow the question (Apply/Decline/Answer, options or answer onl… | gantry/lab/MIC-917.md |
 | MIC-916 | Gantry | done | 2026-12-16 | Gantry: bulk 'Import into Fluent' + Import all, REST step best practice, release 1.3.27 | gantry/lab/MIC-916.md |
 | MIC-915 | bigMike | done | 2026-12-16 | Voice Assistant: deliver the message into the routed agent's own Hub chat with a 'via Voice' label | bigmike/lab/MIC-915.md |
@@ -35,7 +35,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-898 | bigMike | done | 2026-12-13 | bigMike: structured Action Needed card for needs_input in Hub chat, Lab Inbox and Lab task page | bigmike/lab/MIC-898.md |
 | MIC-897 | beedme-Server | done | 2026-12-13 | Security (MIC-891): restrict localserver Docker postgres_database (5432) and admin UIs to 127.0.0.1 | beedme-server/lab/MIC-897.md |
 | MIC-896 | beedme-Server | done | 2026-12-13 | Security (MIC-891): bind opencode-web.service port 4096 to 127.0.0.1 and/or require auth | beedme-server/lab/MIC-896.md |
-| MIC-895 | bigMike | done | 2026-12-13 | bigMike Hub: wake coordinating agent on task delivery and support multiple HANDOFF lines per turn | bigmike/lab/MIC-895.md |
+| MIC-895 | bigMike | done | 2026-12-17 | bigMike Hub: wake coordinating agent on task delivery and support multiple HANDOFF lines per turn | bigmike/lab/MIC-895.md |
 | MIC-894 | bigMike | done | 2026-12-13 | bigMike: fix mobile and iPad label overlap with collapsible icon pills | bigmike/lab/MIC-894.md |
 | MIC-893 | Health portal | done | 2026-12-13 | Health: Lisa → Dr. Hibbert | health/lab/MIC-893.md |
 | MIC-892 | bigMike | done | 2026-12-13 | bigMike: Lisa → Artie Ziff | bigmike/lab/MIC-892.md |
