@@ -20,7 +20,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-932 | mail | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to mail | bigmike/lab/no-project/MIC-932.md |
 | MIC-931 | Finance app | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Finance app | finance/lab/MIC-931.md |
 | MIC-930 | Health portal | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Health portal | health/lab/MIC-930.md |
-| MIC-929 | cucina | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to cucina | bigmike/lab/no-project/MIC-929.md |
+| MIC-929 | cucina | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to cucina | bigmike/lab/no-project/MIC-929.md |
 | MIC-928 | bigMike | done | 2026-12-18 | Update banner + changelog + pending indicator: one shared module, in bigMike first | bigmike/lab/MIC-928.md |
 | MIC-927 | cucina | done | 2026-12-18 | Cucina: small Settings panel with Restart and Reload-app buttons and build info | bigmike/lab/no-project/MIC-927.md |
 | MIC-926 | bigMike | done | 2026-12-17 | Hub: consultation record with timeout, one CONSULT path for everyone, handoffs followed to live | bigmike/lab/MIC-926.md |
