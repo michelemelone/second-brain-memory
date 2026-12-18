@@ -18,7 +18,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-934 | live-camera | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to live-camera | bigmike/lab/no-project/MIC-934.md |
 | MIC-933 | second-brain-app | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to second-brain-app | bigmike/lab/no-project/MIC-933.md |
 | MIC-932 | mail | todo | 2026-12-18 | Add the shared update banner, changelog and pending indicator to mail | bigmike/lab/no-project/MIC-932.md |
-| MIC-931 | Finance app | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Finance app | finance/lab/MIC-931.md |
+| MIC-931 | Finance app | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Finance app | finance/lab/MIC-931.md |
 | MIC-930 | Health portal | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Health portal | health/lab/MIC-930.md |
 | MIC-929 | cucina | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to cucina | bigmike/lab/no-project/MIC-929.md |
 | MIC-928 | bigMike | done | 2026-12-18 | Update banner + changelog + pending indicator: one shared module, in bigMike first | bigmike/lab/MIC-928.md |
