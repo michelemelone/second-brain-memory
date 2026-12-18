@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-946 | learning-german | done | 2026-12-18 | Use shared attachment picker module in German (after MIC-938) | bigmike/lab/no-project/MIC-946.md |
-| MIC-945 | live-camera | in_progress | 2026-12-18 | Use shared attachment picker module in Live camera (after MIC-938) | bigmike/lab/no-project/MIC-945.md |
+| MIC-945 | live-camera | todo | 2026-12-18 | Use shared attachment picker module in Live camera (after MIC-938) | bigmike/lab/no-project/MIC-945.md |
 | MIC-944 | second-brain-app | done | 2026-12-18 | Use shared attachment picker module in Second Brain (after MIC-938) | bigmike/lab/no-project/MIC-944.md |
 | MIC-943 | mail | in_progress | 2026-12-18 | Use shared attachment picker module in Mail (after MIC-938) | bigmike/lab/no-project/MIC-943.md |
 | MIC-942 | Finance app | done | 2026-12-18 | Use shared attachment picker module in Finance app (after MIC-938) | finance/lab/MIC-942.md |
