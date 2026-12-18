@@ -14,7 +14,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-938 | bigMike | done | 2026-12-18 | Shared attachment picker module (Camera, Photo, Video, File, Paste): one bundle for all apps | bigmike/lab/MIC-938.md |
 | MIC-937 | cucina | done | 2026-12-18 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-937.md |
 | MIC-936 | Gantry | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Gantry | gantry/lab/MIC-936.md |
-| MIC-935 | learning-german | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to learning-german | bigmike/lab/no-project/MIC-935.md |
+| MIC-935 | learning-german | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to learning-german | bigmike/lab/no-project/MIC-935.md |
 | MIC-934 | live-camera | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to live-camera | bigmike/lab/no-project/MIC-934.md |
 | MIC-933 | second-brain-app | in_progress | 2026-12-18 | Add the shared update banner, changelog and pending indicator to second-brain-app | bigmike/lab/no-project/MIC-933.md |
 | MIC-932 | mail | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to mail | bigmike/lab/no-project/MIC-932.md |
