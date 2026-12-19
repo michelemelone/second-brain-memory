@@ -4,6 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-950 | beedme-Server | needs_input | 2026-12-19 | Deploy hardened FlareSolverr container in media-docker-compose.yaml | beedme-server/lab/MIC-950.md |
+| MIC-949 | bigMike | in_progress | 2026-12-19 | Add qBittorrent API support to bigmike-media | bigmike/lab/MIC-949.md |
 | MIC-948 | bigMike | done | 2026-12-19 | Update Prowlarr API key in bigmike-media configuration | bigmike/lab/MIC-948.md |
 | MIC-947 | cucina | done | 2026-12-18 | Kitchen: record tonight's pizza in the diary from the photos (Luigi does it himself) | bigmike/lab/no-project/MIC-947.md |
 | MIC-946 | learning-german | done | 2026-12-18 | Use shared attachment picker module in German (after MIC-938) | bigmike/lab/no-project/MIC-946.md |

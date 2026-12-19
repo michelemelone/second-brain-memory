@@ -5,6 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-950 | beedme-Server | needs_input | 2026-12-19 | Deploy hardened FlareSolverr container in media-docker-compose.yaml | MIC-950.md |
 | MIC-897 | beedme-Server | done | 2026-12-13 | Security (MIC-891): restrict localserver Docker postgres_database (5432) and admin UIs to 127.0.0.1 | MIC-897.md |
 | MIC-896 | beedme-Server | done | 2026-12-13 | Security (MIC-891): bind opencode-web.service port 4096 to 127.0.0.1 and/or require auth | MIC-896.md |
 | MIC-891 | beedme-Server | done | 2026-12-13 | Security: investigate 2 outbound HTTPS findings and 48 exposed listening ports | MIC-891.md |
