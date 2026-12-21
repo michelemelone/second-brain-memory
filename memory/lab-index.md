@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-963 | bigMike | todo | 2026-12-21 | Switch small apps (cucina, learning-german, live-camera, home-assistant) to shared @bigmike/ai-setti… | bigmike/lab/MIC-963.md |
+| MIC-963 | bigMike | in_progress | 2026-12-21 | Switch small apps (cucina, learning-german, live-camera, home-assistant) to shared @bigmike/ai-setti… | bigmike/lab/MIC-963.md |
 | MIC-962 | Health portal | done | 2026-12-21 | Switch Health portal AI settings and chat worker to shared @bigmike/ai-settings module | health/lab/MIC-962.md |
 | MIC-961 | second-brain-app | done | 2026-12-21 | Switch Second Brain app AI settings to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-961.md |
 | MIC-960 | Finance app | done | 2026-12-21 | Switch Finance app AI settings and engine chain to shared @bigmike/ai-settings module | finance/lab/MIC-960.md |
@@ -14,7 +14,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-956 | Gantry | done | 2026-12-21 | Gantry: fix the slow Settings > Default agents page and release a new version | gantry/lab/MIC-956.md |
 | MIC-955 | bigMike | done | 2026-12-21 | Agents screen: lighter table, no engine or model information | bigmike/lab/MIC-955.md |
 | MIC-954 | bigMike | done | 2026-12-21 | Models: one central ladder in Settings, remove per-agent engines and models | bigmike/lab/MIC-954.md |
-| MIC-953 | bigMike | todo | 2026-12-21 | Android app 3/3: Galaxy Z Fold 7 layout, closed and open, clipboard images and attachments | bigmike/lab/MIC-953.md |
+| MIC-953 | bigMike | done | 2026-12-21 | Android app 3/3: Galaxy Z Fold 7 layout, closed and open, clipboard images and attachments | bigmike/lab/MIC-953.md |
 | MIC-952 | bigMike | done | 2026-12-21 | Android app 2/3: login through Cloudflare Access in the shell and fingerprint lock | bigmike/lab/MIC-952.md |
 | MIC-951 | bigMike | done | 2026-12-21 | Android app 1/3: native shell that loads bigMike, signed APK and in-app self-update | bigmike/lab/MIC-951.md |
 | MIC-950 | beedme-Server | done | 2026-12-19 | Deploy hardened FlareSolverr container in media-docker-compose.yaml | beedme-server/lab/MIC-950.md |
