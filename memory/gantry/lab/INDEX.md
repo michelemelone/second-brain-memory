@@ -5,6 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-956 | Gantry | in_progress | 2026-12-21 | Gantry: fix the slow Settings > Default agents page and release a new version | MIC-956.md |
 | MIC-936 | Gantry | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Gantry | MIC-936.md |
 | MIC-917 | Gantry | done | 2026-12-16 | Gantry: validation question buttons follow the question (Apply/Decline/Answer, options or answer onl… | MIC-917.md |
 | MIC-916 | Gantry | done | 2026-12-16 | Gantry: bulk 'Import into Fluent' + Import all, REST step best practice, release 1.3.27 | MIC-916.md |
