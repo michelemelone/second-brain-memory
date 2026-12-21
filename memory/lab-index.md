@@ -5,8 +5,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-963 | bigMike | todo | 2026-12-21 | Switch small apps (cucina, learning-german, live-camera, home-assistant) to shared @bigmike/ai-setti… | bigmike/lab/MIC-963.md |
-| MIC-962 | Health portal | todo | 2026-12-21 | Switch Health portal AI settings and chat worker to shared @bigmike/ai-settings module | health/lab/MIC-962.md |
-| MIC-961 | second-brain-app | in_progress | 2026-12-21 | Switch Second Brain app AI settings to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-961.md |
+| MIC-962 | Health portal | in_progress | 2026-12-21 | Switch Health portal AI settings and chat worker to shared @bigmike/ai-settings module | health/lab/MIC-962.md |
+| MIC-961 | second-brain-app | todo | 2026-12-21 | Switch Second Brain app AI settings to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-961.md |
 | MIC-960 | Finance app | done | 2026-12-21 | Switch Finance app AI settings and engine chain to shared @bigmike/ai-settings module | finance/lab/MIC-960.md |
 | MIC-959 | mail | in_progress | 2026-12-21 | Switch Mail AI settings and engine chain to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-959.md |
 | MIC-958 | bigMike | done | 2026-12-21 | Pending popover: a Restart now button for each waiting service, reusable in every application | bigmike/lab/MIC-958.md |
