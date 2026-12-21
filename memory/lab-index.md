@@ -7,10 +7,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-975 | bigMike | needs_input | 2026-12-21 | Android notifications: native push (FCM) when a Lab task is closed, sent by the assigned agent, with… | bigmike/lab/MIC-975.md |
 | MIC-974 | bigMike | todo | 2026-12-21 | Low-memory watch: Lisa explains why memory is low and what can be closed, with safe automatic reclai… | bigmike/lab/MIC-974.md |
 | MIC-973 | bigMike | todo | 2026-12-21 | Lab task cards on the phone: the running-task indicator is gigantic | bigmike/lab/MIC-973.md |
-| MIC-972 | bigMike | todo | 2026-12-21 | Android app: paste from the keyboard (text and images) through a native wrapper | bigmike/lab/MIC-972.md |
+| MIC-972 | bigMike | in_progress | 2026-12-21 | Android app: paste from the keyboard (text and images) through a native wrapper | bigmike/lab/MIC-972.md |
 | MIC-971 | bigMike | todo | 2026-12-21 | Icons on every action of the three-dot menus | bigmike/lab/MIC-971.md |
 | MIC-970 | bigMike | done | 2026-12-21 | Android app: the Settings button of the bottom bar does nothing from the Lab | bigmike/lab/MIC-970.md |
-| MIC-969 | bigMike | todo | 2026-12-21 | Chat composers: one-line placeholder and the first tap on Send must send (phone and Android app) | bigmike/lab/MIC-969.md |
+| MIC-969 | bigMike | done | 2026-12-21 | Chat composers: one-line placeholder and the first tap on Send must send (phone and Android app) | bigmike/lab/MIC-969.md |
 | MIC-968 | bigMike | done | 2026-12-21 | Improve the readability of the menu under the attachments (chat and Lab, phone and desktop) | bigmike/lab/MIC-968.md |
 | MIC-967 | bigMike | done | 2026-12-21 | Fix the line overlapping the requirement text in the screenshot | bigmike/lab/MIC-967.md |
 | MIC-966 | bigMike | todo | 2026-12-21 | Android app and phone layout like the Claude app: bottom bar, round top buttons with three-dot menu,… | bigmike/lab/MIC-966.md |
