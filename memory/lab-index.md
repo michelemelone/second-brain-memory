@@ -4,6 +4,11 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-955 | bigMike | todo | 2026-12-21 | Agents screen: lighter table, no engine or model information | bigmike/lab/MIC-955.md |
+| MIC-954 | bigMike | in_progress | 2026-12-21 | Models: one central ladder in Settings, remove per-agent engines and models | bigmike/lab/MIC-954.md |
+| MIC-953 | bigMike | todo | 2026-12-21 | Android app 3/3: Galaxy Z Fold 7 layout, closed and open, clipboard images and attachments | bigmike/lab/MIC-953.md |
+| MIC-952 | bigMike | todo | 2026-12-21 | Android app 2/3: login through Cloudflare Access in the shell and fingerprint lock | bigmike/lab/MIC-952.md |
+| MIC-951 | bigMike | todo | 2026-12-21 | Android app 1/3: native shell that loads bigMike, signed APK and in-app self-update | bigmike/lab/MIC-951.md |
 | MIC-950 | beedme-Server | done | 2026-12-19 | Deploy hardened FlareSolverr container in media-docker-compose.yaml | beedme-server/lab/MIC-950.md |
 | MIC-949 | bigMike | done | 2026-12-19 | Add qBittorrent API support to bigmike-media | bigmike/lab/MIC-949.md |
 | MIC-948 | bigMike | done | 2026-12-19 | Update Prowlarr API key in bigmike-media configuration | bigmike/lab/MIC-948.md |
