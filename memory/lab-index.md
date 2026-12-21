@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-976 | bigMike | done | 2026-12-21 | Lab seats box: count runs and agents correctly and show full agent names and task keys | bigmike/lab/MIC-976.md |
 | MIC-975 | bigMike | todo | 2026-12-21 | Android notifications: native push (FCM) when a Lab task is closed, sent by the assigned agent, with… | bigmike/lab/MIC-975.md |
-| MIC-974 | bigMike | todo | 2026-12-21 | Low-memory watch: Lisa explains why memory is low and what can be closed, with safe automatic reclai… | bigmike/lab/MIC-974.md |
+| MIC-974 | bigMike | in_progress | 2026-12-21 | Low-memory watch: Lisa explains why memory is low and what can be closed, with safe automatic reclai… | bigmike/lab/MIC-974.md |
 | MIC-973 | bigMike | done | 2026-12-21 | Lab task cards on the phone: the running-task indicator is gigantic | bigmike/lab/MIC-973.md |
 | MIC-972 | bigMike | done | 2026-12-21 | Android app: paste from the keyboard (text and images) through a native wrapper | bigmike/lab/MIC-972.md |
 | MIC-971 | bigMike | done | 2026-12-21 | Icons on every action of the three-dot menus | bigmike/lab/MIC-971.md |
