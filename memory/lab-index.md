@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-966 | bigMike | todo | 2026-12-21 | Android app and phone layout like the Claude app: bottom bar, round top buttons with three-dot menu,… | bigmike/lab/MIC-966.md |
 | MIC-965 | bigMike | in_progress | 2026-12-21 | One central Settings page for Hub, Chat and Lab (web and app) | bigmike/lab/MIC-965.md |
-| MIC-964 | bigMike | todo | 2026-12-21 | Android app: the back gesture must navigate inside bigMike, never exit it | bigmike/lab/MIC-964.md |
+| MIC-964 | bigMike | done | 2026-12-21 | Android app: the back gesture must navigate inside bigMike, never exit it | bigmike/lab/MIC-964.md |
 | MIC-963 | bigMike | done | 2026-12-21 | Switch small apps (cucina, learning-german, live-camera, home-assistant) to shared @bigmike/ai-setti… | bigmike/lab/MIC-963.md |
 | MIC-962 | Health portal | done | 2026-12-21 | Switch Health portal AI settings and chat worker to shared @bigmike/ai-settings module | health/lab/MIC-962.md |
 | MIC-961 | second-brain-app | done | 2026-12-21 | Switch Second Brain app AI settings to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-961.md |
