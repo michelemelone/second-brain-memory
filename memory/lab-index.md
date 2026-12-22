@@ -4,10 +4,11 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-987 | bigMike | in_progress | 2026-12-22 | Suppress push notifications for the conversation currently open and focused (also when switching con… | bigmike/lab/MIC-987.md |
 | MIC-986 | bigMike | todo | 2026-12-22 | Planner v2 (6/6): morning brief and weekly review | bigmike/lab/MIC-986.md |
 | MIC-985 | bigMike | todo | 2026-12-22 | Planner v2 (5/6): Planner reads Finance, Mail, Health and the calendar | bigmike/lab/MIC-985.md |
 | MIC-984 | bigMike | todo | 2026-12-22 | Planner v2 (4/6): offers and shopping list together in a Food area | bigmike/lab/MIC-984.md |
-| MIC-983 | bigMike | todo | 2026-12-22 | Planner v2 (3/6): Today and To do cleaned up, tab bar that fits | bigmike/lab/MIC-983.md |
+| MIC-983 | bigMike | done | 2026-12-22 | Planner v2 (3/6): Today and To do cleaned up, tab bar that fits | bigmike/lab/MIC-983.md |
 | MIC-982 | bigMike | done | 2026-12-22 | Planner v2 (2/6): the day panel in the month shows what you have to do | bigmike/lab/MIC-982.md |
 | MIC-981 | bigMike | done | 2026-12-22 | Planner v2 (1/6): real commitments only, no empty cards, Accept and Dismiss close their loop | bigmike/lab/MIC-981.md |
 | MIC-980 | bigMike | todo | 2026-12-22 | Planner v2: an agenda of real commitments that gathers all our apps | bigmike/lab/MIC-980.md |
