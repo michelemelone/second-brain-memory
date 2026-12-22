@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-977 | bigMike | done | 2026-12-22 | Speed up the Lab task page loading time | bigmike/lab/MIC-977.md |
 | MIC-976 | bigMike | done | 2026-12-21 | Lab seats box: count runs and agents correctly and show full agent names and task keys | bigmike/lab/MIC-976.md |
-| MIC-975 | bigMike | in_review | 2026-12-22 | Android notifications: native push (FCM) when a Lab task is closed, sent by the assigned agent, with… | bigmike/lab/MIC-975.md |
+| MIC-975 | bigMike | in_progress | 2026-12-22 | Android notifications: native push (FCM) when a Lab task is closed, sent by the assigned agent, with… | bigmike/lab/MIC-975.md |
 | MIC-974 | bigMike | done | 2026-12-21 | Low-memory watch: Lisa explains why memory is low and what can be closed, with safe automatic reclai… | bigmike/lab/MIC-974.md |
 | MIC-973 | bigMike | done | 2026-12-21 | Lab task cards on the phone: the running-task indicator is gigantic | bigmike/lab/MIC-973.md |
 | MIC-972 | bigMike | done | 2026-12-21 | Android app: paste from the keyboard (text and images) through a native wrapper | bigmike/lab/MIC-972.md |
@@ -15,7 +15,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-969 | bigMike | done | 2026-12-21 | Chat composers: one-line placeholder and the first tap on Send must send (phone and Android app) | bigmike/lab/MIC-969.md |
 | MIC-968 | bigMike | done | 2026-12-21 | Improve the readability of the menu under the attachments (chat and Lab, phone and desktop) | bigmike/lab/MIC-968.md |
 | MIC-967 | bigMike | done | 2026-12-21 | Fix the line overlapping the requirement text in the screenshot | bigmike/lab/MIC-967.md |
-| MIC-966 | bigMike | in_progress | 2026-12-22 | Android app and phone layout like the Claude app: bottom bar, round top buttons with three-dot menu,… | bigmike/lab/MIC-966.md |
+| MIC-966 | bigMike | todo | 2026-12-22 | Android app and phone layout like the Claude app: bottom bar, round top buttons with three-dot menu,… | bigmike/lab/MIC-966.md |
 | MIC-965 | bigMike | done | 2026-12-21 | One central Settings page for Hub, Chat and Lab (web and app) | bigmike/lab/MIC-965.md |
 | MIC-964 | bigMike | done | 2026-12-21 | Android app: the back gesture must navigate inside bigMike, never exit it | bigmike/lab/MIC-964.md |
 | MIC-963 | bigMike | done | 2026-12-21 | Switch small apps (cucina, learning-german, live-camera, home-assistant) to shared @bigmike/ai-setti… | bigmike/lab/MIC-963.md |
@@ -27,7 +27,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-957 | bigMike | done | 2026-12-21 | Shared AI settings: audit every application, one shared module, bigMike and Gantry as reference | bigmike/lab/MIC-957.md |
 | MIC-956 | Gantry | done | 2026-12-21 | Gantry: fix the slow Settings > Default agents page and release a new version | gantry/lab/MIC-956.md |
 | MIC-955 | bigMike | done | 2026-12-21 | Agents screen: lighter table, no engine or model information | bigmike/lab/MIC-955.md |
-| MIC-954 | bigMike | done | 2026-12-22 | Models: one central ladder in Settings, remove per-agent engines and models | bigmike/lab/MIC-954.md |
+| MIC-954 | bigMike | in_progress | 2026-12-22 | Models: one central ladder in Settings, remove per-agent engines and models | bigmike/lab/MIC-954.md |
 | MIC-953 | bigMike | cancelled | 2026-12-22 | Android app 3/3: Galaxy Z Fold 7 layout, closed and open, clipboard images and attachments | bigmike/lab/MIC-953.md |
 | MIC-952 | bigMike | done | 2026-12-22 | Android app 2/3: login through Cloudflare Access in the shell and fingerprint lock | bigmike/lab/MIC-952.md |
 | MIC-951 | bigMike | done | 2026-12-21 | Android app 1/3: native shell that loads bigMike, signed APK and in-app self-update | bigmike/lab/MIC-951.md |
@@ -128,7 +128,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-854 | bigMike | done | 2026-12-06 | Hub: remove the day summary bar (date, to-dos, overdue, deadlines) | bigmike/lab/MIC-854.md |
 | MIC-853 | bigMike | done | 2026-12-06 | Dictation: Deepgram says no key since the key service install; add the Deepgram balance to the quota… | bigmike/lab/MIC-853.md |
 | MIC-852 | bigMike | done | 2026-12-08 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
-| MIC-851 | bigMike | done | 2026-12-06 | Planner: simpler layout, drop the left filters | bigmike/lab/MIC-851.md |
+| MIC-851 | bigMike | todo | 2026-12-22 | Planner: month view by default with one strip per activity (real vs planned), no workouts in Accept/… | bigmike/lab/MIC-851.md |
 | MIC-850 | bigMike | done | 2026-12-06 | Agents: compact and clean the context sent with each request | bigmike/lab/MIC-850.md |
 | MIC-849 | bigMike | done | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
 | MIC-848 | bigMike | done | 2026-12-05 | Lab: a finished task closes at once and the next one starts (remove the steps after the work) | bigmike/lab/MIC-848.md |
