@@ -15,7 +15,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-969 | bigMike | done | 2026-12-21 | Chat composers: one-line placeholder and the first tap on Send must send (phone and Android app) | bigmike/lab/MIC-969.md |
 | MIC-968 | bigMike | done | 2026-12-21 | Improve the readability of the menu under the attachments (chat and Lab, phone and desktop) | bigmike/lab/MIC-968.md |
 | MIC-967 | bigMike | done | 2026-12-21 | Fix the line overlapping the requirement text in the screenshot | bigmike/lab/MIC-967.md |
-| MIC-966 | bigMike | todo | 2026-12-22 | Android app and phone layout like the Claude app: bottom bar, round top buttons with three-dot menu,… | bigmike/lab/MIC-966.md |
+| MIC-966 | bigMike | in_progress | 2026-12-22 | Android app and phone layout like the Claude app: bottom bar, round top buttons with three-dot menu,… | bigmike/lab/MIC-966.md |
 | MIC-965 | bigMike | done | 2026-12-21 | One central Settings page for Hub, Chat and Lab (web and app) | bigmike/lab/MIC-965.md |
 | MIC-964 | bigMike | done | 2026-12-21 | Android app: the back gesture must navigate inside bigMike, never exit it | bigmike/lab/MIC-964.md |
 | MIC-963 | bigMike | done | 2026-12-21 | Switch small apps (cucina, learning-german, live-camera, home-assistant) to shared @bigmike/ai-setti… | bigmike/lab/MIC-963.md |
@@ -27,8 +27,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-957 | bigMike | done | 2026-12-21 | Shared AI settings: audit every application, one shared module, bigMike and Gantry as reference | bigmike/lab/MIC-957.md |
 | MIC-956 | Gantry | done | 2026-12-21 | Gantry: fix the slow Settings > Default agents page and release a new version | gantry/lab/MIC-956.md |
 | MIC-955 | bigMike | done | 2026-12-21 | Agents screen: lighter table, no engine or model information | bigmike/lab/MIC-955.md |
-| MIC-954 | bigMike | in_progress | 2026-12-22 | Models: one central ladder in Settings, remove per-agent engines and models | bigmike/lab/MIC-954.md |
-| MIC-953 | bigMike | cancelled | 2026-12-22 | Android app 3/3: Galaxy Z Fold 7 layout, closed and open, clipboard images and attachments | bigmike/lab/MIC-953.md |
+| MIC-954 | bigMike | cancelled | 2026-12-22 | Models: one central ladder in Settings, remove per-agent engines and models | bigmike/lab/MIC-954.md |
+| MIC-953 | bigMike | todo | 2026-12-22 | Android app 3/3: Galaxy Z Fold 7 layout, closed and open, clipboard images and attachments | bigmike/lab/MIC-953.md |
 | MIC-952 | bigMike | done | 2026-12-22 | Android app 2/3: login through Cloudflare Access in the shell and fingerprint lock | bigmike/lab/MIC-952.md |
 | MIC-951 | bigMike | done | 2026-12-21 | Android app 1/3: native shell that loads bigMike, signed APK and in-app self-update | bigmike/lab/MIC-951.md |
 | MIC-950 | beedme-Server | done | 2026-12-19 | Deploy hardened FlareSolverr container in media-docker-compose.yaml | beedme-server/lab/MIC-950.md |
