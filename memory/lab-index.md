@@ -15,7 +15,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-969 | bigMike | done | 2026-12-21 | Chat composers: one-line placeholder and the first tap on Send must send (phone and Android app) | bigmike/lab/MIC-969.md |
 | MIC-968 | bigMike | done | 2026-12-21 | Improve the readability of the menu under the attachments (chat and Lab, phone and desktop) | bigmike/lab/MIC-968.md |
 | MIC-967 | bigMike | done | 2026-12-21 | Fix the line overlapping the requirement text in the screenshot | bigmike/lab/MIC-967.md |
-| MIC-966 | bigMike | in_progress | 2026-12-22 | Android app and phone layout like the Claude app: bottom bar, round top buttons with three-dot menu,… | bigmike/lab/MIC-966.md |
+| MIC-966 | bigMike | todo | 2026-12-22 | Android app and phone layout like the Claude app: bottom bar, round top buttons with three-dot menu,… | bigmike/lab/MIC-966.md |
 | MIC-965 | bigMike | done | 2026-12-21 | One central Settings page for Hub, Chat and Lab (web and app) | bigmike/lab/MIC-965.md |
 | MIC-964 | bigMike | done | 2026-12-21 | Android app: the back gesture must navigate inside bigMike, never exit it | bigmike/lab/MIC-964.md |
 | MIC-963 | bigMike | done | 2026-12-21 | Switch small apps (cucina, learning-german, live-camera, home-assistant) to shared @bigmike/ai-setti… | bigmike/lab/MIC-963.md |
