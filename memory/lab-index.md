@@ -8,7 +8,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1014 | bigMike | todo | 2026-12-22 | Desktop Chat & Code side menu: same design as the phone drawer (shared components) | bigmike/lab/MIC-1014.md |
 | MIC-1013 | mail | todo | 2026-12-22 | bigMail mobile: three-dots menu opens only on a tap, never while scrolling | bigmike/lab/no-project/MIC-1013.md |
 | MIC-1012 | mail | todo | 2026-12-22 | bigMail mobile: message below the status bar, also from a Planner link, with a working back | bigmike/lab/no-project/MIC-1012.md |
-| MIC-1011 | mail | in_progress | 2026-12-22 | bigMail: links inside an email do nothing (open them, mailto too) | bigmike/lab/no-project/MIC-1011.md |
+| MIC-1011 | mail | todo | 2026-12-22 | bigMail: links inside an email do nothing (open them, mailto too) | bigmike/lab/no-project/MIC-1011.md |
 | MIC-1010 | bigMike | todo | 2026-12-22 | Planner: scroll jumps back to the top on its own | bigmike/lab/MIC-1010.md |
 | MIC-1009 | bigMike | todo | 2026-12-22 | Repository checks and audits: Lisa watches them, agents fix, owner only for deletions | bigmike/lab/MIC-1009.md |
 | MIC-1008 | bigMike | todo | 2026-12-22 | Settings: hide Lab run limits (fixed, not editable) | bigmike/lab/MIC-1008.md |
