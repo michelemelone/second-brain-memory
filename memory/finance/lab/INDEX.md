@@ -5,6 +5,8 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-979 | Finance app | todo | 2026-12-22 | Finance app: review of the whole app and a ranked plan of functional improvements (no code) | MIC-979.md |
+| MIC-978 | Finance app | in_progress | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | MIC-978.md |
 | MIC-960 | Finance app | done | 2026-12-21 | Switch Finance app AI settings and engine chain to shared @bigmike/ai-settings module | MIC-960.md |
 | MIC-942 | Finance app | done | 2026-12-18 | Use shared attachment picker module in Finance app (after MIC-938) | MIC-942.md |
 | MIC-931 | Finance app | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Finance app | MIC-931.md |
