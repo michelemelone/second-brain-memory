@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1001 | bigMike | todo | 2026-12-22 | Tab badges: Lab counts only Lab items, Hub counts unread chats, bell keeps the total | bigmike/lab/MIC-1001.md |
+| MIC-1001 | bigMike | in_progress | 2026-12-22 | Tab badges: Lab counts only Lab items, Hub counts unread chats, bell keeps the total | bigmike/lab/MIC-1001.md |
 | MIC-1000 | bigMike | done | 2026-12-22 | Warehouse readers must attach the split bigmike_revisions and bigmike_runs files | bigmike/lab/MIC-1000.md |
 | MIC-999 | bigMike | done | 2026-12-22 | Lab application audits and repository checks: say what matters, hide the green, let agents fix | bigmike/lab/MIC-999.md |
 | MIC-998 | bigMike | done | 2026-12-22 | Lab settings: remove Company name and Task flow (fixed worktree, hidden stuck-run rule) | bigmike/lab/MIC-998.md |
