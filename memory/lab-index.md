@@ -4,9 +4,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1016 | bigMike | todo | 2026-12-22 | Phone composer: remove the oversized gap above the nav bar and around the scroll buttons; fix the st… | bigmike/lab/MIC-1016.md |
 | MIC-1015 | bigMike | todo | 2026-12-22 | Notifications: show the writing agent's avatar (phone, and the watch if it mirrors it) | bigmike/lab/MIC-1015.md |
 | MIC-1014 | bigMike | todo | 2026-12-22 | Desktop Chat & Code side menu: same design as the phone drawer (shared components) | bigmike/lab/MIC-1014.md |
-| MIC-1013 | mail | todo | 2026-12-22 | bigMail mobile: three-dots menu opens only on a tap, never while scrolling | bigmike/lab/no-project/MIC-1013.md |
+| MIC-1013 | mail | done | 2026-12-22 | bigMail mobile: three-dots menu opens only on a tap, never while scrolling | bigmike/lab/no-project/MIC-1013.md |
 | MIC-1012 | mail | done | 2026-12-22 | bigMail mobile: message below the status bar, also from a Planner link, with a working back | bigmike/lab/no-project/MIC-1012.md |
 | MIC-1011 | mail | done | 2026-12-22 | bigMail: links inside an email do nothing (open them, mailto too) | bigmike/lab/no-project/MIC-1011.md |
 | MIC-1010 | bigMike | done | 2026-12-22 | Planner: scroll jumps back to the top on its own | bigmike/lab/MIC-1010.md |
