@@ -28,7 +28,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-956 | Gantry | done | 2026-12-21 | Gantry: fix the slow Settings > Default agents page and release a new version | gantry/lab/MIC-956.md |
 | MIC-955 | bigMike | done | 2026-12-21 | Agents screen: lighter table, no engine or model information | bigmike/lab/MIC-955.md |
 | MIC-954 | bigMike | done | 2026-12-22 | Models: one central ladder in Settings, remove per-agent engines and models | bigmike/lab/MIC-954.md |
-| MIC-953 | bigMike | todo | 2026-12-22 | Android app 3/3: Galaxy Z Fold 7 layout, closed and open, clipboard images and attachments | bigmike/lab/MIC-953.md |
+| MIC-953 | bigMike | in_progress | 2026-12-22 | Android app 3/3: Galaxy Z Fold 7 layout, closed and open, clipboard images and attachments | bigmike/lab/MIC-953.md |
 | MIC-952 | bigMike | done | 2026-12-22 | Android app 2/3: login through Cloudflare Access in the shell and fingerprint lock | bigmike/lab/MIC-952.md |
 | MIC-951 | bigMike | done | 2026-12-21 | Android app 1/3: native shell that loads bigMike, signed APK and in-app self-update | bigmike/lab/MIC-951.md |
 | MIC-950 | beedme-Server | done | 2026-12-19 | Deploy hardened FlareSolverr container in media-docker-compose.yaml | beedme-server/lab/MIC-950.md |
@@ -315,7 +315,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-665 | bigMike | done | 2026-11-29 | Planner: separate full-screen page (Any.do style) with every to-do, deadline and agent proposal for… | bigmike/lab/MIC-665.md |
 | MIC-664 | mail | done | 2026-11-30 | bigMail: the engine and model are chosen only in Accounts & settings — no picker in the reply, compo… | bigmike/lab/no-project/MIC-664.md |
 | MIC-663 | mail | done | 2026-11-29 | bigMail counters must match Gmail: Inbox/Unread count conversations, Drafts only real drafts | bigmike/lab/no-project/MIC-663.md |
-| MIC-661 | bigMike | in_progress | 2026-12-22 | Roaming auditors: developer and tester agents that walk every application, check numbers and data, a… | bigmike/lab/MIC-661.md |
+| MIC-661 | bigMike | todo | 2026-12-22 | Roaming auditors: developer and tester agents that walk every application, check numbers and data, a… | bigmike/lab/MIC-661.md |
 | MIC-660 | bigMike | done | 2026-11-29 | App owners: every Lab agent is responsible for its applications and proactively reports what is wron… | bigmike/lab/MIC-660.md |
 | MIC-659 | bigMike | done | 2026-11-29 | Hub: mini dashboard above the agent list — to-dos, deadlines, calendar and what is missing, always i… | bigmike/lab/MIC-659.md |
 | MIC-658 | bigMike | done | 2026-11-29 | New Lab agent Krusty: leisure, events, flights and travel research, wired to the Hub | bigmike/lab/MIC-658.md |
