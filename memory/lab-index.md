@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-979 | Finance app | todo | 2026-12-22 | Finance app: review of the whole app and a ranked plan of functional improvements (no code) | finance/lab/MIC-979.md |
-| MIC-978 | Finance app | in_progress | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | finance/lab/MIC-978.md |
+| MIC-978 | Finance app | done | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | finance/lab/MIC-978.md |
 | MIC-977 | bigMike | done | 2026-12-22 | Speed up the Lab task page loading time | bigmike/lab/MIC-977.md |
 | MIC-976 | bigMike | done | 2026-12-21 | Lab seats box: count runs and agents correctly and show full agent names and task keys | bigmike/lab/MIC-976.md |
 | MIC-975 | bigMike | done | 2026-12-22 | Android notifications: native push (FCM) when a Lab task is closed, sent by the assigned agent, with… | bigmike/lab/MIC-975.md |
@@ -130,7 +130,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-854 | bigMike | done | 2026-12-06 | Hub: remove the day summary bar (date, to-dos, overdue, deadlines) | bigmike/lab/MIC-854.md |
 | MIC-853 | bigMike | done | 2026-12-06 | Dictation: Deepgram says no key since the key service install; add the Deepgram balance to the quota… | bigmike/lab/MIC-853.md |
 | MIC-852 | bigMike | done | 2026-12-08 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
-| MIC-851 | bigMike | todo | 2026-12-22 | Planner: month view by default with one strip per activity (real vs planned), no workouts in Accept/… | bigmike/lab/MIC-851.md |
+| MIC-851 | bigMike | in_progress | 2026-12-22 | Planner: month view by default with one strip per activity (real vs planned), no workouts in Accept/… | bigmike/lab/MIC-851.md |
 | MIC-850 | bigMike | done | 2026-12-06 | Agents: compact and clean the context sent with each request | bigmike/lab/MIC-850.md |
 | MIC-849 | bigMike | done | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
 | MIC-848 | bigMike | done | 2026-12-05 | Lab: a finished task closes at once and the next one starts (remove the steps after the work) | bigmike/lab/MIC-848.md |
