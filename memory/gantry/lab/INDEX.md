@@ -5,7 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-994 | Gantry | in_progress | 2026-12-22 | Gantry Memory: two tabs (Gantry Memory + Second Brain), always local, drag and drop file tree | MIC-994.md |
+| MIC-994 | Gantry | done | 2026-12-22 | Gantry Memory: two tabs (Gantry Memory + Second Brain), always local, drag and drop file tree | MIC-994.md |
 | MIC-993 | Gantry | done | 2026-12-22 | Gantry: slash commands (/ menu, /clear, /compact, /help, /status, /copy, /export) | MIC-993.md |
 | MIC-992 | Gantry | done | 2026-12-22 | Gantry: simple anchored model picker and fallback chain list in Default agents | MIC-992.md |
 | MIC-991 | Gantry | done | 2026-12-22 | Gantry: one central AI engine, model and fallbacks in Default agents; remove every other selector an… | MIC-991.md |
