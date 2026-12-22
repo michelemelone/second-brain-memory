@@ -5,3 +5,12 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-950 | beedme-Server | done | 2026-12-19 | Deploy hardened FlareSolverr container in media-docker-compose.yaml | MIC-950.md |
+| MIC-897 | beedme-Server | done | 2026-12-13 | Security (MIC-891): restrict localserver Docker postgres_database (5432) and admin UIs to 127.0.0.1 | MIC-897.md |
+| MIC-896 | beedme-Server | done | 2026-12-13 | Security (MIC-891): bind opencode-web.service port 4096 to 127.0.0.1 and/or require auth | MIC-896.md |
+| MIC-891 | beedme-Server | done | 2026-12-13 | Security: investigate 2 outbound HTTPS findings and 48 exposed listening ports | MIC-891.md |
+| MIC-890 | beedme-Server | done | 2026-12-13 | Media Center: delete watched movies (Back to the Future, Free Guy) to free ~8.1 GB | MIC-890.md |
+| MIC-805 | beedme-Server | done | 2026-12-03 | Clean up safe-to-delete caches and stale files in /home/beedme | MIC-805.md |
+| MIC-504 | beedme-Server | done | 2026-11-26 | Update the Homepage (home.beedme.online) with all the apps | MIC-504.md |
+| MIC-372 | beedme-Server | done | 2026-11-20 | Services: a crash loop can never run silently for hours — systemd limits plus a visible alert | MIC-372.md |
+| MIC-326 | beedme-Server | done | 2026-11-19 | Server: delete Paperclip (the old external app) completely, never the bigMike Lab | MIC-326.md |
