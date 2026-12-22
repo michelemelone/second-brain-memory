@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-988 | Gantry | todo | 2026-12-22 | Gantry chat composer: auto-convert pasted multi-line text into attachment chips (own copy of bigMike… | gantry/lab/MIC-988.md |
 | MIC-987 | bigMike | done | 2026-12-22 | Suppress push notifications for the conversation currently open and focused (also when switching con… | bigmike/lab/MIC-987.md |
 | MIC-986 | bigMike | done | 2026-12-22 | Planner v2 (6/6): morning brief and weekly review | bigmike/lab/MIC-986.md |
 | MIC-985 | bigMike | done | 2026-12-22 | Planner v2 (5/6): Planner reads Finance, Mail, Health and the calendar | bigmike/lab/MIC-985.md |
