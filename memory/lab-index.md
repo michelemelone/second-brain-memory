@@ -15,7 +15,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-969 | bigMike | done | 2026-12-21 | Chat composers: one-line placeholder and the first tap on Send must send (phone and Android app) | bigmike/lab/MIC-969.md |
 | MIC-968 | bigMike | done | 2026-12-21 | Improve the readability of the menu under the attachments (chat and Lab, phone and desktop) | bigmike/lab/MIC-968.md |
 | MIC-967 | bigMike | done | 2026-12-21 | Fix the line overlapping the requirement text in the screenshot | bigmike/lab/MIC-967.md |
-| MIC-966 | bigMike | todo | 2026-12-22 | Android app and phone layout like the Claude app: bottom bar, round top buttons with three-dot menu,… | bigmike/lab/MIC-966.md |
+| MIC-966 | bigMike | in_progress | 2026-12-22 | Android app and phone layout like the Claude app: bottom bar, round top buttons with three-dot menu,… | bigmike/lab/MIC-966.md |
 | MIC-965 | bigMike | done | 2026-12-21 | One central Settings page for Hub, Chat and Lab (web and app) | bigmike/lab/MIC-965.md |
 | MIC-964 | bigMike | done | 2026-12-21 | Android app: the back gesture must navigate inside bigMike, never exit it | bigmike/lab/MIC-964.md |
 | MIC-963 | bigMike | done | 2026-12-21 | Switch small apps (cucina, learning-german, live-camera, home-assistant) to shared @bigmike/ai-setti… | bigmike/lab/MIC-963.md |
@@ -315,7 +315,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-665 | bigMike | done | 2026-11-29 | Planner: separate full-screen page (Any.do style) with every to-do, deadline and agent proposal for… | bigmike/lab/MIC-665.md |
 | MIC-664 | mail | done | 2026-11-30 | bigMail: the engine and model are chosen only in Accounts & settings — no picker in the reply, compo… | bigmike/lab/no-project/MIC-664.md |
 | MIC-663 | mail | done | 2026-11-29 | bigMail counters must match Gmail: Inbox/Unread count conversations, Drafts only real drafts | bigmike/lab/no-project/MIC-663.md |
-| MIC-661 | bigMike | in_progress | 2026-12-22 | Roaming auditors: developer and tester agents that walk every application, check numbers and data, a… | bigmike/lab/MIC-661.md |
+| MIC-661 | bigMike | done | 2026-12-22 | Roaming auditors: developer and tester agents that walk every application, check numbers and data, a… | bigmike/lab/MIC-661.md |
 | MIC-660 | bigMike | done | 2026-11-29 | App owners: every Lab agent is responsible for its applications and proactively reports what is wron… | bigmike/lab/MIC-660.md |
 | MIC-659 | bigMike | done | 2026-11-29 | Hub: mini dashboard above the agent list — to-dos, deadlines, calendar and what is missing, always i… | bigmike/lab/MIC-659.md |
 | MIC-658 | bigMike | done | 2026-11-29 | New Lab agent Krusty: leisure, events, flights and travel research, wired to the Hub | bigmike/lab/MIC-658.md |
