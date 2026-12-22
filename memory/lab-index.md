@@ -10,7 +10,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1012 | mail | todo | 2026-12-22 | bigMail mobile: message below the status bar, also from a Planner link, with a working back | bigmike/lab/no-project/MIC-1012.md |
 | MIC-1011 | mail | in_progress | 2026-12-22 | bigMail: links inside an email do nothing (open them, mailto too) | bigmike/lab/no-project/MIC-1011.md |
 | MIC-1010 | bigMike | in_progress | 2026-12-22 | Planner: scroll jumps back to the top on its own | bigmike/lab/MIC-1010.md |
-| MIC-1009 | bigMike | in_progress | 2026-12-22 | Repository checks and audits: Lisa watches them, agents fix, owner only for deletions | bigmike/lab/MIC-1009.md |
+| MIC-1009 | bigMike | todo | 2026-12-22 | Repository checks and audits: Lisa watches them, agents fix, owner only for deletions | bigmike/lab/MIC-1009.md |
 | MIC-1008 | bigMike | todo | 2026-12-22 | Settings: hide Lab run limits (fixed, not editable) | bigmike/lab/MIC-1008.md |
 | MIC-1007 | bigMike | todo | 2026-12-22 | Navigation: rename Chat to Chat & Code, Lab badge = number of active tasks only | bigmike/lab/MIC-1007.md |
 | MIC-1006 | bigMike | todo | 2026-12-22 | Planner: Sources panel opaque and readable, tidy header on phone and Fold | bigmike/lab/MIC-1006.md |
