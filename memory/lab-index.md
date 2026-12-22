@@ -15,7 +15,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1007 | bigMike | todo | 2026-12-22 | Navigation: rename Chat to Chat & Code, Lab badge = number of active tasks only | bigmike/lab/MIC-1007.md |
 | MIC-1006 | bigMike | todo | 2026-12-22 | Planner: Sources panel opaque and readable, tidy header on phone and Fold | bigmike/lab/MIC-1006.md |
 | MIC-1005 | mail | done | 2026-12-22 | bigMail mobile and Fold layout: Senders toolbar overlap, sender rows, sidebar, then every screen on… | bigmike/lab/no-project/MIC-1005.md |
-| MIC-1004 | bigMike | todo | 2026-12-22 | Move the Planner Learned tab into Settings (Suggestions: what bigMike learned) | bigmike/lab/MIC-1004.md |
+| MIC-1004 | bigMike | done | 2026-12-22 | Move the Planner Learned tab into Settings (Suggestions: what bigMike learned) | bigmike/lab/MIC-1004.md |
 | MIC-1003 | bigMike | done | 2026-12-22 | No model/agent selector in any application chat: every chat takes engine and fallbacks from its appl… | bigmike/lab/MIC-1003.md |
 | MIC-1002 | bigMike | done | 2026-12-22 | Composer: remove the "..." menu (Compact/Clear) next to the mic, commands only | bigmike/lab/MIC-1002.md |
 | MIC-1001 | bigMike | done | 2026-12-22 | Tab badges: Lab counts only Lab items, Hub counts unread chats, bell keeps the total | bigmike/lab/MIC-1001.md |
