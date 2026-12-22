@@ -26,7 +26,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-957 | bigMike | done | 2026-12-21 | Shared AI settings: audit every application, one shared module, bigMike and Gantry as reference | bigmike/lab/MIC-957.md |
 | MIC-956 | Gantry | done | 2026-12-21 | Gantry: fix the slow Settings > Default agents page and release a new version | gantry/lab/MIC-956.md |
 | MIC-955 | bigMike | done | 2026-12-21 | Agents screen: lighter table, no engine or model information | bigmike/lab/MIC-955.md |
-| MIC-954 | bigMike | todo | 2026-12-22 | Models: one central ladder in Settings, remove per-agent engines and models | bigmike/lab/MIC-954.md |
+| MIC-954 | bigMike | done | 2026-12-22 | Models: one central ladder in Settings, remove per-agent engines and models | bigmike/lab/MIC-954.md |
 | MIC-953 | bigMike | todo | 2026-12-22 | Android app 3/3: Galaxy Z Fold 7 layout, closed and open, clipboard images and attachments | bigmike/lab/MIC-953.md |
 | MIC-952 | bigMike | done | 2026-12-22 | Android app 2/3: login through Cloudflare Access in the shell and fingerprint lock | bigmike/lab/MIC-952.md |
 | MIC-951 | bigMike | done | 2026-12-21 | Android app 1/3: native shell that loads bigMike, signed APK and in-app self-update | bigmike/lab/MIC-951.md |
