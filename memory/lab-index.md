@@ -10,13 +10,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1012 | mail | done | 2026-12-22 | bigMail mobile: message below the status bar, also from a Planner link, with a working back | bigmike/lab/no-project/MIC-1012.md |
 | MIC-1011 | mail | done | 2026-12-22 | bigMail: links inside an email do nothing (open them, mailto too) | bigmike/lab/no-project/MIC-1011.md |
 | MIC-1010 | bigMike | done | 2026-12-22 | Planner: scroll jumps back to the top on its own | bigmike/lab/MIC-1010.md |
-| MIC-1009 | bigMike | in_progress | 2026-12-22 | Repository checks and audits: Lisa watches them, agents fix, owner only for deletions | bigmike/lab/MIC-1009.md |
+| MIC-1009 | bigMike | done | 2026-12-22 | Repository checks and audits: Lisa watches them, agents fix, owner only for deletions | bigmike/lab/MIC-1009.md |
 | MIC-1008 | bigMike | todo | 2026-12-22 | Settings: hide Lab run limits (fixed, not editable) | bigmike/lab/MIC-1008.md |
 | MIC-1007 | bigMike | todo | 2026-12-22 | Navigation: rename Chat to Chat & Code, Lab badge = number of active tasks only | bigmike/lab/MIC-1007.md |
 | MIC-1006 | bigMike | todo | 2026-12-22 | Planner: Sources panel opaque and readable, tidy header on phone and Fold | bigmike/lab/MIC-1006.md |
 | MIC-1005 | mail | done | 2026-12-22 | bigMail mobile and Fold layout: Senders toolbar overlap, sender rows, sidebar, then every screen on… | bigmike/lab/no-project/MIC-1005.md |
 | MIC-1004 | bigMike | todo | 2026-12-22 | Move the Planner Learned tab into Settings (Suggestions: what bigMike learned) | bigmike/lab/MIC-1004.md |
-| MIC-1003 | bigMike | todo | 2026-12-22 | No model/agent selector in any application chat: every chat takes engine and fallbacks from its appl… | bigmike/lab/MIC-1003.md |
+| MIC-1003 | bigMike | in_progress | 2026-12-22 | No model/agent selector in any application chat: every chat takes engine and fallbacks from its appl… | bigmike/lab/MIC-1003.md |
 | MIC-1002 | bigMike | done | 2026-12-22 | Composer: remove the "..." menu (Compact/Clear) next to the mic, commands only | bigmike/lab/MIC-1002.md |
 | MIC-1001 | bigMike | done | 2026-12-22 | Tab badges: Lab counts only Lab items, Hub counts unread chats, bell keeps the total | bigmike/lab/MIC-1001.md |
 | MIC-1000 | bigMike | done | 2026-12-22 | Warehouse readers must attach the split bigmike_revisions and bigmike_runs files | bigmike/lab/MIC-1000.md |
