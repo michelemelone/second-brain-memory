@@ -5,3 +5,18 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-979 | Finance app | done | 2026-12-22 | Finance app: review of the whole app and a ranked plan of functional improvements (no code) | MIC-979.md |
+| MIC-978 | Finance app | done | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | MIC-978.md |
+| MIC-960 | Finance app | done | 2026-12-21 | Switch Finance app AI settings and engine chain to shared @bigmike/ai-settings module | MIC-960.md |
+| MIC-942 | Finance app | done | 2026-12-18 | Use shared attachment picker module in Finance app (after MIC-938) | MIC-942.md |
+| MIC-931 | Finance app | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Finance app | MIC-931.md |
+| MIC-791 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | MIC-791.md |
+| MIC-783 | Finance app | done | 2026-12-02 | Finance: Mr. Burns → Artie Ziff | MIC-783.md |
+| MIC-735 | Finance app | done | 2026-12-01 | Finance app: replace every dropdown with a modern searchable picker | MIC-735.md |
+| MIC-734 | Finance app | done | 2026-12-01 | Finance app: add 'Last month' to the default date filters | MIC-734.md |
+| MIC-732 | Finance app | done | 2026-12-01 | Finance import: generic cleaning and alignment of every movement with existing data | MIC-732.md |
+| MIC-546 | Finance app | done | 2026-11-27 | Finance: schema transazioni multivaluta (CHF, EUR, USD) e ricalcolo tassi storici nel database | MIC-546.md |
+| MIC-535 | Finance app | done | 2026-11-27 | Finance: responsive layout for foldable/mobile, touch & pointer column resizing, resizable AI drawer… | MIC-535.md |
+| MIC-519 | Finance app | done | 2026-11-27 | Finance: sidebar ridimensionabile con drag handle, collapse in alto e tasto Auto-fit columns | MIC-519.md |
+| MIC-518 | Finance app | done | 2026-11-27 | Finance: pannello laterale destro con istanza embedded di bigMike per Personal Finance | MIC-518.md |
+| MIC-517 | Finance app | done | 2026-11-27 | Finance: export CSV tabella dettagli categorie nel formato personalizzato | MIC-517.md |
