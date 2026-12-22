@@ -5,6 +5,9 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-993 | Gantry | todo | 2026-12-22 | Gantry: slash commands (/ menu, /clear, /compact, /help, /status, /copy, /export) | MIC-993.md |
+| MIC-992 | Gantry | todo | 2026-12-22 | Gantry: simple anchored model picker and fallback chain list in Default agents | MIC-992.md |
+| MIC-991 | Gantry | in_progress | 2026-12-22 | Gantry: one central AI engine, model and fallbacks in Default agents; remove every other selector an… | MIC-991.md |
 | MIC-988 | Gantry | done | 2026-12-22 | Gantry chat composer: auto-convert pasted multi-line text into attachment chips (own copy of bigMike… | MIC-988.md |
 | MIC-956 | Gantry | done | 2026-12-21 | Gantry: fix the slow Settings > Default agents page and release a new version | MIC-956.md |
 | MIC-936 | Gantry | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Gantry | MIC-936.md |
