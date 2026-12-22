@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-1000 | bigMike | done | 2026-12-22 | Warehouse readers must attach the split bigmike_revisions and bigmike_runs files | bigmike/lab/MIC-1000.md |
 | MIC-999 | bigMike | todo | 2026-12-22 | Lab application audits and repository checks: say what matters, hide the green, let agents fix | bigmike/lab/MIC-999.md |
-| MIC-998 | bigMike | todo | 2026-12-22 | Lab settings: remove Company name and Task flow (fixed worktree, hidden stuck-run rule) | bigmike/lab/MIC-998.md |
+| MIC-998 | bigMike | done | 2026-12-22 | Lab settings: remove Company name and Task flow (fixed worktree, hidden stuck-run rule) | bigmike/lab/MIC-998.md |
 | MIC-997 | bigMike | done | 2026-12-22 | Navigation: left icon rail on desktop, bottom tab bar on phone (Planner, Hub, Chat, Lab), slim top b… | bigmike/lab/MIC-997.md |
 | MIC-996 | bigMike | done | 2026-12-22 | Hub: remove the Michele profile block from the agents list | bigmike/lab/MIC-996.md |
 | MIC-995 | second-brain-app | done | 2026-12-22 | Memory app health check: UI, 25 MiB databases, Cucina 0 rows, uncommitted vault files | bigmike/lab/no-project/MIC-995.md |
