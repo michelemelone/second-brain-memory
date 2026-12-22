@@ -9,7 +9,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-984 | bigMike | todo | 2026-12-22 | Planner v2 (4/6): offers and shopping list together in a Food area | bigmike/lab/MIC-984.md |
 | MIC-983 | bigMike | todo | 2026-12-22 | Planner v2 (3/6): Today and To do cleaned up, tab bar that fits | bigmike/lab/MIC-983.md |
 | MIC-982 | bigMike | todo | 2026-12-22 | Planner v2 (2/6): the day panel in the month shows what you have to do | bigmike/lab/MIC-982.md |
-| MIC-981 | bigMike | todo | 2026-12-22 | Planner v2 (1/6): real commitments only, no empty cards, Accept and Dismiss close their loop | bigmike/lab/MIC-981.md |
+| MIC-981 | bigMike | done | 2026-12-22 | Planner v2 (1/6): real commitments only, no empty cards, Accept and Dismiss close their loop | bigmike/lab/MIC-981.md |
 | MIC-980 | bigMike | todo | 2026-12-22 | Planner v2: an agenda of real commitments that gathers all our apps | bigmike/lab/MIC-980.md |
 | MIC-979 | Finance app | done | 2026-12-22 | Finance app: review of the whole app and a ranked plan of functional improvements (no code) | finance/lab/MIC-979.md |
 | MIC-978 | Finance app | done | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | finance/lab/MIC-978.md |
