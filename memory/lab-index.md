@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1017 | bigMike | in_progress | 2026-12-22 | Phone: Send, Stop and Record buttons must work on the first tap with the keyboard open | bigmike/lab/MIC-1017.md |
+| MIC-1017 | bigMike | todo | 2026-12-22 | Phone: Send, Stop and Record buttons must work on the first tap with the keyboard open | bigmike/lab/MIC-1017.md |
 | MIC-1016 | bigMike | todo | 2026-12-22 | Phone composer: remove the oversized gap above the nav bar and around the scroll buttons; fix the st… | bigmike/lab/MIC-1016.md |
 | MIC-1015 | bigMike | cancelled | 2026-12-22 | Notifications: show the writing agent's avatar (phone, and the watch if it mirrors it) | bigmike/lab/MIC-1015.md |
 | MIC-1014 | bigMike | todo | 2026-12-22 | Desktop Chat & Code side menu: same design as the phone drawer (shared components) | bigmike/lab/MIC-1014.md |
