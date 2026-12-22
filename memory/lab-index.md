@@ -11,7 +11,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-996 | bigMike | done | 2026-12-22 | Hub: remove the Michele profile block from the agents list | bigmike/lab/MIC-996.md |
 | MIC-995 | second-brain-app | todo | 2026-12-22 | Memory app health check: UI, 25 MiB databases, Cucina 0 rows, uncommitted vault files | bigmike/lab/no-project/MIC-995.md |
 | MIC-994 | Gantry | todo | 2026-12-22 | Gantry Memory: two tabs (Gantry Memory + Second Brain), always local, drag and drop file tree | gantry/lab/MIC-994.md |
-| MIC-993 | Gantry | in_progress | 2026-12-22 | Gantry: slash commands (/ menu, /clear, /compact, /help, /status, /copy, /export) | gantry/lab/MIC-993.md |
+| MIC-993 | Gantry | done | 2026-12-22 | Gantry: slash commands (/ menu, /clear, /compact, /help, /status, /copy, /export) | gantry/lab/MIC-993.md |
 | MIC-992 | Gantry | done | 2026-12-22 | Gantry: simple anchored model picker and fallback chain list in Default agents | gantry/lab/MIC-992.md |
 | MIC-991 | Gantry | done | 2026-12-22 | Gantry: one central AI engine, model and fallbacks in Default agents; remove every other selector an… | gantry/lab/MIC-991.md |
 | MIC-990 | bigMike | done | 2026-12-22 | Slash commands in bigMike: / menu, /help, /model, /status, /copy, /export (plus existing /clear, /co… | bigmike/lab/MIC-990.md |
