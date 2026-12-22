@@ -9,7 +9,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-993 | Gantry | todo | 2026-12-22 | Gantry: slash commands (/ menu, /clear, /compact, /help, /status, /copy, /export) | gantry/lab/MIC-993.md |
 | MIC-992 | Gantry | todo | 2026-12-22 | Gantry: simple anchored model picker and fallback chain list in Default agents | gantry/lab/MIC-992.md |
 | MIC-991 | Gantry | done | 2026-12-22 | Gantry: one central AI engine, model and fallbacks in Default agents; remove every other selector an… | gantry/lab/MIC-991.md |
-| MIC-990 | bigMike | in_progress | 2026-12-22 | Slash commands in bigMike: / menu, /help, /model, /status, /copy, /export (plus existing /clear, /co… | bigmike/lab/MIC-990.md |
+| MIC-990 | bigMike | todo | 2026-12-22 | Slash commands in bigMike: / menu, /help, /model, /status, /copy, /export (plus existing /clear, /co… | bigmike/lab/MIC-990.md |
 | MIC-989 | bigMike | done | 2026-12-22 | Model picker (chat mode): simple anchored popover, one engine, no fallbacks/usage/Compact/Clear/favo… | bigmike/lab/MIC-989.md |
 | MIC-988 | Gantry | done | 2026-12-22 | Gantry chat composer: auto-convert pasted multi-line text into attachment chips (own copy of bigMike… | gantry/lab/MIC-988.md |
 | MIC-987 | bigMike | done | 2026-12-22 | Suppress push notifications for the conversation currently open and focused (also when switching con… | bigmike/lab/MIC-987.md |
