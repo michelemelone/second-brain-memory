@@ -4,6 +4,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-986 | bigMike | todo | 2026-12-22 | Planner v2 (6/6): morning brief and weekly review | bigmike/lab/MIC-986.md |
+| MIC-985 | bigMike | todo | 2026-12-22 | Planner v2 (5/6): Planner reads Finance, Mail, Health and the calendar | bigmike/lab/MIC-985.md |
+| MIC-984 | bigMike | todo | 2026-12-22 | Planner v2 (4/6): offers and shopping list together in a Food area | bigmike/lab/MIC-984.md |
+| MIC-983 | bigMike | todo | 2026-12-22 | Planner v2 (3/6): Today and To do cleaned up, tab bar that fits | bigmike/lab/MIC-983.md |
+| MIC-982 | bigMike | todo | 2026-12-22 | Planner v2 (2/6): the day panel in the month shows what you have to do | bigmike/lab/MIC-982.md |
+| MIC-981 | bigMike | todo | 2026-12-22 | Planner v2 (1/6): real commitments only, no empty cards, Accept and Dismiss close their loop | bigmike/lab/MIC-981.md |
+| MIC-980 | bigMike | todo | 2026-12-22 | Planner v2: an agenda of real commitments that gathers all our apps | bigmike/lab/MIC-980.md |
 | MIC-979 | Finance app | done | 2026-12-22 | Finance app: review of the whole app and a ranked plan of functional improvements (no code) | finance/lab/MIC-979.md |
 | MIC-978 | Finance app | done | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | finance/lab/MIC-978.md |
 | MIC-977 | bigMike | done | 2026-12-22 | Speed up the Lab task page loading time | bigmike/lab/MIC-977.md |
@@ -130,7 +137,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-854 | bigMike | done | 2026-12-06 | Hub: remove the day summary bar (date, to-dos, overdue, deadlines) | bigmike/lab/MIC-854.md |
 | MIC-853 | bigMike | done | 2026-12-06 | Dictation: Deepgram says no key since the key service install; add the Deepgram balance to the quota… | bigmike/lab/MIC-853.md |
 | MIC-852 | bigMike | done | 2026-12-08 | Chat and Hub: the answer is written live and reattaches by itself, with no page reload | bigmike/lab/MIC-852.md |
-| MIC-851 | bigMike | done | 2026-12-22 | Planner: month view by default with one strip per activity (real vs planned), no workouts in Accept/… | bigmike/lab/MIC-851.md |
+| MIC-851 | bigMike | todo | 2026-12-22 | Planner: month view by default with one strip per activity (real vs planned), no workouts in Accept/… | bigmike/lab/MIC-851.md |
 | MIC-850 | bigMike | done | 2026-12-06 | Agents: compact and clean the context sent with each request | bigmike/lab/MIC-850.md |
 | MIC-849 | bigMike | done | 2026-12-06 | Hub: every agent chat gets the same controls as bigMike's chat | bigmike/lab/MIC-849.md |
 | MIC-848 | bigMike | done | 2026-12-05 | Lab: a finished task closes at once and the next one starts (remove the steps after the work) | bigmike/lab/MIC-848.md |
