@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-979 | Finance app | in_progress | 2026-12-22 | Finance app: review of the whole app and a ranked plan of functional improvements (no code) | finance/lab/MIC-979.md |
+| MIC-979 | Finance app | done | 2026-12-22 | Finance app: review of the whole app and a ranked plan of functional improvements (no code) | finance/lab/MIC-979.md |
 | MIC-978 | Finance app | done | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | finance/lab/MIC-978.md |
 | MIC-977 | bigMike | done | 2026-12-22 | Speed up the Lab task page loading time | bigmike/lab/MIC-977.md |
 | MIC-976 | bigMike | done | 2026-12-21 | Lab seats box: count runs and agents correctly and show full agent names and task keys | bigmike/lab/MIC-976.md |
