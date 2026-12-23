@@ -72,7 +72,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-961 | second-brain-app | done | 2026-12-21 | Switch Second Brain app AI settings to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-961.md |
 | MIC-960 | Finance app | done | 2026-12-21 | Switch Finance app AI settings and engine chain to shared @bigmike/ai-settings module | finance/lab/MIC-960.md |
 | MIC-959 | mail | done | 2026-12-21 | Switch Mail AI settings and engine chain to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-959.md |
-| MIC-958 | bigMike | in_progress | 2026-12-23 | Pending popover: a Restart now button for each waiting service, reusable in every application | bigmike/lab/MIC-958.md |
+| MIC-958 | bigMike | todo | 2026-12-23 | Pending popover: a Restart now button for each waiting service, reusable in every application | bigmike/lab/MIC-958.md |
 | MIC-957 | bigMike | done | 2026-12-21 | Shared AI settings: audit every application, one shared module, bigMike and Gantry as reference | bigmike/lab/MIC-957.md |
 | MIC-956 | Gantry | done | 2026-12-21 | Gantry: fix the slow Settings > Default agents page and release a new version | gantry/lab/MIC-956.md |
 | MIC-955 | bigMike | done | 2026-12-21 | Agents screen: lighter table, no engine or model information | bigmike/lab/MIC-955.md |
