@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1029 | bigMike | in_progress | 2026-12-23 | A message sent once is processed twice: prove where it comes from, make every send idempotent, catch… | bigmike/lab/MIC-1029.md |
+| MIC-1029 | bigMike | done | 2026-12-23 | A message sent once is processed twice: prove where it comes from, make every send idempotent, catch… | bigmike/lab/MIC-1029.md |
 | MIC-1028 | bigMike | done | 2026-12-23 | bigMike: An agent runs with an older rules version [defect bigmike:bigmike-rules-version] | bigmike/lab/MIC-1028.md |
 | MIC-1027 | bigMike | done | 2026-12-23 | bigMike: Many Lab runs are failing [defect bigmike:bigmike-failed-runs] | bigmike/lab/MIC-1027.md |
 | MIC-1026 | bigMike | done | 2026-12-23 | Update banner: no empty strip under it, the top inset is applied once | bigmike/lab/MIC-1026.md |
