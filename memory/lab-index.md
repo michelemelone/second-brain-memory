@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1030 | bigMike | todo | 2026-12-23 | Android app became very slow: measure on a phone-sized view, stop reload storms and heavy polling | bigmike/lab/MIC-1030.md |
+| MIC-1030 | bigMike | done | 2026-12-23 | Android app became very slow: measure on a phone-sized view, stop reload storms and heavy polling | bigmike/lab/MIC-1030.md |
 | MIC-1029 | bigMike | done | 2026-12-23 | A message sent once is processed twice: prove where it comes from, make every send idempotent, catch… | bigmike/lab/MIC-1029.md |
 | MIC-1028 | bigMike | done | 2026-12-23 | bigMike: An agent runs with an older rules version [defect bigmike:bigmike-rules-version] | bigmike/lab/MIC-1028.md |
 | MIC-1027 | bigMike | done | 2026-12-23 | bigMike: Many Lab runs are failing [defect bigmike:bigmike-failed-runs] | bigmike/lab/MIC-1027.md |
