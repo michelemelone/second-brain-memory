@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-1026 | bigMike | done | 2026-12-23 | Update banner: no empty strip under it, the top inset is applied once | bigmike/lab/MIC-1026.md |
-| MIC-1025 | bigMike | todo | 2026-12-23 | Proposals judged by importance, not by sender rules: rewrite the learner, no page to manage | bigmike/lab/MIC-1025.md |
+| MIC-1025 | bigMike | done | 2026-12-23 | Proposals judged by importance, not by sender rules: rewrite the learner, no page to manage | bigmike/lab/MIC-1025.md |
 | MIC-1024 | bigMike | todo | 2026-12-23 | Duties 6/6: Settings holds only settings, one Lab section | bigmike/lab/MIC-1024.md |
 | MIC-1023 | bigMike | done | 2026-12-23 | Duties 5/6: quiet Hub chats, one message per band, delivery notices as a setting | bigmike/lab/MIC-1023.md |
 | MIC-1022 | bigMike | done | 2026-12-23 | Duties 4/6: built-in jobs shown as duties, audits and repository checks leave Settings | bigmike/lab/MIC-1022.md |
