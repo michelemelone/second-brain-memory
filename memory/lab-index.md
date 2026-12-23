@@ -6,13 +6,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-1026 | bigMike | done | 2026-12-23 | Update banner: no empty strip under it, the top inset is applied once | bigmike/lab/MIC-1026.md |
 | MIC-1025 | bigMike | done | 2026-12-23 | Proposals judged by importance, not by sender rules: rewrite the learner, no page to manage | bigmike/lab/MIC-1025.md |
-| MIC-1024 | bigMike | todo | 2026-12-23 | Duties 6/6: Settings holds only settings, one Lab section | bigmike/lab/MIC-1024.md |
+| MIC-1024 | bigMike | in_progress | 2026-12-23 | Duties 6/6: Settings holds only settings, one Lab section | bigmike/lab/MIC-1024.md |
 | MIC-1023 | bigMike | done | 2026-12-23 | Duties 5/6: quiet Hub chats, one message per band, delivery notices as a setting | bigmike/lab/MIC-1023.md |
 | MIC-1022 | bigMike | done | 2026-12-23 | Duties 4/6: built-in jobs shown as duties, audits and repository checks leave Settings | bigmike/lab/MIC-1022.md |
 | MIC-1021 | bigMike | done | 2026-12-23 | Duties 3/6: the Duties page, add, edit, delete and schedule | bigmike/lab/MIC-1021.md |
 | MIC-1020 | bigMike | done | 2026-12-23 | Duties 2/6: duties engine, a prompt and a schedule that create a task for the agent | bigmike/lab/MIC-1020.md |
 | MIC-1019 | bigMike | done | 2026-12-23 | Duties 1/6: inventory of agents and scheduled jobs, and a plan to put them in order (analysis only) | bigmike/lab/MIC-1019.md |
-| MIC-1018 | bigMike | todo | 2026-12-23 | Agent duties: define, schedule and see what every agent does, and a calmer Settings and Hub | bigmike/lab/MIC-1018.md |
+| MIC-1018 | bigMike | in_progress | 2026-12-23 | Agent duties: define, schedule and see what every agent does, and a calmer Settings and Hub | bigmike/lab/MIC-1018.md |
 | MIC-1017 | bigMike | done | 2026-12-22 | Phone: Send, Stop and Record buttons must work on the first tap with the keyboard open | bigmike/lab/MIC-1017.md |
 | MIC-1016 | bigMike | done | 2026-12-22 | Phone composer: remove the oversized gap above the nav bar and around the scroll buttons; fix the st… | bigmike/lab/MIC-1016.md |
 | MIC-1015 | bigMike | cancelled | 2026-12-22 | Notifications: show the writing agent's avatar (phone, and the watch if it mirrors it) | bigmike/lab/MIC-1015.md |
@@ -48,9 +48,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-985 | bigMike | done | 2026-12-22 | Planner v2 (5/6): Planner reads Finance, Mail, Health and the calendar | bigmike/lab/MIC-985.md |
 | MIC-984 | bigMike | done | 2026-12-22 | Planner v2 (4/6): offers and shopping list together in a Food area | bigmike/lab/MIC-984.md |
 | MIC-983 | bigMike | done | 2026-12-22 | Planner v2 (3/6): Today and To do cleaned up, tab bar that fits | bigmike/lab/MIC-983.md |
-| MIC-982 | bigMike | in_progress | 2026-12-23 | Planner v2 (2/6): the day panel in the month shows what you have to do | bigmike/lab/MIC-982.md |
+| MIC-982 | bigMike | todo | 2026-12-23 | Planner v2 (2/6): the day panel in the month shows what you have to do | bigmike/lab/MIC-982.md |
 | MIC-981 | bigMike | done | 2026-12-22 | Planner v2 (1/6): real commitments only, no empty cards, Accept and Dismiss close their loop | bigmike/lab/MIC-981.md |
-| MIC-980 | bigMike | in_progress | 2026-12-23 | Planner v2: an agenda of real commitments that gathers all our apps | bigmike/lab/MIC-980.md |
+| MIC-980 | bigMike | todo | 2026-12-23 | Planner v2: an agenda of real commitments that gathers all our apps | bigmike/lab/MIC-980.md |
 | MIC-979 | Finance app | done | 2026-12-22 | Finance app: review of the whole app and a ranked plan of functional improvements (no code) | finance/lab/MIC-979.md |
 | MIC-978 | Finance app | done | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | finance/lab/MIC-978.md |
 | MIC-977 | bigMike | done | 2026-12-22 | Speed up the Lab task page loading time | bigmike/lab/MIC-977.md |
