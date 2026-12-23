@@ -54,7 +54,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-979 | Finance app | done | 2026-12-22 | Finance app: review of the whole app and a ranked plan of functional improvements (no code) | finance/lab/MIC-979.md |
 | MIC-978 | Finance app | done | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | finance/lab/MIC-978.md |
 | MIC-977 | bigMike | done | 2026-12-22 | Speed up the Lab task page loading time | bigmike/lab/MIC-977.md |
-| MIC-976 | bigMike | in_progress | 2026-12-23 | Lab seats box: count runs and agents correctly and show full agent names and task keys | bigmike/lab/MIC-976.md |
+| MIC-976 | bigMike | todo | 2026-12-23 | Lab seats box: count runs and agents correctly and show full agent names and task keys | bigmike/lab/MIC-976.md |
 | MIC-975 | bigMike | done | 2026-12-22 | Android notifications: native push (FCM) when a Lab task is closed, sent by the assigned agent, with… | bigmike/lab/MIC-975.md |
 | MIC-974 | bigMike | done | 2026-12-21 | Low-memory watch: Lisa explains why memory is low and what can be closed, with safe automatic reclai… | bigmike/lab/MIC-974.md |
 | MIC-973 | bigMike | done | 2026-12-21 | Lab task cards on the phone: the running-task indicator is gigantic | bigmike/lab/MIC-973.md |
@@ -72,7 +72,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-961 | second-brain-app | done | 2026-12-21 | Switch Second Brain app AI settings to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-961.md |
 | MIC-960 | Finance app | done | 2026-12-21 | Switch Finance app AI settings and engine chain to shared @bigmike/ai-settings module | finance/lab/MIC-960.md |
 | MIC-959 | mail | done | 2026-12-21 | Switch Mail AI settings and engine chain to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-959.md |
-| MIC-958 | bigMike | todo | 2026-12-23 | Pending popover: a Restart now button for each waiting service, reusable in every application | bigmike/lab/MIC-958.md |
+| MIC-958 | bigMike | in_progress | 2026-12-23 | Pending popover: a Restart now button for each waiting service, reusable in every application | bigmike/lab/MIC-958.md |
 | MIC-957 | bigMike | done | 2026-12-21 | Shared AI settings: audit every application, one shared module, bigMike and Gantry as reference | bigmike/lab/MIC-957.md |
 | MIC-956 | Gantry | done | 2026-12-21 | Gantry: fix the slow Settings > Default agents page and release a new version | gantry/lab/MIC-956.md |
 | MIC-955 | bigMike | done | 2026-12-21 | Agents screen: lighter table, no engine or model information | bigmike/lab/MIC-955.md |
