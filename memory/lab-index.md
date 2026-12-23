@@ -4,6 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1028 | bigMike | in_progress | 2026-12-23 | bigMike: An agent runs with an older rules version [defect bigmike:bigmike-rules-version] | bigmike/lab/MIC-1028.md |
+| MIC-1027 | bigMike | todo | 2026-12-23 | bigMike: Many Lab runs are failing [defect bigmike:bigmike-failed-runs] | bigmike/lab/MIC-1027.md |
 | MIC-1026 | bigMike | done | 2026-12-23 | Update banner: no empty strip under it, the top inset is applied once | bigmike/lab/MIC-1026.md |
 | MIC-1025 | bigMike | done | 2026-12-23 | Proposals judged by importance, not by sender rules: rewrite the learner, no page to manage | bigmike/lab/MIC-1025.md |
 | MIC-1024 | bigMike | done | 2026-12-23 | Duties 6/6: Settings holds only settings, one Lab section | bigmike/lab/MIC-1024.md |
