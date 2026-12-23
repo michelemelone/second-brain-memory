@@ -6,13 +6,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-1026 | bigMike | done | 2026-12-23 | Update banner: no empty strip under it, the top inset is applied once | bigmike/lab/MIC-1026.md |
 | MIC-1025 | bigMike | todo | 2026-12-23 | Proposals judged by importance, not by sender rules: rewrite the learner, no page to manage | bigmike/lab/MIC-1025.md |
-| MIC-1024 | bigMike | todo | 2026-12-23 | Duties 6/6: Settings holds only settings, one Lab section | bigmike/lab/MIC-1024.md |
+| MIC-1024 | bigMike | in_progress | 2026-12-23 | Duties 6/6: Settings holds only settings, one Lab section | bigmike/lab/MIC-1024.md |
 | MIC-1023 | bigMike | done | 2026-12-23 | Duties 5/6: quiet Hub chats, one message per band, delivery notices as a setting | bigmike/lab/MIC-1023.md |
 | MIC-1022 | bigMike | done | 2026-12-23 | Duties 4/6: built-in jobs shown as duties, audits and repository checks leave Settings | bigmike/lab/MIC-1022.md |
 | MIC-1021 | bigMike | done | 2026-12-23 | Duties 3/6: the Duties page, add, edit, delete and schedule | bigmike/lab/MIC-1021.md |
 | MIC-1020 | bigMike | done | 2026-12-23 | Duties 2/6: duties engine, a prompt and a schedule that create a task for the agent | bigmike/lab/MIC-1020.md |
 | MIC-1019 | bigMike | done | 2026-12-23 | Duties 1/6: inventory of agents and scheduled jobs, and a plan to put them in order (analysis only) | bigmike/lab/MIC-1019.md |
-| MIC-1018 | bigMike | todo | 2026-12-23 | Agent duties: define, schedule and see what every agent does, and a calmer Settings and Hub | bigmike/lab/MIC-1018.md |
+| MIC-1018 | bigMike | in_progress | 2026-12-23 | Agent duties: define, schedule and see what every agent does, and a calmer Settings and Hub | bigmike/lab/MIC-1018.md |
 | MIC-1017 | bigMike | done | 2026-12-22 | Phone: Send, Stop and Record buttons must work on the first tap with the keyboard open | bigmike/lab/MIC-1017.md |
 | MIC-1016 | bigMike | done | 2026-12-22 | Phone composer: remove the oversized gap above the nav bar and around the scroll buttons; fix the st… | bigmike/lab/MIC-1016.md |
 | MIC-1015 | bigMike | cancelled | 2026-12-22 | Notifications: show the writing agent's avatar (phone, and the watch if it mirrors it) | bigmike/lab/MIC-1015.md |
@@ -72,7 +72,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-961 | second-brain-app | done | 2026-12-21 | Switch Second Brain app AI settings to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-961.md |
 | MIC-960 | Finance app | done | 2026-12-21 | Switch Finance app AI settings and engine chain to shared @bigmike/ai-settings module | finance/lab/MIC-960.md |
 | MIC-959 | mail | done | 2026-12-21 | Switch Mail AI settings and engine chain to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-959.md |
-| MIC-958 | bigMike | todo | 2026-12-23 | Pending popover: a Restart now button for each waiting service, reusable in every application | bigmike/lab/MIC-958.md |
+| MIC-958 | bigMike | in_progress | 2026-12-23 | Pending popover: a Restart now button for each waiting service, reusable in every application | bigmike/lab/MIC-958.md |
 | MIC-957 | bigMike | done | 2026-12-21 | Shared AI settings: audit every application, one shared module, bigMike and Gantry as reference | bigmike/lab/MIC-957.md |
 | MIC-956 | Gantry | done | 2026-12-21 | Gantry: fix the slow Settings > Default agents page and release a new version | gantry/lab/MIC-956.md |
 | MIC-955 | bigMike | done | 2026-12-21 | Agents screen: lighter table, no engine or model information | bigmike/lab/MIC-955.md |
