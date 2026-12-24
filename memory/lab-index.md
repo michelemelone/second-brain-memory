@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-1036 | bigMike | cancelled | 2026-12-24 | Hub render cost: React profile, fix 1 s scheduler frames, budget check on the phone | bigmike/lab/MIC-1036.md |
 | MIC-1035 | bigMike | cancelled | 2026-12-24 | Lab Tasks opens instantly: remembered list, one endpoint with ETag, quiet refresh | bigmike/lab/MIC-1035.md |
-| MIC-1034 | bigMike | todo | 2026-12-24 | Chat answers stream live (words as written, reasoning and steps in between) in every bigMike chat | bigmike/lab/MIC-1034.md |
+| MIC-1034 | bigMike | in_progress | 2026-12-24 | Chat answers stream live (words as written, reasoning and steps in between) in every bigMike chat | bigmike/lab/MIC-1034.md |
 | MIC-1033 | bigMike | done | 2026-12-24 | Web (Chrome on the phone) shows the bottom bar like the Android app | bigmike/lab/MIC-1033.md |
 | MIC-1032 | bigMike | done | 2026-12-24 | Close the on-screen keyboard when a message is sent (touch devices) | bigmike/lab/MIC-1032.md |
 | MIC-1031 | bigMike | done | 2026-12-24 | Android app: keyboard suggestions missing (captureInput true), fix and publish a new APK | bigmike/lab/MIC-1031.md |
