@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-1038 | bigMike | done | 2026-12-24 | Intermediate steps (text before tools, tool lines, Thinking) show live in every chat: prove what eac… | bigmike/lab/MIC-1038.md |
 | MIC-1037 | bigMike | done | 2026-12-24 | Chat keeps its place after rotating the phone (landscape and back) | bigmike/lab/MIC-1037.md |
-| MIC-1036 | bigMike | in_progress | 2026-12-24 | Hub render cost: React profile, fix 1 s scheduler frames, budget check on the phone | bigmike/lab/MIC-1036.md |
+| MIC-1036 | bigMike | done | 2026-12-24 | Hub render cost: React profile, fix 1 s scheduler frames, budget check on the phone | bigmike/lab/MIC-1036.md |
 | MIC-1035 | bigMike | done | 2026-12-24 | Lab Tasks opens instantly: remembered list, one endpoint with ETag, quiet refresh | bigmike/lab/MIC-1035.md |
 | MIC-1034 | bigMike | done | 2026-12-24 | Chat answers stream live (words as written, reasoning and steps in between) in every bigMike chat | bigmike/lab/MIC-1034.md |
 | MIC-1033 | bigMike | done | 2026-12-24 | Web (Chrome on the phone) shows the bottom bar like the Android app | bigmike/lab/MIC-1033.md |
