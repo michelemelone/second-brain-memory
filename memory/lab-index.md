@@ -4,11 +4,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1036 | bigMike | cancelled | 2026-12-24 | Hub render cost: React profile, fix 1 s scheduler frames, budget check on the phone | bigmike/lab/MIC-1036.md |
+| MIC-1035 | bigMike | cancelled | 2026-12-24 | Lab Tasks opens instantly: remembered list, one endpoint with ETag, quiet refresh | bigmike/lab/MIC-1035.md |
 | MIC-1034 | bigMike | todo | 2026-12-24 | Chat answers stream live (words as written, reasoning and steps in between) in every bigMike chat | bigmike/lab/MIC-1034.md |
 | MIC-1033 | bigMike | done | 2026-12-24 | Web (Chrome on the phone) shows the bottom bar like the Android app | bigmike/lab/MIC-1033.md |
 | MIC-1032 | bigMike | done | 2026-12-24 | Close the on-screen keyboard when a message is sent (touch devices) | bigmike/lab/MIC-1032.md |
 | MIC-1031 | bigMike | done | 2026-12-24 | Android app: keyboard suggestions missing (captureInput true), fix and publish a new APK | bigmike/lab/MIC-1031.md |
-| MIC-1030 | bigMike | todo | 2026-12-24 | Android app became very slow: measure on a phone-sized view, stop reload storms and heavy polling | bigmike/lab/MIC-1030.md |
+| MIC-1030 | bigMike | cancelled | 2026-12-24 | Android app became very slow: measure on a phone-sized view, stop reload storms and heavy polling | bigmike/lab/MIC-1030.md |
 | MIC-1029 | bigMike | done | 2026-12-23 | A message sent once is processed twice: prove where it comes from, make every send idempotent, catch… | bigmike/lab/MIC-1029.md |
 | MIC-1028 | bigMike | done | 2026-12-23 | bigMike: An agent runs with an older rules version [defect bigmike:bigmike-rules-version] | bigmike/lab/MIC-1028.md |
 | MIC-1027 | bigMike | done | 2026-12-23 | bigMike: Many Lab runs are failing [defect bigmike:bigmike-failed-runs] | bigmike/lab/MIC-1027.md |
