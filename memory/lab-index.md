@@ -4,8 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1033 | bigMike | todo | 2026-12-24 | Web (Chrome on the phone) shows the bottom bar like the Android app | bigmike/lab/MIC-1033.md |
-| MIC-1032 | bigMike | in_progress | 2026-12-24 | Close the on-screen keyboard when a message is sent (touch devices) | bigmike/lab/MIC-1032.md |
+| MIC-1033 | bigMike | in_progress | 2026-12-24 | Web (Chrome on the phone) shows the bottom bar like the Android app | bigmike/lab/MIC-1033.md |
+| MIC-1032 | bigMike | done | 2026-12-24 | Close the on-screen keyboard when a message is sent (touch devices) | bigmike/lab/MIC-1032.md |
 | MIC-1031 | bigMike | done | 2026-12-24 | Android app: keyboard suggestions missing (captureInput true), fix and publish a new APK | bigmike/lab/MIC-1031.md |
 | MIC-1030 | bigMike | in_progress | 2026-12-24 | Android app became very slow: measure on a phone-sized view, stop reload storms and heavy polling | bigmike/lab/MIC-1030.md |
 | MIC-1029 | bigMike | done | 2026-12-23 | A message sent once is processed twice: prove where it comes from, make every send idempotent, catch… | bigmike/lab/MIC-1029.md |
