@@ -4,8 +4,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1036 | bigMike | cancelled | 2026-12-24 | Hub render cost: React profile, fix 1 s scheduler frames, budget check on the phone | bigmike/lab/MIC-1036.md |
-| MIC-1035 | bigMike | cancelled | 2026-12-24 | Lab Tasks opens instantly: remembered list, one endpoint with ETag, quiet refresh | bigmike/lab/MIC-1035.md |
+| MIC-1038 | bigMike | todo | 2026-12-24 | Intermediate steps (text before tools, tool lines, Thinking) show live in every chat: prove what eac… | bigmike/lab/MIC-1038.md |
+| MIC-1037 | bigMike | todo | 2026-12-24 | Chat keeps its place after rotating the phone (landscape and back) | bigmike/lab/MIC-1037.md |
+| MIC-1036 | bigMike | todo | 2026-12-24 | Hub render cost: React profile, fix 1 s scheduler frames, budget check on the phone | bigmike/lab/MIC-1036.md |
+| MIC-1035 | bigMike | todo | 2026-12-24 | Lab Tasks opens instantly: remembered list, one endpoint with ETag, quiet refresh | bigmike/lab/MIC-1035.md |
 | MIC-1034 | bigMike | done | 2026-12-24 | Chat answers stream live (words as written, reasoning and steps in between) in every bigMike chat | bigmike/lab/MIC-1034.md |
 | MIC-1033 | bigMike | done | 2026-12-24 | Web (Chrome on the phone) shows the bottom bar like the Android app | bigmike/lab/MIC-1033.md |
 | MIC-1032 | bigMike | done | 2026-12-24 | Close the on-screen keyboard when a message is sent (touch devices) | bigmike/lab/MIC-1032.md |
@@ -65,7 +67,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-978 | Finance app | done | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | finance/lab/MIC-978.md |
 | MIC-977 | bigMike | done | 2026-12-22 | Speed up the Lab task page loading time | bigmike/lab/MIC-977.md |
 | MIC-976 | bigMike | done | 2026-12-23 | Lab seats box: count runs and agents correctly and show full agent names and task keys | bigmike/lab/MIC-976.md |
-| MIC-975 | bigMike | done | 2026-12-22 | Android notifications: native push (FCM) when a Lab task is closed, sent by the assigned agent, with… | bigmike/lab/MIC-975.md |
+| MIC-975 | bigMike | done | 2026-12-24 | Android notifications: native push (FCM) when a Lab task is closed, sent by the assigned agent, with… | bigmike/lab/MIC-975.md |
 | MIC-974 | bigMike | done | 2026-12-21 | Low-memory watch: Lisa explains why memory is low and what can be closed, with safe automatic reclai… | bigmike/lab/MIC-974.md |
 | MIC-973 | bigMike | done | 2026-12-21 | Lab task cards on the phone: the running-task indicator is gigantic | bigmike/lab/MIC-973.md |
 | MIC-972 | bigMike | done | 2026-12-21 | Android app: paste from the keyboard (text and images) through a native wrapper | bigmike/lab/MIC-972.md |
@@ -82,7 +84,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-961 | second-brain-app | done | 2026-12-21 | Switch Second Brain app AI settings to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-961.md |
 | MIC-960 | Finance app | done | 2026-12-21 | Switch Finance app AI settings and engine chain to shared @bigmike/ai-settings module | finance/lab/MIC-960.md |
 | MIC-959 | mail | done | 2026-12-21 | Switch Mail AI settings and engine chain to shared @bigmike/ai-settings module | bigmike/lab/no-project/MIC-959.md |
-| MIC-958 | bigMike | done | 2026-12-23 | Pending popover: a Restart now button for each waiting service, reusable in every application | bigmike/lab/MIC-958.md |
+| MIC-958 | bigMike | done | 2026-12-24 | Pending popover: a Restart now button for each waiting service, reusable in every application | bigmike/lab/MIC-958.md |
 | MIC-957 | bigMike | done | 2026-12-21 | Shared AI settings: audit every application, one shared module, bigMike and Gantry as reference | bigmike/lab/MIC-957.md |
 | MIC-956 | Gantry | done | 2026-12-21 | Gantry: fix the slow Settings > Default agents page and release a new version | gantry/lab/MIC-956.md |
 | MIC-955 | bigMike | done | 2026-12-21 | Agents screen: lighter table, no engine or model information | bigmike/lab/MIC-955.md |
@@ -95,7 +97,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-948 | bigMike | done | 2026-12-19 | Update Prowlarr API key in bigmike-media configuration | bigmike/lab/MIC-948.md |
 | MIC-947 | cucina | done | 2026-12-18 | Kitchen: record tonight's pizza in the diary from the photos (Luigi does it himself) | bigmike/lab/no-project/MIC-947.md |
 | MIC-946 | learning-german | done | 2026-12-18 | Use shared attachment picker module in German (after MIC-938) | bigmike/lab/no-project/MIC-946.md |
-| MIC-945 | live-camera | done | 2026-12-18 | Use shared attachment picker module in Live camera (after MIC-938) | bigmike/lab/no-project/MIC-945.md |
+| MIC-945 | live-camera | done | 2026-12-24 | Use shared attachment picker module in Live camera (after MIC-938) | bigmike/lab/no-project/MIC-945.md |
 | MIC-944 | second-brain-app | done | 2026-12-18 | Use shared attachment picker module in Second Brain (after MIC-938) | bigmike/lab/no-project/MIC-944.md |
 | MIC-943 | mail | done | 2026-12-18 | Use shared attachment picker module in Mail (after MIC-938) | bigmike/lab/no-project/MIC-943.md |
 | MIC-942 | Finance app | done | 2026-12-18 | Use shared attachment picker module in Finance app (after MIC-938) | finance/lab/MIC-942.md |
@@ -105,7 +107,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-937 | cucina | done | 2026-12-18 | Kitchen: Luigi → Luigi | bigmike/lab/no-project/MIC-937.md |
 | MIC-936 | Gantry | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Gantry | gantry/lab/MIC-936.md |
 | MIC-935 | learning-german | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to learning-german | bigmike/lab/no-project/MIC-935.md |
-| MIC-934 | live-camera | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to live-camera | bigmike/lab/no-project/MIC-934.md |
+| MIC-934 | live-camera | done | 2026-12-24 | Add the shared update banner, changelog and pending indicator to live-camera | bigmike/lab/no-project/MIC-934.md |
 | MIC-933 | second-brain-app | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to second-brain-app | bigmike/lab/no-project/MIC-933.md |
 | MIC-932 | mail | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to mail | bigmike/lab/no-project/MIC-932.md |
 | MIC-931 | Finance app | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Finance app | finance/lab/MIC-931.md |
