@@ -1,6 +1,6 @@
 # Warehouse Schema Manifest
 
-Generated: 2026-12-25T02:00:21.885Z
+Generated: 2026-12-25T02:00:28.562Z
 Location: `/home/beedme/data/workspace/second-brain/memory/warehouse`
 
 ## Database Files Map
@@ -62,9 +62,9 @@ Agents should query the warehouse via `programs/bin/bigmike-data` (read-only) fo
 | `finance_spending_chf` | finance | 3364 | 2026-12-25T02:00:12.378Z | Convenience view with amounts converted to CHF at daily FX rate, original currency/amount preserved, overrides applied. |
 | `finance_transactions` | finance | 3364 | 2026-12-25T02:00:12.378Z | Atomic ledger transactions across all accounts with classification, direction, and review status. |
 | `finance_transactions_import_revolut` | finance | 2233 | 2026-12-25T02:00:12.378Z | Filtered view of transactions imported from Revolut statement files. |
-| `gantry_chat_messages` | gantry | 386 | 2026-12-25T02:00:19.985Z | Every message of every Gantry chat, full text, with proposals, actions, cost and engine used. |
-| `gantry_chats` | gantry | 94 | 2026-12-25T02:00:19.985Z | One row per Gantry ask-ai chat (active, archived and trash views): title, kind, engine, model, links to requirement and space. |
-| `gantry_requirements` | gantry | 69 | 2026-12-25T02:00:19.985Z | Gantry backlog: one row per requirement, bug or task with state, assignee, dates, description, acceptance criteria and validation history. |
+| `gantry_chat_messages` | gantry | 386 | 2026-12-25T02:00:26.988Z | Every message of every Gantry chat, full text, with proposals, actions, cost and engine used. |
+| `gantry_chats` | gantry | 94 | 2026-12-25T02:00:26.988Z | One row per Gantry ask-ai chat (active, archived and trash views): title, kind, engine, model, links to requirement and space. |
+| `gantry_requirements` | gantry | 69 | 2026-12-25T02:00:26.988Z | Gantry backlog: one row per requirement, bug or task with state, assignee, dates, description, acceptance criteria and validation history. |
 | `german_sessions` | german | 5 | 2026-12-25T02:00:15.484Z | Study sessions with duration, activity type, topic, and score |
 | `german_vocabulary` | german | 96 | 2026-12-25T02:00:15.484Z | German vocabulary words with translations, examples, and learning status |
 | `health_analysis` | health | 34 | 2026-12-25T02:00:13.626Z | Daily analysis notes (markdown body) in data/analysis, one row per day. |
@@ -95,24 +95,24 @@ Agents should query the warehouse via `programs/bin/bigmike-data` (read-only) fo
 | `health_xiaomi_body` | health | 75 | 2026-12-25T02:00:13.626Z | Xiaomi scale body measurements. |
 | `health_xiaomi_daily` | health | 1327 | 2026-12-25T02:00:13.626Z | Xiaomi daily indicators (steps, sleep, heart rate). |
 | `health_xiaomi_heartrate_manual` | health | 80 | 2026-12-25T02:00:13.626Z | Heart-rate readings taken manually on the Xiaomi band. |
-| `home_assistant_entities` | home_assistant | 21 | 2026-12-25T02:00:20.166Z | Entity count per domain (light, switch, sensor...) read with GET /api/states |
-| `home_assistant_files` | home_assistant | 0 | 2026-12-25T02:00:20.166Z | Configuration and backup files found in the home-assistant folder: name, size, modified time (never contents) |
-| `home_assistant_instance` | home_assistant | 6 | 2026-12-25T02:00:20.166Z | Key/value summary of the instance configuration (version, time zone, components) and of the local folder (config/backup file count) |
-| `mail_accounts` | mail | 2 | 2026-12-25T02:00:21.830Z | Connected mailboxes (provider, address, status, access level); OAuth tokens are never copied. |
-| `mail_actions_log` | mail | 186 | 2026-12-25T02:00:21.830Z | Log of actions proposed or applied on messages (action, detail JSON, actor, status, undo time). |
-| `mail_classifications` | mail | 35048 | 2026-12-25T02:00:21.830Z | AI/rule classification of messages: category, confidence, source, reason and time. |
-| `mail_drafts` | mail | 0 | 2026-12-25T02:00:21.830Z | Reply drafts prepared for messages (recipient, subject, body, tone, status). |
-| `mail_labels` | mail | 46 | 2026-12-25T02:00:21.830Z | Labels of each mailbox (provider label id, name, system or user kind). |
-| `mail_message_labels` | mail | 0 | 2026-12-25T02:00:21.830Z | Link table message to label (id = message_id:label_id); the source link table is empty, so see mail_messages.label_ids. |
-| `mail_messages` | mail | 35048 | 2026-12-25T02:00:21.830Z | Every email message with real source columns (from_addr, from_email, to_addrs JSON, subject, snippet, received_at ISO, unread, label_ids JSON, size, thread_id, ai_checked); no bodies. |
-| `mail_sync_log` | mail | 4399 | 2026-12-25T02:00:21.830Z | History of the mail app's own Gmail sync runs (trigger, kind, fetched, removed, classified, status, detail). |
-| `mail_sync_state` | mail | 2 | 2026-12-25T02:00:21.830Z | Per-mailbox sync progress (history id, full sync done, last sync time, status, error); page tokens are not copied. |
-| `sync_log` | warehouse | 6236 | 2026-12-25T02:00:21.885Z | Audit log of every warehouse sync run (app, timestamps, row counts, errors, status). |
-| `warehouse_apps` | warehouse | 15 | 2026-12-25T02:00:21.885Z | Registry of every workspace folder: adapter, status (ok, no_structured_data, error, ignored), source paths, last sync, rows, last error and the scan proof. |
-| `warehouse_coverage` | warehouse | 0 | 2026-12-25T02:00:21.885Z | Coverage check result of the last sync: workspace folders without a warehouse_apps entry or with status error (empty = full coverage). |
-| `warehouse_generic_tables` | warehouse | 0 | 2026-12-25T02:00:21.885Z | Tables created by the generic adapter: folder, source file, kind and row count. |
-| `warehouse_jobs` | warehouse | 2 | 2026-12-25T02:00:21.885Z | Scheduled warehouse sync jobs (default: weekly, Friday 03:00): app (empty = all), cron, enabled flag and last run result. |
-| `warehouse_tables` | warehouse | 84 | 2026-12-25T02:00:21.885Z | Registry of warehouse tables with owning app and one-line meaning. |
+| `home_assistant_entities` | home_assistant | 21 | 2026-12-25T02:00:27.034Z | Entity count per domain (light, switch, sensor...) read with GET /api/states |
+| `home_assistant_files` | home_assistant | 0 | 2026-12-25T02:00:27.034Z | Configuration and backup files found in the home-assistant folder: name, size, modified time (never contents) |
+| `home_assistant_instance` | home_assistant | 6 | 2026-12-25T02:00:27.034Z | Key/value summary of the instance configuration (version, time zone, components) and of the local folder (config/backup file count) |
+| `mail_accounts` | mail | 2 | 2026-12-25T02:00:28.503Z | Connected mailboxes (provider, address, status, access level); OAuth tokens are never copied. |
+| `mail_actions_log` | mail | 186 | 2026-12-25T02:00:28.503Z | Log of actions proposed or applied on messages (action, detail JSON, actor, status, undo time). |
+| `mail_classifications` | mail | 35048 | 2026-12-25T02:00:28.503Z | AI/rule classification of messages: category, confidence, source, reason and time. |
+| `mail_drafts` | mail | 0 | 2026-12-25T02:00:28.503Z | Reply drafts prepared for messages (recipient, subject, body, tone, status). |
+| `mail_labels` | mail | 46 | 2026-12-25T02:00:28.503Z | Labels of each mailbox (provider label id, name, system or user kind). |
+| `mail_message_labels` | mail | 0 | 2026-12-25T02:00:28.503Z | Link table message to label (id = message_id:label_id); the source link table is empty, so see mail_messages.label_ids. |
+| `mail_messages` | mail | 35048 | 2026-12-25T02:00:28.503Z | Every email message with real source columns (from_addr, from_email, to_addrs JSON, subject, snippet, received_at ISO, unread, label_ids JSON, size, thread_id, ai_checked); no bodies. |
+| `mail_sync_log` | mail | 4399 | 2026-12-25T02:00:28.503Z | History of the mail app's own Gmail sync runs (trigger, kind, fetched, removed, classified, status, detail). |
+| `mail_sync_state` | mail | 2 | 2026-12-25T02:00:28.503Z | Per-mailbox sync progress (history id, full sync done, last sync time, status, error); page tokens are not copied. |
+| `sync_log` | warehouse | 6241 | 2026-12-25T02:00:28.562Z | Audit log of every warehouse sync run (app, timestamps, row counts, errors, status). |
+| `warehouse_apps` | warehouse | 15 | 2026-12-25T02:00:28.562Z | Registry of every workspace folder: adapter, status (ok, no_structured_data, error, ignored), source paths, last sync, rows, last error and the scan proof. |
+| `warehouse_coverage` | warehouse | 0 | 2026-12-25T02:00:28.562Z | Coverage check result of the last sync: workspace folders without a warehouse_apps entry or with status error (empty = full coverage). |
+| `warehouse_generic_tables` | warehouse | 0 | 2026-12-25T02:00:28.562Z | Tables created by the generic adapter: folder, source file, kind and row count. |
+| `warehouse_jobs` | warehouse | 2 | 2026-12-25T02:00:28.562Z | Scheduled warehouse sync jobs (default: weekly, Friday 03:00): app (empty = all), cron, enabled flag and last run result. |
+| `warehouse_tables` | warehouse | 84 | 2026-12-25T02:00:28.562Z | Registry of warehouse tables with owning app and one-line meaning. |
 
 ## Column Definitions
 
