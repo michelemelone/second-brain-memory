@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1040 | bigMike | todo | 2026-12-25 | Hub: never list disabled agents | bigmike/lab/MIC-1040.md |
+| MIC-1040 | bigMike | in_progress | 2026-12-25 | Hub: never list disabled agents | bigmike/lab/MIC-1040.md |
 | MIC-1039 | bigMike | done | 2026-12-25 | Remove the intermediate-steps box from the chats; keep only the status line (restore the pre-steps c… | bigmike/lab/MIC-1039.md |
 | MIC-1038 | bigMike | done | 2026-12-25 | Intermediate steps (text before tools, tool lines, Thinking) show live in every chat: prove what eac… | bigmike/lab/MIC-1038.md |
 | MIC-1037 | bigMike | done | 2026-12-24 | Chat keeps its place after rotating the phone (landscape and back) | bigmike/lab/MIC-1037.md |
