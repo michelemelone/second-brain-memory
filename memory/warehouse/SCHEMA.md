@@ -1,6 +1,6 @@
 # Warehouse Schema Manifest
 
-Generated: 2026-12-22T16:26:37.658Z
+Generated: 2026-12-25T02:00:21.885Z
 Location: `/home/beedme/data/workspace/second-brain/memory/warehouse`
 
 ## Database Files Map
@@ -29,90 +29,90 @@ Agents should query the warehouse via `programs/bin/bigmike-data` (read-only) fo
 
 | Table | App | Rows | Last Sync | Meaning |
 |---|---|---:|---|---|
-| `bigmike_activity` | bigmike | 45266 | 2026-12-22T16:26:20.186Z | Lab audit trail: who did what to which entity and when (a task status change is action=update, entity=issue, detail=status). |
-| `bigmike_agent_revisions` | bigmike | 3700 | 2026-12-22T16:26:20.186Z | History of edits to agent instructions. |
-| `bigmike_agents` | bigmike | 20 | 2026-12-22T16:26:20.186Z | Lab agents (name, role, engine, model, instructions). |
-| `bigmike_cron_jobs` | bigmike | 12 | 2026-12-22T16:26:20.186Z | Scheduled automations and reminders of bigMike (schedule, prompt, last run, status). |
-| `bigmike_cron_runs` | bigmike | 15 | 2026-12-22T16:26:20.186Z | Every execution of a cron job. |
-| `bigmike_decisions` | bigmike | 194 | 2026-12-22T16:26:20.186Z | Owner decisions on tasks in review (approved, replied, sent_back) with date. |
-| `bigmike_drafts` | bigmike | 4 | 2026-12-22T16:26:20.186Z | Unsent composer drafts per chat. |
-| `bigmike_goals` | bigmike | 32 | 2026-12-22T16:26:20.186Z | Company and project goals of the Lab. |
-| `bigmike_issue_comments` | bigmike | 12700 | 2026-12-22T16:26:20.186Z | Every comment and agent report on a Lab task (author, body, created_at). |
-| `bigmike_issue_status_events` | bigmike | 9568 | 2026-12-22T16:26:20.186Z | Status change events of Lab tasks (issue_id, key, actor, at ISO); the source records the field changed, not the new value. |
-| `bigmike_issues` | bigmike | 969 | 2026-12-22T16:26:20.186Z | Every Lab task (key MIC-n, title, description, status, priority, project, assignee) plus done_at = when it became done. |
-| `bigmike_lab_chat` | bigmike | 20 | 2026-12-22T16:26:20.186Z | Messages of the Lab agent chats. |
-| `bigmike_messages` | bigmike | 8782 | 2026-12-22T16:26:20.186Z | Every chat message, full text, by role (user = the owner, assistant = bigMike), with ts (ISO) and thread_id. |
-| `bigmike_proactive_actions` | bigmike | 771 | 2026-12-22T16:26:20.186Z | Every proactive proposal bigMike made (channel, what, source link, when) and what the owner did with it (accepted, dismissed, completed, expired, ignored), linked to the to-do or the Lab decision it belongs to. |
-| `bigmike_projects` | bigmike | 17 | 2026-12-22T16:26:20.186Z | Lab projects (applications) with folder and status. |
-| `bigmike_routine_runs` | bigmike | 0 | 2026-12-22T16:26:20.186Z | Every routine firing and its outcome. |
-| `bigmike_routines` | bigmike | 6 | 2026-12-22T16:26:20.186Z | Lab routines (scheduled agent work). |
-| `bigmike_runs` | bigmike | 5986 | 2026-12-22T16:26:20.186Z | Every agent run (task, agent, status, start/finish, cost, tokens, summary, result). |
-| `bigmike_threads` | bigmike | 488 | 2026-12-22T16:26:20.186Z | Every bigMike chat thread (title, scope/project, engine, model, created/updated/archived/deleted dates). |
-| `camera_sessions` | camera | 79 | 2026-12-22T16:26:20.329Z | Camera session metadata with AI analysis, questions, and answers |
-| `cucina_bakes` | cucina | 1 | 2026-12-22T16:26:20.295Z | Kitchen app bake diary: one row per bake (recipe, date, start time, elapsed minutes, photo); `data` holds predicted and real values. |
-| `cucina_corrections` | cucina | 1 | 2026-12-22T16:26:20.295Z | Kitchen app flour corrections learned from bakes. |
-| `cucina_flours` | cucina | 0 | 2026-12-22T16:26:20.295Z | Kitchen app custom flours (empty until the owner adds one). |
-| `cucina_meals` | cucina | 0 | 2026-12-22T16:26:20.295Z | Cooked meals log with recipes, servings, and ratings |
-| `cucina_ovens` | cucina | 1 | 2026-12-22T16:26:20.295Z | Kitchen app ovens with their bake profiles. |
-| `cucina_recipes` | cucina | 7 | 2026-12-22T16:26:20.295Z | Kitchen app recipes (dough style, hydration, salt, oil, pieces, oven) from data/app/store.json; `data` holds the full JSON. |
-| `finance_fx_rates` | finance | 3388 | 2026-12-22T16:26:11.696Z | Daily exchange rates to CHF (ECB via frankfurter.dev) for multi-currency conversion. |
-| `finance_imports` | finance | 3 | 2026-12-22T16:26:11.696Z | Metadata audit log of imported statement files, raw uploads, date bounds, and import counts. |
-| `finance_merchants` | finance | 347 | 2026-12-22T16:26:11.696Z | Merchant classification rules mapping raw name patterns to canonical merchant and spending categories. |
-| `finance_overrides` | finance | 35 | 2026-12-22T16:26:11.696Z | Manual per-transaction classification and note overrides that supersede imported classification. |
-| `finance_spending_chf` | finance | 3364 | 2026-12-22T16:26:11.696Z | Convenience view with amounts converted to CHF at daily FX rate, original currency/amount preserved, overrides applied. |
-| `finance_transactions` | finance | 3364 | 2026-12-22T16:26:11.696Z | Atomic ledger transactions across all accounts with classification, direction, and review status. |
-| `finance_transactions_import_revolut` | finance | 2233 | 2026-12-22T16:26:11.696Z | Filtered view of transactions imported from Revolut statement files. |
-| `gantry_chat_messages` | gantry | 386 | 2026-12-22T16:26:31.982Z | Every message of every Gantry chat, full text, with proposals, actions, cost and engine used. |
-| `gantry_chats` | gantry | 94 | 2026-12-22T16:26:31.982Z | One row per Gantry ask-ai chat (active, archived and trash views): title, kind, engine, model, links to requirement and space. |
-| `gantry_requirements` | gantry | 69 | 2026-12-22T16:26:31.982Z | Gantry backlog: one row per requirement, bug or task with state, assignee, dates, description, acceptance criteria and validation history. |
-| `german_sessions` | german | 5 | 2026-12-22T16:26:20.302Z | Study sessions with duration, activity type, topic, and score |
-| `german_vocabulary` | german | 96 | 2026-12-22T16:26:20.302Z | German vocabulary words with translations, examples, and learning status |
-| `health_analysis` | health | 34 | 2026-12-22T16:26:14.586Z | Daily analysis notes (markdown body) in data/analysis, one row per day. |
-| `health_boosts` | health | 1 | 2026-12-22T16:26:14.586Z | Dose-boost schedule entries (start date, dose, interval). |
-| `health_chat_messages` | health | 14 | 2026-12-22T16:26:14.586Z | Messages of the Health chat threads (thread, ts, role, text). |
-| `health_config` | health | 394 | 2026-12-22T16:26:14.586Z | Flattened JSON settings: profile.json, jab_settings.json, personal_trainer_plan.json, integrations.json (credentials/tokens/e-mails dropped), tracker/garmin/today.json, analysis/energy_reserve_params.json. One row per leaf value (file, path, value). |
-| `health_energy_history` | health | 1788 | 2026-12-22T16:26:14.586Z | Energy need per day (bmr_kcal + active_kcal = total_burn_kcal), with weight, intake_kcal and net_deficit_kcal where known. |
-| `health_food_catalog` | health | 82 | 2026-12-22T16:26:14.586Z | Food catalog: per-100 g (or per-label) kcal, protein, carbs and fat of known products, with Nutri-Score and category. |
-| `health_garmin_activities` | health | 520 | 2026-12-22T16:26:14.586Z | Garmin activities (type, duration, distance, heart rate, kcal, training effect). |
-| `health_garmin_daily` | health | 1983 | 2026-12-22T16:26:14.586Z | Garmin daily indicators. |
-| `health_garmin_exercise_sets` | health | 6762 | 2026-12-22T16:26:14.586Z | Every strength set recorded by Garmin (exercise, reps, weight, duration). |
-| `health_garmin_raw_daily` | health | 6414 | 2026-12-22T16:26:14.586Z | Scalar values of the Garmin daily API dumps (tracker/garmin/raw/YYYY-MM/*_stats|sleep|readiness|training_status.json), one row per (date, kind) with the non-null scalar values as a JSON object in `data` (query with json_extract); long time series are not stored. |
-| `health_garmin_training` | health | 1782 | 2026-12-22T16:26:14.586Z | Garmin readiness score and training status per day. |
-| `health_jabs` | health | 13 | 2026-12-22T16:26:14.586Z | Every injection (date, time, dose_mg, site, side effects). |
-| `health_meal_catalog_match` | health | 59 | 2026-12-22T16:26:14.586Z | View linking each meal to the food-catalog products whose name appears in the meal description (meal_row, product, catalog protein/kcal per 100 g). |
-| `health_nutrition` | health | 415 | 2026-12-22T16:26:14.586Z | Every logged meal (date ISO, meal, description, kcal, protein_g, carbs_g, fat_g, notes). CAUTION: meal='daily_total' rows are the day's own total, not a meal: sum meals only (see view health_nutrition_daily). |
-| `health_nutrition_daily` | health | 79 | 2026-12-22T16:26:14.586Z | View: per day sums of the real meals (daily_total rows excluded): kcal, protein_g, carbs_g, fat_g and number of meals. Use it for grams of protein per day. |
-| `health_protein_vs_energy` | health | 79 | 2026-12-22T16:26:14.586Z | View: per day protein_g and kcal eaten next to the energy need (total_burn_kcal) and protein share of the need (kcal*4/need). |
-| `health_side_effects` | health | 0 | 2026-12-22T16:26:14.586Z | Side effects log (symptom, severity, resolution). |
-| `health_tracker_conflicts` | health | 0 | 2026-12-22T16:26:14.586Z | Indicator values that disagreed between devices. |
-| `health_tracker_daily` | health | 2966 | 2026-12-22T16:26:14.586Z | Merged daily wearable indicators (steps, sleep hours, resting HR, distance, weight) with the source of each value. |
-| `health_tracker_devices` | health | 4 | 2026-12-22T16:26:14.586Z | Wearable devices used (Garmin, Xiaomi) with first/last date. |
-| `health_weight` | health | 155 | 2026-12-22T16:26:14.586Z | Body measurements (weight, waist, body fat, muscle, water, circumferences) with source and context; deleted flags removed entries. |
-| `health_weight_outbox` | health | 139 | 2026-12-22T16:26:14.586Z | Weights queued for pushing to Garmin, with the time they were pushed. |
-| `health_workouts` | health | 11 | 2026-12-22T16:26:14.586Z | Strength workouts logged by hand: session, exercise, sets, reps, load, RPE, duration. |
-| `health_xiaomi_activities` | health | 17 | 2026-12-22T16:26:14.586Z | Xiaomi/Zepp activities. |
-| `health_xiaomi_activity_segments` | health | 6161 | 2026-12-22T16:26:14.586Z | Xiaomi/Zepp activity segments (steps, distance, kcal per time span). |
-| `health_xiaomi_body` | health | 75 | 2026-12-22T16:26:14.586Z | Xiaomi scale body measurements. |
-| `health_xiaomi_daily` | health | 1327 | 2026-12-22T16:26:14.586Z | Xiaomi daily indicators (steps, sleep, heart rate). |
-| `health_xiaomi_heartrate_manual` | health | 80 | 2026-12-22T16:26:14.586Z | Heart-rate readings taken manually on the Xiaomi band. |
-| `home_assistant_entities` | home_assistant | 21 | 2026-12-22T16:26:32.190Z | Entity count per domain (light, switch, sensor...) read with GET /api/states |
-| `home_assistant_files` | home_assistant | 0 | 2026-12-22T16:26:32.190Z | Configuration and backup files found in the home-assistant folder: name, size, modified time (never contents) |
-| `home_assistant_instance` | home_assistant | 6 | 2026-12-22T16:26:32.190Z | Key/value summary of the instance configuration (version, time zone, components) and of the local folder (config/backup file count) |
-| `mail_accounts` | mail | 2 | 2026-12-22T16:26:37.554Z | Connected mailboxes (provider, address, status, access level); OAuth tokens are never copied. |
-| `mail_actions_log` | mail | 186 | 2026-12-22T16:26:37.554Z | Log of actions proposed or applied on messages (action, detail JSON, actor, status, undo time). |
-| `mail_classifications` | mail | 35040 | 2026-12-22T16:26:37.554Z | AI/rule classification of messages: category, confidence, source, reason and time. |
-| `mail_drafts` | mail | 0 | 2026-12-22T16:26:37.554Z | Reply drafts prepared for messages (recipient, subject, body, tone, status). |
-| `mail_labels` | mail | 46 | 2026-12-22T16:26:37.554Z | Labels of each mailbox (provider label id, name, system or user kind). |
-| `mail_message_labels` | mail | 0 | 2026-12-22T16:26:37.554Z | Link table message to label (id = message_id:label_id); the source link table is empty, so see mail_messages.label_ids. |
-| `mail_messages` | mail | 35040 | 2026-12-22T16:26:37.554Z | Every email message with real source columns (from_addr, from_email, to_addrs JSON, subject, snippet, received_at ISO, unread, label_ids JSON, size, thread_id, ai_checked); no bodies. |
-| `mail_sync_log` | mail | 3935 | 2026-12-22T16:26:37.554Z | History of the mail app's own Gmail sync runs (trigger, kind, fetched, removed, classified, status, detail). |
-| `mail_sync_state` | mail | 2 | 2026-12-22T16:26:37.554Z | Per-mailbox sync progress (history id, full sync done, last sync time, status, error); page tokens are not copied. |
-| `sync_log` | warehouse | 5529 | 2026-12-22T16:26:37.658Z | Audit log of every warehouse sync run (app, timestamps, row counts, errors, status). |
-| `warehouse_apps` | warehouse | 15 | 2026-12-22T16:26:37.658Z | Registry of every workspace folder: adapter, status (ok, no_structured_data, error, ignored), source paths, last sync, rows, last error and the scan proof. |
-| `warehouse_coverage` | warehouse | 0 | 2026-12-22T16:26:37.658Z | Coverage check result of the last sync: workspace folders without a warehouse_apps entry or with status error (empty = full coverage). |
-| `warehouse_generic_tables` | warehouse | 0 | 2026-12-22T16:26:37.658Z | Tables created by the generic adapter: folder, source file, kind and row count. |
-| `warehouse_jobs` | warehouse | 2 | 2026-12-22T16:26:37.658Z | Scheduled warehouse sync jobs (default: weekly, Friday 03:00): app (empty = all), cron, enabled flag and last run result. |
-| `warehouse_tables` | warehouse | 84 | 2026-12-22T16:26:37.658Z | Registry of warehouse tables with owning app and one-line meaning. |
+| `bigmike_activity` | bigmike | 47868 | 2026-12-25T02:00:15.375Z | Lab audit trail: who did what to which entity and when (a task status change is action=update, entity=issue, detail=status). |
+| `bigmike_agent_revisions` | bigmike | 4230 | 2026-12-25T02:00:15.375Z | History of edits to agent instructions. |
+| `bigmike_agents` | bigmike | 20 | 2026-12-25T02:00:15.375Z | Lab agents (name, role, engine, model, instructions). |
+| `bigmike_cron_jobs` | bigmike | 12 | 2026-12-25T02:00:15.375Z | Scheduled automations and reminders of bigMike (schedule, prompt, last run, status). |
+| `bigmike_cron_runs` | bigmike | 17 | 2026-12-25T02:00:15.375Z | Every execution of a cron job. |
+| `bigmike_decisions` | bigmike | 194 | 2026-12-25T02:00:15.375Z | Owner decisions on tasks in review (approved, replied, sent_back) with date. |
+| `bigmike_drafts` | bigmike | 4 | 2026-12-25T02:00:15.375Z | Unsent composer drafts per chat. |
+| `bigmike_goals` | bigmike | 32 | 2026-12-25T02:00:15.375Z | Company and project goals of the Lab. |
+| `bigmike_issue_comments` | bigmike | 13349 | 2026-12-25T02:00:15.375Z | Every comment and agent report on a Lab task (author, body, created_at). |
+| `bigmike_issue_status_events` | bigmike | 10066 | 2026-12-25T02:00:15.375Z | Status change events of Lab tasks (issue_id, key, actor, at ISO); the source records the field changed, not the new value. |
+| `bigmike_issues` | bigmike | 1008 | 2026-12-25T02:00:15.375Z | Every Lab task (key MIC-n, title, description, status, priority, project, assignee) plus done_at = when it became done. |
+| `bigmike_lab_chat` | bigmike | 20 | 2026-12-25T02:00:15.375Z | Messages of the Lab agent chats. |
+| `bigmike_messages` | bigmike | 8921 | 2026-12-25T02:00:15.375Z | Every chat message, full text, by role (user = the owner, assistant = bigMike), with ts (ISO) and thread_id. |
+| `bigmike_proactive_actions` | bigmike | 801 | 2026-12-25T02:00:15.375Z | Every proactive proposal bigMike made (channel, what, source link, when) and what the owner did with it (accepted, dismissed, completed, expired, ignored), linked to the to-do or the Lab decision it belongs to. |
+| `bigmike_projects` | bigmike | 17 | 2026-12-25T02:00:15.375Z | Lab projects (applications) with folder and status. |
+| `bigmike_routine_runs` | bigmike | 0 | 2026-12-25T02:00:15.375Z | Every routine firing and its outcome. |
+| `bigmike_routines` | bigmike | 6 | 2026-12-25T02:00:15.375Z | Lab routines (scheduled agent work). |
+| `bigmike_runs` | bigmike | 6176 | 2026-12-25T02:00:15.375Z | Every agent run (task, agent, status, start/finish, cost, tokens, summary, result). |
+| `bigmike_threads` | bigmike | 484 | 2026-12-25T02:00:15.375Z | Every bigMike chat thread (title, scope/project, engine, model, created/updated/archived/deleted dates). |
+| `camera_sessions` | camera | 79 | 2026-12-25T02:00:15.492Z | Camera session metadata with AI analysis, questions, and answers |
+| `cucina_bakes` | cucina | 1 | 2026-12-25T02:00:15.477Z | Kitchen app bake diary: one row per bake (recipe, date, start time, elapsed minutes, photo); `data` holds predicted and real values. |
+| `cucina_corrections` | cucina | 1 | 2026-12-25T02:00:15.477Z | Kitchen app flour corrections learned from bakes. |
+| `cucina_flours` | cucina | 0 | 2026-12-25T02:00:15.477Z | Kitchen app custom flours (empty until the owner adds one). |
+| `cucina_meals` | cucina | 0 | 2026-12-25T02:00:15.477Z | Cooked meals log with recipes, servings, and ratings |
+| `cucina_ovens` | cucina | 1 | 2026-12-25T02:00:15.477Z | Kitchen app ovens with their bake profiles. |
+| `cucina_recipes` | cucina | 7 | 2026-12-25T02:00:15.477Z | Kitchen app recipes (dough style, hydration, salt, oil, pieces, oven) from data/app/store.json; `data` holds the full JSON. |
+| `finance_fx_rates` | finance | 3388 | 2026-12-25T02:00:12.378Z | Daily exchange rates to CHF (ECB via frankfurter.dev) for multi-currency conversion. |
+| `finance_imports` | finance | 3 | 2026-12-25T02:00:12.378Z | Metadata audit log of imported statement files, raw uploads, date bounds, and import counts. |
+| `finance_merchants` | finance | 347 | 2026-12-25T02:00:12.378Z | Merchant classification rules mapping raw name patterns to canonical merchant and spending categories. |
+| `finance_overrides` | finance | 35 | 2026-12-25T02:00:12.378Z | Manual per-transaction classification and note overrides that supersede imported classification. |
+| `finance_spending_chf` | finance | 3364 | 2026-12-25T02:00:12.378Z | Convenience view with amounts converted to CHF at daily FX rate, original currency/amount preserved, overrides applied. |
+| `finance_transactions` | finance | 3364 | 2026-12-25T02:00:12.378Z | Atomic ledger transactions across all accounts with classification, direction, and review status. |
+| `finance_transactions_import_revolut` | finance | 2233 | 2026-12-25T02:00:12.378Z | Filtered view of transactions imported from Revolut statement files. |
+| `gantry_chat_messages` | gantry | 386 | 2026-12-25T02:00:19.985Z | Every message of every Gantry chat, full text, with proposals, actions, cost and engine used. |
+| `gantry_chats` | gantry | 94 | 2026-12-25T02:00:19.985Z | One row per Gantry ask-ai chat (active, archived and trash views): title, kind, engine, model, links to requirement and space. |
+| `gantry_requirements` | gantry | 69 | 2026-12-25T02:00:19.985Z | Gantry backlog: one row per requirement, bug or task with state, assignee, dates, description, acceptance criteria and validation history. |
+| `german_sessions` | german | 5 | 2026-12-25T02:00:15.484Z | Study sessions with duration, activity type, topic, and score |
+| `german_vocabulary` | german | 96 | 2026-12-25T02:00:15.484Z | German vocabulary words with translations, examples, and learning status |
+| `health_analysis` | health | 34 | 2026-12-25T02:00:13.626Z | Daily analysis notes (markdown body) in data/analysis, one row per day. |
+| `health_boosts` | health | 1 | 2026-12-25T02:00:13.626Z | Dose-boost schedule entries (start date, dose, interval). |
+| `health_chat_messages` | health | 14 | 2026-12-25T02:00:13.626Z | Messages of the Health chat threads (thread, ts, role, text). |
+| `health_config` | health | 394 | 2026-12-25T02:00:13.626Z | Flattened JSON settings: profile.json, jab_settings.json, personal_trainer_plan.json, integrations.json (credentials/tokens/e-mails dropped), tracker/garmin/today.json, analysis/energy_reserve_params.json. One row per leaf value (file, path, value). |
+| `health_energy_history` | health | 1791 | 2026-12-25T02:00:13.626Z | Energy need per day (bmr_kcal + active_kcal = total_burn_kcal), with weight, intake_kcal and net_deficit_kcal where known. |
+| `health_food_catalog` | health | 82 | 2026-12-25T02:00:13.626Z | Food catalog: per-100 g (or per-label) kcal, protein, carbs and fat of known products, with Nutri-Score and category. |
+| `health_garmin_activities` | health | 520 | 2026-12-25T02:00:13.626Z | Garmin activities (type, duration, distance, heart rate, kcal, training effect). |
+| `health_garmin_daily` | health | 1986 | 2026-12-25T02:00:13.626Z | Garmin daily indicators. |
+| `health_garmin_exercise_sets` | health | 6762 | 2026-12-25T02:00:13.626Z | Every strength set recorded by Garmin (exercise, reps, weight, duration). |
+| `health_garmin_raw_daily` | health | 6429 | 2026-12-25T02:00:13.626Z | Scalar values of the Garmin daily API dumps (tracker/garmin/raw/YYYY-MM/*_stats|sleep|readiness|training_status.json), one row per (date, kind) with the non-null scalar values as a JSON object in `data` (query with json_extract); long time series are not stored. |
+| `health_garmin_training` | health | 1785 | 2026-12-25T02:00:13.626Z | Garmin readiness score and training status per day. |
+| `health_jabs` | health | 13 | 2026-12-25T02:00:13.626Z | Every injection (date, time, dose_mg, site, side effects). |
+| `health_meal_catalog_match` | health | 68 | 2026-12-25T02:00:13.626Z | View linking each meal to the food-catalog products whose name appears in the meal description (meal_row, product, catalog protein/kcal per 100 g). |
+| `health_nutrition` | health | 448 | 2026-12-25T02:00:13.626Z | Every logged meal (date ISO, meal, description, kcal, protein_g, carbs_g, fat_g, notes). CAUTION: meal='daily_total' rows are the day's own total, not a meal: sum meals only (see view health_nutrition_daily). |
+| `health_nutrition_daily` | health | 81 | 2026-12-25T02:00:13.626Z | View: per day sums of the real meals (daily_total rows excluded): kcal, protein_g, carbs_g, fat_g and number of meals. Use it for grams of protein per day. |
+| `health_protein_vs_energy` | health | 81 | 2026-12-25T02:00:13.626Z | View: per day protein_g and kcal eaten next to the energy need (total_burn_kcal) and protein share of the need (kcal*4/need). |
+| `health_side_effects` | health | 0 | 2026-12-25T02:00:13.626Z | Side effects log (symptom, severity, resolution). |
+| `health_tracker_conflicts` | health | 0 | 2026-12-25T02:00:13.626Z | Indicator values that disagreed between devices. |
+| `health_tracker_daily` | health | 2968 | 2026-12-25T02:00:13.626Z | Merged daily wearable indicators (steps, sleep hours, resting HR, distance, weight) with the source of each value. |
+| `health_tracker_devices` | health | 4 | 2026-12-25T02:00:13.626Z | Wearable devices used (Garmin, Xiaomi) with first/last date. |
+| `health_weight` | health | 155 | 2026-12-25T02:00:13.626Z | Body measurements (weight, waist, body fat, muscle, water, circumferences) with source and context; deleted flags removed entries. |
+| `health_weight_outbox` | health | 139 | 2026-12-25T02:00:13.626Z | Weights queued for pushing to Garmin, with the time they were pushed. |
+| `health_workouts` | health | 11 | 2026-12-25T02:00:13.626Z | Strength workouts logged by hand: session, exercise, sets, reps, load, RPE, duration. |
+| `health_xiaomi_activities` | health | 17 | 2026-12-25T02:00:13.626Z | Xiaomi/Zepp activities. |
+| `health_xiaomi_activity_segments` | health | 6161 | 2026-12-25T02:00:13.626Z | Xiaomi/Zepp activity segments (steps, distance, kcal per time span). |
+| `health_xiaomi_body` | health | 75 | 2026-12-25T02:00:13.626Z | Xiaomi scale body measurements. |
+| `health_xiaomi_daily` | health | 1327 | 2026-12-25T02:00:13.626Z | Xiaomi daily indicators (steps, sleep, heart rate). |
+| `health_xiaomi_heartrate_manual` | health | 80 | 2026-12-25T02:00:13.626Z | Heart-rate readings taken manually on the Xiaomi band. |
+| `home_assistant_entities` | home_assistant | 21 | 2026-12-25T02:00:20.166Z | Entity count per domain (light, switch, sensor...) read with GET /api/states |
+| `home_assistant_files` | home_assistant | 0 | 2026-12-25T02:00:20.166Z | Configuration and backup files found in the home-assistant folder: name, size, modified time (never contents) |
+| `home_assistant_instance` | home_assistant | 6 | 2026-12-25T02:00:20.166Z | Key/value summary of the instance configuration (version, time zone, components) and of the local folder (config/backup file count) |
+| `mail_accounts` | mail | 2 | 2026-12-25T02:00:21.830Z | Connected mailboxes (provider, address, status, access level); OAuth tokens are never copied. |
+| `mail_actions_log` | mail | 186 | 2026-12-25T02:00:21.830Z | Log of actions proposed or applied on messages (action, detail JSON, actor, status, undo time). |
+| `mail_classifications` | mail | 35048 | 2026-12-25T02:00:21.830Z | AI/rule classification of messages: category, confidence, source, reason and time. |
+| `mail_drafts` | mail | 0 | 2026-12-25T02:00:21.830Z | Reply drafts prepared for messages (recipient, subject, body, tone, status). |
+| `mail_labels` | mail | 46 | 2026-12-25T02:00:21.830Z | Labels of each mailbox (provider label id, name, system or user kind). |
+| `mail_message_labels` | mail | 0 | 2026-12-25T02:00:21.830Z | Link table message to label (id = message_id:label_id); the source link table is empty, so see mail_messages.label_ids. |
+| `mail_messages` | mail | 35048 | 2026-12-25T02:00:21.830Z | Every email message with real source columns (from_addr, from_email, to_addrs JSON, subject, snippet, received_at ISO, unread, label_ids JSON, size, thread_id, ai_checked); no bodies. |
+| `mail_sync_log` | mail | 4399 | 2026-12-25T02:00:21.830Z | History of the mail app's own Gmail sync runs (trigger, kind, fetched, removed, classified, status, detail). |
+| `mail_sync_state` | mail | 2 | 2026-12-25T02:00:21.830Z | Per-mailbox sync progress (history id, full sync done, last sync time, status, error); page tokens are not copied. |
+| `sync_log` | warehouse | 6236 | 2026-12-25T02:00:21.885Z | Audit log of every warehouse sync run (app, timestamps, row counts, errors, status). |
+| `warehouse_apps` | warehouse | 15 | 2026-12-25T02:00:21.885Z | Registry of every workspace folder: adapter, status (ok, no_structured_data, error, ignored), source paths, last sync, rows, last error and the scan proof. |
+| `warehouse_coverage` | warehouse | 0 | 2026-12-25T02:00:21.885Z | Coverage check result of the last sync: workspace folders without a warehouse_apps entry or with status error (empty = full coverage). |
+| `warehouse_generic_tables` | warehouse | 0 | 2026-12-25T02:00:21.885Z | Tables created by the generic adapter: folder, source file, kind and row count. |
+| `warehouse_jobs` | warehouse | 2 | 2026-12-25T02:00:21.885Z | Scheduled warehouse sync jobs (default: weekly, Friday 03:00): app (empty = all), cron, enabled flag and last run result. |
+| `warehouse_tables` | warehouse | 84 | 2026-12-25T02:00:21.885Z | Registry of warehouse tables with owning app and one-line meaning. |
 
 ## Column Definitions
 
