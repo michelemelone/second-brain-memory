@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1042 | bigMike | in_progress | 2026-12-25 | Apply the accepted agent changes: disable 5, create Marge Simpson and Lionel Hutz | bigmike/lab/MIC-1042.md |
+| MIC-1042 | bigMike | todo | 2026-12-25 | Apply the accepted agent changes: disable 5, create Marge Simpson and Lionel Hutz | bigmike/lab/MIC-1042.md |
 | MIC-1041 | bigMike | todo | 2026-12-25 | Icons for Marge Simpson and Lionel Hutz | bigmike/lab/MIC-1041.md |
 | MIC-1040 | bigMike | done | 2026-12-25 | Hub: disabled agents appear nowhere (list and Hub settings) | bigmike/lab/MIC-1040.md |
 | MIC-1039 | bigMike | done | 2026-12-25 | Remove the intermediate-steps box from the chats; keep only the status line (restore the pre-steps c… | bigmike/lab/MIC-1039.md |
