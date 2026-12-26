@@ -4,8 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1054 | bigMike | todo | 2026-12-26 | MIC-1053 live proof: 20 real agent exchanges after the landed build | bigmike/lab/MIC-1054.md |
-| MIC-1053 | bigMike | todo | 2026-12-26 | Redesign agent-to-agent talk: bigMike orchestrates, nobody stays blocked, never 'did not answer' | bigmike/lab/MIC-1053.md |
+| MIC-1054 | bigMike | in_progress | 2026-12-26 | MIC-1053 live proof: 20 real agent exchanges after the landed build | bigmike/lab/MIC-1054.md |
+| MIC-1053 | bigMike | in_progress | 2026-12-26 | Redesign agent-to-agent talk: bigMike orchestrates, nobody stays blocked, never 'did not answer' | bigmike/lab/MIC-1053.md |
 | MIC-1052 | bigMike | done | 2026-12-26 | bigMike: Lunchlady Doris → Artie Ziff | bigmike/lab/MIC-1052.md |
 | MIC-1051 | Health portal | done | 2026-12-26 | Add Visibility & Privacy controls to Health Settings (hide submenus, pages, and charts including com… | health/lab/MIC-1051.md |
 | MIC-1050 | Health portal | done | 2026-12-26 | Redesign Health Settings as a full bigMike-style settings panel | health/lab/MIC-1050.md |
