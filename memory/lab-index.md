@@ -4,6 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1053 | bigMike | in_progress | 2026-12-26 | Hub agents fail with 'did not answer': accept real answers, fall back to bigMike, fix routing | bigmike/lab/MIC-1053.md |
+| MIC-1052 | bigMike | done | 2026-12-26 | bigMike: Lunchlady Doris → Artie Ziff | bigmike/lab/MIC-1052.md |
 | MIC-1051 | Health portal | done | 2026-12-26 | Add Visibility & Privacy controls to Health Settings (hide submenus, pages, and charts including com… | health/lab/MIC-1051.md |
 | MIC-1050 | Health portal | done | 2026-12-26 | Redesign Health Settings as a full bigMike-style settings panel | health/lab/MIC-1050.md |
 | MIC-1049 | bigMike | done | 2026-12-26 | Mobile home: fix the Projects/Spaces/Agents sheet hidden behind the bottom nav and the floating laye… | bigmike/lab/MIC-1049.md |
