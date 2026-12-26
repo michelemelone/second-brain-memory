@@ -6,7 +6,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-1051 | Health portal | todo | 2026-12-26 | Add Visibility & Privacy controls to Health Settings (hide submenus, pages, and charts including com… | MIC-1051.md |
-| MIC-1050 | Health portal | todo | 2026-12-26 | Redesign Health Settings as a full bigMike-style settings panel | MIC-1050.md |
+| MIC-1050 | Health portal | in_progress | 2026-12-26 | Redesign Health Settings as a full bigMike-style settings panel | MIC-1050.md |
 | MIC-962 | Health portal | done | 2026-12-21 | Switch Health portal AI settings and chat worker to shared @bigmike/ai-settings module | MIC-962.md |
 | MIC-941 | Health portal | done | 2026-12-18 | Use shared attachment picker module in Health portal (after MIC-938) | MIC-941.md |
 | MIC-930 | Health portal | done | 2026-12-18 | Add the shared update banner, changelog and pending indicator to Health portal | MIC-930.md |
