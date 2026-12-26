@@ -7,8 +7,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1051 | Health portal | done | 2026-12-26 | Add Visibility & Privacy controls to Health Settings (hide submenus, pages, and charts including com… | health/lab/MIC-1051.md |
 | MIC-1050 | Health portal | done | 2026-12-26 | Redesign Health Settings as a full bigMike-style settings panel | health/lab/MIC-1050.md |
 | MIC-1049 | bigMike | done | 2026-12-26 | Mobile home: fix the Projects/Spaces/Agents sheet hidden behind the bottom nav and the floating laye… | bigmike/lab/MIC-1049.md |
-| MIC-1048 | bigMike | todo | 2026-12-26 | Hub on the phone shows an empty screen when the open conversation id is not in the list | bigmike/lab/MIC-1048.md |
-| MIC-1047 | bigMike | in_progress | 2026-12-26 | Duties: one clear screen to create a scheduled prompt for an agent | bigmike/lab/MIC-1047.md |
+| MIC-1048 | bigMike | in_progress | 2026-12-26 | Hub on the phone shows an empty screen when the open conversation id is not in the list | bigmike/lab/MIC-1048.md |
+| MIC-1047 | bigMike | done | 2026-12-26 | Duties: one clear screen to create a scheduled prompt for an agent | bigmike/lab/MIC-1047.md |
 | MIC-1046 | bigMike | done | 2026-12-26 | Lab Agents: hide the 5 paused agents from every list, keep their memory and history | bigmike/lab/MIC-1046.md |
 | MIC-1045 | bigMike | done | 2026-12-26 | Hub: remove bigMike from the Hub agent list; keep him on Chat & Code | bigmike/lab/MIC-1045.md |
 | MIC-1044 | mail | done | 2026-12-26 | Mail reply composer: no wrapped buttons, no blocked-content error, a nicer and more visible AI part | bigmike/lab/no-project/MIC-1044.md |
