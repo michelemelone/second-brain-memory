@@ -4,7 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1047 | bigMike | in_progress | 2026-12-26 | Duties: one clear screen to create a scheduled prompt for an agent | bigmike/lab/MIC-1047.md |
+| MIC-1048 | bigMike | todo | 2026-12-26 | Hub on the phone shows an empty screen when the open conversation id is not in the list | bigmike/lab/MIC-1048.md |
+| MIC-1047 | bigMike | todo | 2026-12-26 | Duties: one clear screen to create a scheduled prompt for an agent | bigmike/lab/MIC-1047.md |
 | MIC-1046 | bigMike | in_progress | 2026-12-26 | Lab Agents: hide the 5 paused agents from every list, keep their memory and history | bigmike/lab/MIC-1046.md |
 | MIC-1045 | bigMike | in_progress | 2026-12-26 | Hub: remove bigMike from the Hub agent list; keep him on Chat & Code | bigmike/lab/MIC-1045.md |
 | MIC-1044 | mail | done | 2026-12-26 | Mail reply composer: no wrapped buttons, no blocked-content error, a nicer and more visible AI part | bigmike/lab/no-project/MIC-1044.md |
