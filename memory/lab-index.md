@@ -4,6 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1044 | mail | in_progress | 2026-12-26 | Mail reply composer: no wrapped buttons, no blocked-content error, a nicer and more visible AI part | bigmike/lab/no-project/MIC-1044.md |
+| MIC-1043 | bigMike | todo | 2026-12-26 | Change the displayed titles of four agents | bigmike/lab/MIC-1043.md |
 | MIC-1042 | bigMike | done | 2026-12-25 | Apply the accepted agent changes: disable 5, create Marge Simpson and Lionel Hutz | bigmike/lab/MIC-1042.md |
 | MIC-1041 | bigMike | done | 2026-12-25 | Icons for Marge Simpson and Lionel Hutz | bigmike/lab/MIC-1041.md |
 | MIC-1040 | bigMike | done | 2026-12-25 | Hub: disabled agents appear nowhere (list and Hub settings) | bigmike/lab/MIC-1040.md |
