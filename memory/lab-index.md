@@ -23,7 +23,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1056 | bigMike | done | 2026-12-27 | Autoskill: an agent that cannot do something asks bigMike, learns it as a shared skill and finishes… | bigmike/lab/MIC-1056.md |
 | MIC-1055 | bigMike | done | 2026-12-27 | bigMike: Mr. Burns → Artie Ziff | bigmike/lab/MIC-1055.md |
 | MIC-1054 | bigMike | done | 2026-12-26 | MIC-1053 live proof: 20 real agent exchanges after the landed build | bigmike/lab/MIC-1054.md |
-| MIC-1053 | bigMike | blocked | 2026-12-27 | Redesign agent-to-agent talk: bigMike orchestrates, nobody stays blocked, never 'did not answer' | bigmike/lab/MIC-1053.md |
+| MIC-1053 | bigMike | todo | 2026-12-27 | Redesign agent-to-agent talk: bigMike orchestrates, nobody stays blocked, never 'did not answer' | bigmike/lab/MIC-1053.md |
 | MIC-1052 | bigMike | done | 2026-12-26 | bigMike: Lunchlady Doris → Artie Ziff | bigmike/lab/MIC-1052.md |
 | MIC-1051 | Health portal | done | 2026-12-26 | Add Visibility & Privacy controls to Health Settings (hide submenus, pages, and charts including com… | health/lab/MIC-1051.md |
 | MIC-1050 | Health portal | done | 2026-12-26 | Redesign Health Settings as a full bigMike-style settings panel | health/lab/MIC-1050.md |
