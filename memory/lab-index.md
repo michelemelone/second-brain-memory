@@ -4,10 +4,11 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1073 | bigMike | todo | 2026-12-27 | Live proof of the new agent exchange on the running build | bigmike/lab/MIC-1073.md |
 | MIC-1072 | bigMike | done | 2026-12-27 | MIC-1070: finish 1 open criterion | bigmike/lab/MIC-1072.md |
 | MIC-1071 | bigMike | done | 2026-12-27 | MIC-1053: finish 2 open criteria | bigmike/lab/MIC-1071.md |
 | MIC-1070 | bigMike | blocked | 2026-12-27 | MIC-1030: finish 6 open criteria | bigmike/lab/MIC-1070.md |
-| MIC-1069 | bigMike | done | 2026-12-27 | The Lab chain cannot stall: worktrees build, blocked tasks get split, live proof after landing | bigmike/lab/MIC-1069.md |
+| MIC-1069 | bigMike | in_progress | 2026-12-27 | The Lab chain cannot stall: worktrees build, blocked tasks get split, live proof after landing | bigmike/lab/MIC-1069.md |
 | MIC-1068 | bigMike | todo | 2026-12-27 | End-to-end trial of the new process and fix whatever fails | bigmike/lab/MIC-1068.md |
 | MIC-1067 | bigMike | todo | 2026-12-27 | Doctor: one health check that finds and repairs what is broken | bigmike/lab/MIC-1067.md |
 | MIC-1066 | bigMike | todo | 2026-12-27 | Stop loops: the same tool call or the same error repeated | bigmike/lab/MIC-1066.md |
@@ -23,7 +24,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1056 | bigMike | done | 2026-12-27 | Autoskill: an agent that cannot do something asks bigMike, learns it as a shared skill and finishes… | bigmike/lab/MIC-1056.md |
 | MIC-1055 | bigMike | done | 2026-12-27 | bigMike: Mr. Burns → Artie Ziff | bigmike/lab/MIC-1055.md |
 | MIC-1054 | bigMike | done | 2026-12-26 | MIC-1053 live proof: 20 real agent exchanges after the landed build | bigmike/lab/MIC-1054.md |
-| MIC-1053 | bigMike | blocked | 2026-12-27 | Redesign agent-to-agent talk: bigMike orchestrates, nobody stays blocked, never 'did not answer' | bigmike/lab/MIC-1053.md |
+| MIC-1053 | bigMike | todo | 2026-12-27 | Redesign agent-to-agent talk: bigMike orchestrates, nobody stays blocked, never 'did not answer' | bigmike/lab/MIC-1053.md |
 | MIC-1052 | bigMike | done | 2026-12-26 | bigMike: Lunchlady Doris → Artie Ziff | bigmike/lab/MIC-1052.md |
 | MIC-1051 | Health portal | done | 2026-12-26 | Add Visibility & Privacy controls to Health Settings (hide submenus, pages, and charts including com… | health/lab/MIC-1051.md |
 | MIC-1050 | Health portal | done | 2026-12-26 | Redesign Health Settings as a full bigMike-style settings panel | health/lab/MIC-1050.md |
