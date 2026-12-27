@@ -4,8 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1058 | bigMike | todo | 2026-12-27 | MIC-1056 scratch proof: read a PDF behind a link · 2026-12-27 | bigmike/lab/MIC-1058.md |
 | MIC-1057 | bigMike | todo | 2026-12-27 | No task closes with open criteria: enforce in code, switch the gates on, never close by exhaustion | bigmike/lab/MIC-1057.md |
-| MIC-1056 | bigMike | todo | 2026-12-27 | Autoskill: an agent that cannot do something asks bigMike, learns it as a shared skill and finishes… | bigmike/lab/MIC-1056.md |
+| MIC-1056 | bigMike | in_progress | 2026-12-27 | Autoskill: an agent that cannot do something asks bigMike, learns it as a shared skill and finishes… | bigmike/lab/MIC-1056.md |
 | MIC-1055 | bigMike | done | 2026-12-27 | bigMike: Mr. Burns → Artie Ziff | bigmike/lab/MIC-1055.md |
 | MIC-1054 | bigMike | done | 2026-12-26 | MIC-1053 live proof: 20 real agent exchanges after the landed build | bigmike/lab/MIC-1054.md |
 | MIC-1053 | bigMike | done | 2026-12-27 | Redesign agent-to-agent talk: bigMike orchestrates, nobody stays blocked, never 'did not answer' | bigmike/lab/MIC-1053.md |
