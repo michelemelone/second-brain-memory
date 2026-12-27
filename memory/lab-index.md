@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1072 | bigMike | todo | 2026-12-27 | MIC-1070: finish 1 open criterion | bigmike/lab/MIC-1072.md |
+| MIC-1072 | bigMike | done | 2026-12-27 | MIC-1070: finish 1 open criterion | bigmike/lab/MIC-1072.md |
 | MIC-1071 | bigMike | done | 2026-12-27 | MIC-1053: finish 2 open criteria | bigmike/lab/MIC-1071.md |
 | MIC-1070 | bigMike | blocked | 2026-12-27 | MIC-1030: finish 6 open criteria | bigmike/lab/MIC-1070.md |
 | MIC-1069 | bigMike | done | 2026-12-27 | The Lab chain cannot stall: worktrees build, blocked tasks get split, live proof after landing | bigmike/lab/MIC-1069.md |
