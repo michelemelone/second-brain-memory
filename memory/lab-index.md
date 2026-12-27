@@ -14,7 +14,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1060 | bigMike | todo | 2026-12-27 | Inventory of every Lab and agent feature, procedure and rule: duplicates, contradictions, dead parts… | bigmike/lab/MIC-1060.md |
 | MIC-1059 | bigMike | todo | 2026-12-27 | Lab and agents: one linear process, then the Hermes and OpenClaw pick-ups | bigmike/lab/MIC-1059.md |
 | MIC-1058 | bigMike | done | 2026-12-27 | MIC-1056 scratch proof: read a PDF behind a link · 2026-12-27 | bigmike/lab/MIC-1058.md |
-| MIC-1057 | bigMike | todo | 2026-12-27 | No task closes with open criteria: enforce in code, switch the gates on, never close by exhaustion | bigmike/lab/MIC-1057.md |
+| MIC-1057 | bigMike | in_progress | 2026-12-27 | No task closes with open criteria: enforce in code, switch the gates on, never close by exhaustion | bigmike/lab/MIC-1057.md |
 | MIC-1056 | bigMike | done | 2026-12-27 | Autoskill: an agent that cannot do something asks bigMike, learns it as a shared skill and finishes… | bigmike/lab/MIC-1056.md |
 | MIC-1055 | bigMike | done | 2026-12-27 | bigMike: Mr. Burns → Artie Ziff | bigmike/lab/MIC-1055.md |
 | MIC-1054 | bigMike | done | 2026-12-26 | MIC-1053 live proof: 20 real agent exchanges after the landed build | bigmike/lab/MIC-1054.md |
@@ -36,12 +36,12 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1038 | bigMike | done | 2026-12-25 | Intermediate steps (text before tools, tool lines, Thinking) show live in every chat: prove what eac… | bigmike/lab/MIC-1038.md |
 | MIC-1037 | bigMike | done | 2026-12-24 | Chat keeps its place after rotating the phone (landscape and back) | bigmike/lab/MIC-1037.md |
 | MIC-1036 | bigMike | todo | 2026-12-27 | Hub render cost: React profile, fix 1 s scheduler frames, budget check on the phone | bigmike/lab/MIC-1036.md |
-| MIC-1035 | bigMike | in_progress | 2026-12-27 | Lab Tasks opens instantly: remembered list, one endpoint with ETag, quiet refresh | bigmike/lab/MIC-1035.md |
+| MIC-1035 | bigMike | done | 2026-12-27 | Lab Tasks opens instantly: remembered list, one endpoint with ETag, quiet refresh | bigmike/lab/MIC-1035.md |
 | MIC-1034 | bigMike | done | 2026-12-24 | Chat answers stream live (words as written, reasoning and steps in between) in every bigMike chat | bigmike/lab/MIC-1034.md |
 | MIC-1033 | bigMike | done | 2026-12-24 | Web (Chrome on the phone) shows the bottom bar like the Android app | bigmike/lab/MIC-1033.md |
 | MIC-1032 | bigMike | done | 2026-12-24 | Close the on-screen keyboard when a message is sent (touch devices) | bigmike/lab/MIC-1032.md |
 | MIC-1031 | bigMike | done | 2026-12-24 | Android app: keyboard suggestions missing (captureInput true), fix and publish a new APK | bigmike/lab/MIC-1031.md |
-| MIC-1030 | bigMike | in_progress | 2026-12-27 | Android app became very slow: measure on a phone-sized view, stop reload storms and heavy polling | bigmike/lab/MIC-1030.md |
+| MIC-1030 | bigMike | todo | 2026-12-27 | Android app became very slow: measure on a phone-sized view, stop reload storms and heavy polling | bigmike/lab/MIC-1030.md |
 | MIC-1029 | bigMike | done | 2026-12-23 | A message sent once is processed twice: prove where it comes from, make every send idempotent, catch… | bigmike/lab/MIC-1029.md |
 | MIC-1028 | bigMike | done | 2026-12-23 | bigMike: An agent runs with an older rules version [defect bigmike:bigmike-rules-version] | bigmike/lab/MIC-1028.md |
 | MIC-1027 | bigMike | done | 2026-12-23 | bigMike: Many Lab runs are failing [defect bigmike:bigmike-failed-runs] | bigmike/lab/MIC-1027.md |
