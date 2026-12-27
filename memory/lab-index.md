@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1073 | bigMike | todo | 2026-12-27 | Live proof of the new agent exchange on the running build | bigmike/lab/MIC-1073.md |
+| MIC-1073 | bigMike | done | 2026-12-27 | Live proof of the new agent exchange on the running build | bigmike/lab/MIC-1073.md |
 | MIC-1072 | bigMike | done | 2026-12-27 | MIC-1070: finish 1 open criterion | bigmike/lab/MIC-1072.md |
 | MIC-1071 | bigMike | done | 2026-12-27 | MIC-1053: finish 2 open criteria | bigmike/lab/MIC-1071.md |
 | MIC-1070 | bigMike | blocked | 2026-12-27 | MIC-1030: finish 6 open criteria | bigmike/lab/MIC-1070.md |
