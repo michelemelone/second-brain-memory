@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1055 | bigMike | todo | 2026-12-27 | bigMike: Mr. Burns → Artie Ziff | bigmike/lab/MIC-1055.md |
 | MIC-1054 | bigMike | done | 2026-12-26 | MIC-1053 live proof: 20 real agent exchanges after the landed build | bigmike/lab/MIC-1054.md |
 | MIC-1053 | bigMike | done | 2026-12-26 | Redesign agent-to-agent talk: bigMike orchestrates, nobody stays blocked, never 'did not answer' | bigmike/lab/MIC-1053.md |
 | MIC-1052 | bigMike | done | 2026-12-26 | bigMike: Lunchlady Doris → Artie Ziff | bigmike/lab/MIC-1052.md |
