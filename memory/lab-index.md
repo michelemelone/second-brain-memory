@@ -8,7 +8,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1113 | bigMike | done | 2026-12-28 | MIC-1112: finish 5 open criteria | bigmike/lab/MIC-1113.md |
 | MIC-1112 | bigMike | done | 2026-12-28 | MIC-1111: finish 5 open criteria | bigmike/lab/MIC-1112.md |
 | MIC-1111 | bigMike | done | 2026-12-28 | MIC-1110: finish 5 open criteria | bigmike/lab/MIC-1111.md |
-| MIC-1110 | bigMike | todo | 2026-12-28 | MIC-1109: finish 5 open criteria | bigmike/lab/MIC-1110.md |
+| MIC-1110 | bigMike | done | 2026-12-28 | MIC-1109: finish 5 open criteria | bigmike/lab/MIC-1110.md |
 | MIC-1109 | bigMike | todo | 2026-12-28 | MIC-1068: finish 5 open criteria | bigmike/lab/MIC-1109.md |
 | MIC-1107 | bigMike | done | 2026-12-28 | MIC-1106: finish 4 open criteria | bigmike/lab/MIC-1107.md |
 | MIC-1106 | bigMike | done | 2026-12-28 | MIC-1104: finish 4 open criteria | bigmike/lab/MIC-1106.md |
