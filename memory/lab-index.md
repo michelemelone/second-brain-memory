@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1134 | bigMike | todo | 2026-12-28 | MIC-1122: finish 5 open criteria | bigmike/lab/MIC-1134.md |
+| MIC-1134 | bigMike | in_progress | 2026-12-28 | MIC-1122: finish 5 open criteria | bigmike/lab/MIC-1134.md |
 | MIC-1122 | bigMike | blocked | 2026-12-28 | MIC-1083: finish 5 open criteria | bigmike/lab/MIC-1122.md |
 | MIC-1121 | cucina | done | 2026-12-28 | MIC-1094: finish 5 open criteria | bigmike/lab/no-project/MIC-1121.md |
 | MIC-1120 | bigMike | done | 2026-12-28 | MIC-1119: finish 5 open criteria | bigmike/lab/MIC-1120.md |
