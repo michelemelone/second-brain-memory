@@ -40,7 +40,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1083 | bigMike | todo | 2026-12-28 | Chat: ask for the password of a protected PDF and never send a message without its failed attachment | bigmike/lab/MIC-1083.md |
 | MIC-1082 | bigMike | done | 2026-12-28 | Heavy runner: cap vitest workers and wait for free memory before a test run | bigmike/lab/MIC-1082.md |
 | MIC-1081 | bigMike | done | 2026-12-28 | Heavy runner: never leave orphan vitest/test processes after a stopped run or restart | bigmike/lab/MIC-1081.md |
-| MIC-1079 | bigMike | todo | 2026-12-28 | bigMike mobile: chat sidebar drawer fits the screen, names and buttons readable | bigmike/lab/MIC-1079.md |
+| MIC-1079 | bigMike | in_progress | 2026-12-28 | bigMike mobile: chat sidebar drawer fits the screen, names and buttons readable | bigmike/lab/MIC-1079.md |
 | MIC-1078 | bigMike | done | 2026-12-28 | bigMike mobile: folder context menu stays inside the visible screen | bigmike/lab/MIC-1078.md |
 | MIC-1077 | bigMike | done | 2026-12-28 | MIC-1070: read first phone perf-probe samples after a625b539 · 2026-12-28 | bigmike/lab/MIC-1077.md |
 | MIC-1076 | bigMike | done | 2026-12-28 | MIC-1069: finish 5 open criteria | bigmike/lab/MIC-1076.md |
