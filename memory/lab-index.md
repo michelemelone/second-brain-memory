@@ -26,7 +26,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1099 | bigMike | done | 2026-12-28 | MIC-1097: finish 3 open criteria | bigmike/lab/MIC-1099.md |
 | MIC-1098 | bigMike | done | 2026-12-28 | MIC-1091: finish 4 open criteria | bigmike/lab/MIC-1098.md |
 | MIC-1097 | bigMike | done | 2026-12-28 | MIC-1082: finish 3 open criteria | bigmike/lab/MIC-1097.md |
-| MIC-1094 | cucina | todo | 2026-12-28 | Kitchen skills: meal-plan, recipe, dough-planning, sourdough-care, kitchen-equipment, kitchen-journa… | bigmike/lab/no-project/MIC-1094.md |
+| MIC-1094 | cucina | done | 2026-12-28 | Kitchen skills: meal-plan, recipe, dough-planning, sourdough-care, kitchen-equipment, kitchen-journa… | bigmike/lab/no-project/MIC-1094.md |
 | MIC-1093 | bigMike | done | 2026-12-28 | Centralize every Claude-only skill into the one library (phase 2) | bigmike/lab/MIC-1093.md |
 | MIC-1092 | bigMike | done | 2026-12-28 | Skills library: category field, checks and per-project priority (phase 1) | bigmike/lab/MIC-1092.md |
 | MIC-1091 | bigMike | done | 2026-12-28 | MIC-1087: finish 4 open criteria | bigmike/lab/MIC-1091.md |
@@ -37,7 +37,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1086 | bigMike | done | 2026-12-28 | MIC-1064: finish 4 open criteria | bigmike/lab/MIC-1086.md |
 | MIC-1085 | bigMike | done | 2026-12-28 | Personal reminders never become Lab tasks | bigmike/lab/MIC-1085.md |
 | MIC-1084 | Health portal | cancelled | 2026-12-28 | Health: No gym session logged this week | health/lab/MIC-1084.md |
-| MIC-1083 | bigMike | in_progress | 2026-12-28 | Chat: ask for the password of a protected PDF and never send a message without its failed attachment | bigmike/lab/MIC-1083.md |
+| MIC-1083 | bigMike | todo | 2026-12-28 | Chat: ask for the password of a protected PDF and never send a message without its failed attachment | bigmike/lab/MIC-1083.md |
 | MIC-1082 | bigMike | done | 2026-12-28 | Heavy runner: cap vitest workers and wait for free memory before a test run | bigmike/lab/MIC-1082.md |
 | MIC-1081 | bigMike | done | 2026-12-28 | Heavy runner: never leave orphan vitest/test processes after a stopped run or restart | bigmike/lab/MIC-1081.md |
 | MIC-1079 | bigMike | todo | 2026-12-28 | bigMike mobile: chat sidebar drawer fits the screen, names and buttons readable | bigmike/lab/MIC-1079.md |
