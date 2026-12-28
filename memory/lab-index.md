@@ -4,11 +4,12 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1090 | bigMike | todo | 2026-12-28 | MIC-1085: finish 4 open criteria | bigmike/lab/MIC-1090.md |
 | MIC-1089 | bigMike | todo | 2026-12-28 | bigMike: Lisa → bigMike | bigmike/lab/MIC-1089.md |
 | MIC-1088 | bigMike | todo | 2026-12-28 | MIC-1086: finish 4 open criteria | bigmike/lab/MIC-1088.md |
 | MIC-1087 | bigMike | in_progress | 2026-12-28 | MIC-1078: finish 4 open criteria | bigmike/lab/MIC-1087.md |
 | MIC-1086 | bigMike | todo | 2026-12-28 | MIC-1064: finish 4 open criteria | bigmike/lab/MIC-1086.md |
-| MIC-1085 | bigMike | in_progress | 2026-12-28 | Personal reminders never become Lab tasks | bigmike/lab/MIC-1085.md |
+| MIC-1085 | bigMike | blocked | 2026-12-28 | Personal reminders never become Lab tasks | bigmike/lab/MIC-1085.md |
 | MIC-1084 | Health portal | cancelled | 2026-12-28 | Health: No gym session logged this week | health/lab/MIC-1084.md |
 | MIC-1082 | bigMike | todo | 2026-12-28 | Heavy runner: cap vitest workers and wait for free memory before a test run | bigmike/lab/MIC-1082.md |
 | MIC-1081 | bigMike | done | 2026-12-28 | Heavy runner: never leave orphan vitest/test processes after a stopped run or restart | bigmike/lab/MIC-1081.md |
@@ -39,7 +40,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1056 | bigMike | done | 2026-12-27 | Autoskill: an agent that cannot do something asks bigMike, learns it as a shared skill and finishes… | bigmike/lab/MIC-1056.md |
 | MIC-1055 | bigMike | done | 2026-12-27 | bigMike: Mr. Burns → Artie Ziff | bigmike/lab/MIC-1055.md |
 | MIC-1054 | bigMike | done | 2026-12-26 | MIC-1053 live proof: 20 real agent exchanges after the landed build | bigmike/lab/MIC-1054.md |
-| MIC-1053 | bigMike | needs_input | 2026-12-28 | Redesign agent-to-agent talk: bigMike orchestrates, nobody stays blocked, never 'did not answer' | bigmike/lab/MIC-1053.md |
+| MIC-1053 | bigMike | todo | 2026-12-28 | Redesign agent-to-agent talk: bigMike orchestrates, nobody stays blocked, never 'did not answer' | bigmike/lab/MIC-1053.md |
 | MIC-1052 | bigMike | done | 2026-12-26 | bigMike: Lunchlady Doris → Artie Ziff | bigmike/lab/MIC-1052.md |
 | MIC-1051 | Health portal | done | 2026-12-26 | Add Visibility & Privacy controls to Health Settings (hide submenus, pages, and charts including com… | health/lab/MIC-1051.md |
 | MIC-1050 | Health portal | done | 2026-12-26 | Redesign Health Settings as a full bigMike-style settings panel | health/lab/MIC-1050.md |
