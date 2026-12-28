@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1086 | bigMike | todo | 2026-12-28 | MIC-1064: finish 4 open criteria | bigmike/lab/MIC-1086.md |
 | MIC-1085 | bigMike | in_progress | 2026-12-28 | Personal reminders never become Lab tasks | bigmike/lab/MIC-1085.md |
 | MIC-1084 | Health portal | cancelled | 2026-12-28 | Health: No gym session logged this week | health/lab/MIC-1084.md |
 | MIC-1082 | bigMike | todo | 2026-12-28 | Heavy runner: cap vitest workers and wait for free memory before a test run | bigmike/lab/MIC-1082.md |
@@ -24,12 +25,12 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1067 | bigMike | todo | 2026-12-27 | Doctor: one health check that finds and repairs what is broken | bigmike/lab/MIC-1067.md |
 | MIC-1066 | bigMike | todo | 2026-12-27 | Stop loops: the same tool call or the same error repeated | bigmike/lab/MIC-1066.md |
 | MIC-1065 | bigMike | todo | 2026-12-27 | Standing orders: what each agent does by itself, and when it asks the owner | bigmike/lab/MIC-1065.md |
-| MIC-1064 | bigMike | in_progress | 2026-12-28 | Write while an agent works and change its course without waiting for the end | bigmike/lab/MIC-1064.md |
+| MIC-1064 | bigMike | blocked | 2026-12-28 | Write while an agent works and change its course without waiting for the end | bigmike/lab/MIC-1064.md |
 | MIC-1063 | bigMike | done | 2026-12-28 | Stuck tasks are visible, each with why and one button to unblock it | bigmike/lab/MIC-1063.md |
 | MIC-1062 | bigMike | done | 2026-12-27 | Task lifecycle: ready before it starts, split when too big, done only with proof judged by another m… | bigmike/lab/MIC-1062.md |
 | MIC-1061 | bigMike | done | 2026-12-27 | Clean up what the inventory shows: merge duplicates, remove dead procedures, shorten the rules | bigmike/lab/MIC-1061.md |
 | MIC-1060 | bigMike | done | 2026-12-27 | Inventory of every Lab and agent feature, procedure and rule: duplicates, contradictions, dead parts… | bigmike/lab/MIC-1060.md |
-| MIC-1059 | bigMike | in_progress | 2026-12-28 | Lab and agents: one linear process, then the Hermes and OpenClaw pick-ups | bigmike/lab/MIC-1059.md |
+| MIC-1059 | bigMike | in_review | 2026-12-28 | Lab and agents: one linear process, then the Hermes and OpenClaw pick-ups | bigmike/lab/MIC-1059.md |
 | MIC-1058 | bigMike | done | 2026-12-27 | MIC-1056 scratch proof: read a PDF behind a link · 2026-12-27 | bigmike/lab/MIC-1058.md |
 | MIC-1057 | bigMike | done | 2026-12-27 | No task closes with open criteria: enforce in code, switch the gates on, never close by exhaustion | bigmike/lab/MIC-1057.md |
 | MIC-1056 | bigMike | done | 2026-12-27 | Autoskill: an agent that cannot do something asks bigMike, learns it as a shared skill and finishes… | bigmike/lab/MIC-1056.md |
