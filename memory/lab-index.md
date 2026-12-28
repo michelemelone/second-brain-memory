@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1121 | cucina | done | 2026-12-28 | MIC-1094: finish 5 open criteria | bigmike/lab/no-project/MIC-1121.md |
 | MIC-1120 | bigMike | done | 2026-12-28 | MIC-1119: finish 5 open criteria | bigmike/lab/MIC-1120.md |
 | MIC-1119 | bigMike | done | 2026-12-28 | MIC-1092: finish 5 open criteria | bigmike/lab/MIC-1119.md |
 | MIC-1118 | bigMike | cancelled | 2026-12-28 | [scratch] MIC-1109 blocked-by-backlog test | bigmike/lab/MIC-1118.md |
@@ -25,6 +26,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1099 | bigMike | done | 2026-12-28 | MIC-1097: finish 3 open criteria | bigmike/lab/MIC-1099.md |
 | MIC-1098 | bigMike | done | 2026-12-28 | MIC-1091: finish 4 open criteria | bigmike/lab/MIC-1098.md |
 | MIC-1097 | bigMike | done | 2026-12-28 | MIC-1082: finish 3 open criteria | bigmike/lab/MIC-1097.md |
+| MIC-1094 | cucina | todo | 2026-12-28 | Kitchen skills: meal-plan, recipe, dough-planning, sourdough-care, kitchen-equipment, kitchen-journa… | bigmike/lab/no-project/MIC-1094.md |
 | MIC-1093 | bigMike | done | 2026-12-28 | Centralize every Claude-only skill into the one library (phase 2) | bigmike/lab/MIC-1093.md |
 | MIC-1092 | bigMike | done | 2026-12-28 | Skills library: category field, checks and per-project priority (phase 1) | bigmike/lab/MIC-1092.md |
 | MIC-1091 | bigMike | done | 2026-12-28 | MIC-1087: finish 4 open criteria | bigmike/lab/MIC-1091.md |
