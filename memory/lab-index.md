@@ -4,23 +4,24 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1106 | bigMike | todo | 2026-12-28 | MIC-1104: finish 4 open criteria | bigmike/lab/MIC-1106.md |
 | MIC-1105 | bigMike | in_progress | 2026-12-28 | MIC-1103: finish 3 open criteria | bigmike/lab/MIC-1105.md |
-| MIC-1104 | bigMike | in_progress | 2026-12-28 | MIC-1101: finish 4 open criteria | bigmike/lab/MIC-1104.md |
+| MIC-1104 | bigMike | blocked | 2026-12-28 | MIC-1101: finish 4 open criteria | bigmike/lab/MIC-1104.md |
 | MIC-1103 | bigMike | in_progress | 2026-12-28 | MIC-1100: finish 3 open criteria | bigmike/lab/MIC-1103.md |
 | MIC-1102 | bigMike | done | 2026-12-28 | MIC-1099: finish 3 open criteria | bigmike/lab/MIC-1102.md |
-| MIC-1101 | bigMike | in_progress | 2026-12-28 | MIC-1098: finish 4 open criteria | bigmike/lab/MIC-1101.md |
+| MIC-1101 | bigMike | in_review | 2026-12-28 | MIC-1098: finish 4 open criteria | bigmike/lab/MIC-1101.md |
 | MIC-1100 | bigMike | in_progress | 2026-12-28 | MIC-1067: finish 3 open criteria | bigmike/lab/MIC-1100.md |
 | MIC-1099 | bigMike | todo | 2026-12-28 | MIC-1097: finish 3 open criteria | bigmike/lab/MIC-1099.md |
-| MIC-1098 | bigMike | in_progress | 2026-12-28 | MIC-1091: finish 4 open criteria | bigmike/lab/MIC-1098.md |
+| MIC-1098 | bigMike | in_review | 2026-12-28 | MIC-1091: finish 4 open criteria | bigmike/lab/MIC-1098.md |
 | MIC-1097 | bigMike | todo | 2026-12-28 | MIC-1082: finish 3 open criteria | bigmike/lab/MIC-1097.md |
 | MIC-1096 | bigMike | todo | 2026-12-28 | Skills pilot: end-to-end trial in Kitchen and verdict on phase 6 (phase 5) | bigmike/lab/MIC-1096.md |
 | MIC-1095 | bigMike | todo | 2026-12-28 | Hub: Kitchen as a project answered by bigMike (phase 4, pilot) | bigmike/lab/MIC-1095.md |
 | MIC-1094 | cucina | todo | 2026-12-28 | Kitchen skills: meal-plan, recipe, dough-planning, sourdough-care, kitchen-equipment, kitchen-journa… | bigmike/lab/no-project/MIC-1094.md |
 | MIC-1093 | bigMike | todo | 2026-12-28 | Centralize every Claude-only skill into the one library (phase 2) | bigmike/lab/MIC-1093.md |
-| MIC-1091 | bigMike | in_progress | 2026-12-28 | MIC-1087: finish 4 open criteria | bigmike/lab/MIC-1091.md |
+| MIC-1091 | bigMike | in_review | 2026-12-28 | MIC-1087: finish 4 open criteria | bigmike/lab/MIC-1091.md |
 | MIC-1090 | bigMike | done | 2026-12-28 | MIC-1085: finish 4 open criteria | bigmike/lab/MIC-1090.md |
 | MIC-1088 | bigMike | done | 2026-12-28 | MIC-1086: finish 4 open criteria | bigmike/lab/MIC-1088.md |
-| MIC-1087 | bigMike | in_progress | 2026-12-28 | MIC-1078: finish 4 open criteria | bigmike/lab/MIC-1087.md |
+| MIC-1087 | bigMike | in_review | 2026-12-28 | MIC-1078: finish 4 open criteria | bigmike/lab/MIC-1087.md |
 | MIC-1086 | bigMike | done | 2026-12-28 | MIC-1064: finish 4 open criteria | bigmike/lab/MIC-1086.md |
 | MIC-1085 | bigMike | done | 2026-12-28 | Personal reminders never become Lab tasks | bigmike/lab/MIC-1085.md |
 | MIC-1084 | Health portal | cancelled | 2026-12-28 | Health: No gym session logged this week | health/lab/MIC-1084.md |
@@ -28,7 +29,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1081 | bigMike | done | 2026-12-28 | Heavy runner: never leave orphan vitest/test processes after a stopped run or restart | bigmike/lab/MIC-1081.md |
 | MIC-1080 | bigMike | todo | 2026-12-28 | bigMike mobile: audit every view for cut or hidden text and buttons | bigmike/lab/MIC-1080.md |
 | MIC-1079 | bigMike | todo | 2026-12-28 | bigMike mobile: chat sidebar drawer fits the screen, names and buttons readable | bigmike/lab/MIC-1079.md |
-| MIC-1078 | bigMike | in_progress | 2026-12-28 | bigMike mobile: folder context menu stays inside the visible screen | bigmike/lab/MIC-1078.md |
+| MIC-1078 | bigMike | in_review | 2026-12-28 | bigMike mobile: folder context menu stays inside the visible screen | bigmike/lab/MIC-1078.md |
 | MIC-1077 | bigMike | done | 2026-12-28 | MIC-1070: read first phone perf-probe samples after a625b539 · 2026-12-28 | bigmike/lab/MIC-1077.md |
 | MIC-1076 | bigMike | done | 2026-12-28 | MIC-1069: finish 5 open criteria | bigmike/lab/MIC-1076.md |
 | MIC-1075 | bigMike | done | 2026-12-28 | MIC-1063: finish 4 open criteria | bigmike/lab/MIC-1075.md |
