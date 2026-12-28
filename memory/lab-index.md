@@ -19,18 +19,18 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1073 | bigMike | done | 2026-12-27 | Live proof of the new agent exchange on the running build | bigmike/lab/MIC-1073.md |
 | MIC-1072 | bigMike | done | 2026-12-27 | MIC-1070: finish 1 open criterion | bigmike/lab/MIC-1072.md |
 | MIC-1071 | bigMike | done | 2026-12-27 | MIC-1053: finish 2 open criteria | bigmike/lab/MIC-1071.md |
-| MIC-1070 | bigMike | todo | 2026-12-28 | MIC-1030: finish 6 open criteria | bigmike/lab/MIC-1070.md |
+| MIC-1070 | bigMike | needs_input | 2026-12-28 | MIC-1030: finish 6 open criteria | bigmike/lab/MIC-1070.md |
 | MIC-1069 | bigMike | todo | 2026-12-28 | The Lab chain cannot stall: worktrees build, blocked tasks get split, live proof after landing | bigmike/lab/MIC-1069.md |
 | MIC-1068 | bigMike | todo | 2026-12-27 | End-to-end trial of the new process and fix whatever fails | bigmike/lab/MIC-1068.md |
 | MIC-1067 | bigMike | todo | 2026-12-27 | Doctor: one health check that finds and repairs what is broken | bigmike/lab/MIC-1067.md |
 | MIC-1066 | bigMike | todo | 2026-12-27 | Stop loops: the same tool call or the same error repeated | bigmike/lab/MIC-1066.md |
 | MIC-1065 | bigMike | todo | 2026-12-27 | Standing orders: what each agent does by itself, and when it asks the owner | bigmike/lab/MIC-1065.md |
-| MIC-1064 | bigMike | blocked | 2026-12-28 | Write while an agent works and change its course without waiting for the end | bigmike/lab/MIC-1064.md |
+| MIC-1064 | bigMike | todo | 2026-12-28 | Write while an agent works and change its course without waiting for the end | bigmike/lab/MIC-1064.md |
 | MIC-1063 | bigMike | done | 2026-12-28 | Stuck tasks are visible, each with why and one button to unblock it | bigmike/lab/MIC-1063.md |
 | MIC-1062 | bigMike | done | 2026-12-27 | Task lifecycle: ready before it starts, split when too big, done only with proof judged by another m… | bigmike/lab/MIC-1062.md |
 | MIC-1061 | bigMike | done | 2026-12-27 | Clean up what the inventory shows: merge duplicates, remove dead procedures, shorten the rules | bigmike/lab/MIC-1061.md |
 | MIC-1060 | bigMike | done | 2026-12-27 | Inventory of every Lab and agent feature, procedure and rule: duplicates, contradictions, dead parts… | bigmike/lab/MIC-1060.md |
-| MIC-1059 | bigMike | in_review | 2026-12-28 | Lab and agents: one linear process, then the Hermes and OpenClaw pick-ups | bigmike/lab/MIC-1059.md |
+| MIC-1059 | bigMike | todo | 2026-12-28 | Lab and agents: one linear process, then the Hermes and OpenClaw pick-ups | bigmike/lab/MIC-1059.md |
 | MIC-1058 | bigMike | done | 2026-12-27 | MIC-1056 scratch proof: read a PDF behind a link · 2026-12-27 | bigmike/lab/MIC-1058.md |
 | MIC-1057 | bigMike | done | 2026-12-27 | No task closes with open criteria: enforce in code, switch the gates on, never close by exhaustion | bigmike/lab/MIC-1057.md |
 | MIC-1056 | bigMike | done | 2026-12-27 | Autoskill: an agent that cannot do something asks bigMike, learns it as a shared skill and finishes… | bigmike/lab/MIC-1056.md |
@@ -59,7 +59,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1033 | bigMike | done | 2026-12-24 | Web (Chrome on the phone) shows the bottom bar like the Android app | bigmike/lab/MIC-1033.md |
 | MIC-1032 | bigMike | done | 2026-12-24 | Close the on-screen keyboard when a message is sent (touch devices) | bigmike/lab/MIC-1032.md |
 | MIC-1031 | bigMike | done | 2026-12-24 | Android app: keyboard suggestions missing (captureInput true), fix and publish a new APK | bigmike/lab/MIC-1031.md |
-| MIC-1030 | bigMike | todo | 2026-12-28 | Android app became very slow: measure on a phone-sized view, stop reload storms and heavy polling | bigmike/lab/MIC-1030.md |
+| MIC-1030 | bigMike | in_review | 2026-12-28 | Android app became very slow: measure on a phone-sized view, stop reload storms and heavy polling | bigmike/lab/MIC-1030.md |
 | MIC-1029 | bigMike | done | 2026-12-23 | A message sent once is processed twice: prove where it comes from, make every send idempotent, catch… | bigmike/lab/MIC-1029.md |
 | MIC-1028 | bigMike | done | 2026-12-23 | bigMike: An agent runs with an older rules version [defect bigmike:bigmike-rules-version] | bigmike/lab/MIC-1028.md |
 | MIC-1027 | bigMike | done | 2026-12-23 | bigMike: Many Lab runs are failing [defect bigmike:bigmike-failed-runs] | bigmike/lab/MIC-1027.md |
