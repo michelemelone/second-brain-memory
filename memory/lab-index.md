@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1097 | bigMike | in_progress | 2026-12-28 | MIC-1082: finish 3 open criteria | bigmike/lab/MIC-1097.md |
+| MIC-1097 | bigMike | todo | 2026-12-28 | MIC-1082: finish 3 open criteria | bigmike/lab/MIC-1097.md |
 | MIC-1096 | bigMike | todo | 2026-12-28 | Skills pilot: end-to-end trial in Kitchen and verdict on phase 6 (phase 5) | bigmike/lab/MIC-1096.md |
 | MIC-1095 | bigMike | todo | 2026-12-28 | Hub: Kitchen as a project answered by bigMike (phase 4, pilot) | bigmike/lab/MIC-1095.md |
 | MIC-1094 | cucina | todo | 2026-12-28 | Kitchen skills: meal-plan, recipe, dough-planning, sourdough-care, kitchen-equipment, kitchen-journa… | bigmike/lab/no-project/MIC-1094.md |
@@ -16,7 +16,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1086 | bigMike | done | 2026-12-28 | MIC-1064: finish 4 open criteria | bigmike/lab/MIC-1086.md |
 | MIC-1085 | bigMike | todo | 2026-12-28 | Personal reminders never become Lab tasks | bigmike/lab/MIC-1085.md |
 | MIC-1084 | Health portal | cancelled | 2026-12-28 | Health: No gym session logged this week | health/lab/MIC-1084.md |
-| MIC-1082 | bigMike | in_progress | 2026-12-28 | Heavy runner: cap vitest workers and wait for free memory before a test run | bigmike/lab/MIC-1082.md |
+| MIC-1082 | bigMike | todo | 2026-12-28 | Heavy runner: cap vitest workers and wait for free memory before a test run | bigmike/lab/MIC-1082.md |
 | MIC-1081 | bigMike | done | 2026-12-28 | Heavy runner: never leave orphan vitest/test processes after a stopped run or restart | bigmike/lab/MIC-1081.md |
 | MIC-1080 | bigMike | todo | 2026-12-28 | bigMike mobile: audit every view for cut or hidden text and buttons | bigmike/lab/MIC-1080.md |
 | MIC-1079 | bigMike | todo | 2026-12-28 | bigMike mobile: chat sidebar drawer fits the screen, names and buttons readable | bigmike/lab/MIC-1079.md |
