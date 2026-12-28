@@ -14,7 +14,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1127 | bigMike | todo | 2026-12-28 | Phase 6.4: Hub and chat threads move under projects | bigmike/lab/MIC-1127.md |
 | MIC-1126 | bigMike | todo | 2026-12-28 | Phase 6.3: one executor, every Lab task is done by bigMike | bigmike/lab/MIC-1126.md |
 | MIC-1125 | bigMike | done | 2026-12-28 | Phase 6.2: every project has its skills and shows in the Hub | bigmike/lab/MIC-1125.md |
-| MIC-1124 | bigMike | todo | 2026-12-28 | Phase 6.1: the knowledge of every agent becomes skills | bigmike/lab/MIC-1124.md |
+| MIC-1124 | bigMike | done | 2026-12-28 | Phase 6.1: the knowledge of every agent becomes skills | bigmike/lab/MIC-1124.md |
 | MIC-1123 | bigMike | in_progress | 2026-12-28 | One agent: bigMike only, every agent becomes a skill (umbrella) | bigmike/lab/MIC-1123.md |
 | MIC-1122 | bigMike | done | 2026-12-28 | MIC-1083: finish 5 open criteria | bigmike/lab/MIC-1122.md |
 | MIC-1121 | cucina | done | 2026-12-28 | MIC-1094: finish 5 open criteria | bigmike/lab/no-project/MIC-1121.md |
