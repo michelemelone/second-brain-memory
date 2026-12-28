@@ -11,13 +11,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1132 | bigMike | done | 2026-12-28 | Phase 6.9: Lab clean-up | bigmike/lab/MIC-1132.md |
 | MIC-1131 | bigMike | done | 2026-12-28 | Phase 6.8: new skills (mail triage, daily brief, price compare, archive, ...) | bigmike/lab/MIC-1131.md |
 | MIC-1130 | bigMike | todo | 2026-12-28 | Phase 6.7: retire the agent code paths, rules and docs | bigmike/lab/MIC-1130.md |
-| MIC-1129 | bigMike | blocked | 2026-12-28 | Phase 6.6: remove every agent list, picker and avatar from the UI | bigmike/lab/MIC-1129.md |
+| MIC-1129 | bigMike | done | 2026-12-28 | Phase 6.6: remove every agent list, picker and avatar from the UI | bigmike/lab/MIC-1129.md |
 | MIC-1128 | bigMike | done | 2026-12-28 | Phase 6.5: memory, duties and routines move to bigMike | bigmike/lab/MIC-1128.md |
 | MIC-1127 | bigMike | done | 2026-12-28 | Phase 6.4: Hub and chat threads move under projects | bigmike/lab/MIC-1127.md |
 | MIC-1126 | bigMike | done | 2026-12-28 | Phase 6.3: one executor, every Lab task is done by bigMike | bigmike/lab/MIC-1126.md |
 | MIC-1125 | bigMike | done | 2026-12-28 | Phase 6.2: every project has its skills and shows in the Hub | bigmike/lab/MIC-1125.md |
 | MIC-1124 | bigMike | done | 2026-12-28 | Phase 6.1: the knowledge of every agent becomes skills | bigmike/lab/MIC-1124.md |
-| MIC-1123 | bigMike | in_review | 2026-12-28 | One agent: bigMike only, every agent becomes a skill (umbrella) | bigmike/lab/MIC-1123.md |
+| MIC-1123 | bigMike | todo | 2026-12-28 | One agent: bigMike only, every agent becomes a skill (umbrella) | bigmike/lab/MIC-1123.md |
 | MIC-1122 | bigMike | done | 2026-12-28 | MIC-1083: finish 5 open criteria | bigmike/lab/MIC-1122.md |
 | MIC-1121 | cucina | done | 2026-12-28 | MIC-1094: finish 5 open criteria | bigmike/lab/no-project/MIC-1121.md |
 | MIC-1120 | bigMike | done | 2026-12-28 | MIC-1119: finish 5 open criteria | bigmike/lab/MIC-1120.md |
