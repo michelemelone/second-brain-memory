@@ -35,7 +35,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1067 | bigMike | todo | 2026-12-27 | Doctor: one health check that finds and repairs what is broken | bigmike/lab/MIC-1067.md |
 | MIC-1066 | bigMike | todo | 2026-12-27 | Stop loops: the same tool call or the same error repeated | bigmike/lab/MIC-1066.md |
 | MIC-1065 | bigMike | todo | 2026-12-27 | Standing orders: what each agent does by itself, and when it asks the owner | bigmike/lab/MIC-1065.md |
-| MIC-1064 | bigMike | todo | 2026-12-28 | Write while an agent works and change its course without waiting for the end | bigmike/lab/MIC-1064.md |
+| MIC-1064 | bigMike | done | 2026-12-28 | Write while an agent works and change its course without waiting for the end | bigmike/lab/MIC-1064.md |
 | MIC-1063 | bigMike | done | 2026-12-28 | Stuck tasks are visible, each with why and one button to unblock it | bigmike/lab/MIC-1063.md |
 | MIC-1062 | bigMike | done | 2026-12-27 | Task lifecycle: ready before it starts, split when too big, done only with proof judged by another m… | bigmike/lab/MIC-1062.md |
 | MIC-1061 | bigMike | done | 2026-12-27 | Clean up what the inventory shows: merge duplicates, remove dead procedures, shorten the rules | bigmike/lab/MIC-1061.md |
