@@ -11,7 +11,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1103 | bigMike | done | 2026-12-28 | MIC-1100: finish 3 open criteria | bigmike/lab/MIC-1103.md |
 | MIC-1102 | bigMike | done | 2026-12-28 | MIC-1099: finish 3 open criteria | bigmike/lab/MIC-1102.md |
 | MIC-1101 | bigMike | todo | 2026-12-28 | MIC-1098: finish 4 open criteria | bigmike/lab/MIC-1101.md |
-| MIC-1100 | bigMike | todo | 2026-12-28 | MIC-1067: finish 3 open criteria | bigmike/lab/MIC-1100.md |
+| MIC-1100 | bigMike | done | 2026-12-28 | MIC-1067: finish 3 open criteria | bigmike/lab/MIC-1100.md |
 | MIC-1099 | bigMike | done | 2026-12-28 | MIC-1097: finish 3 open criteria | bigmike/lab/MIC-1099.md |
 | MIC-1098 | bigMike | todo | 2026-12-28 | MIC-1091: finish 4 open criteria | bigmike/lab/MIC-1098.md |
 | MIC-1097 | bigMike | done | 2026-12-28 | MIC-1082: finish 3 open criteria | bigmike/lab/MIC-1097.md |
