@@ -30,7 +30,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1092 | bigMike | in_progress | 2026-12-28 | Skills library: category field, checks and per-project priority (phase 1) | bigmike/lab/MIC-1092.md |
 | MIC-1091 | bigMike | done | 2026-12-28 | MIC-1087: finish 4 open criteria | bigmike/lab/MIC-1091.md |
 | MIC-1090 | bigMike | done | 2026-12-28 | MIC-1085: finish 4 open criteria | bigmike/lab/MIC-1090.md |
-| MIC-1089 | bigMike | in_progress | 2026-12-28 | bigMike: Lisa → bigMike | bigmike/lab/MIC-1089.md |
+| MIC-1089 | bigMike | in_review | 2026-12-28 | bigMike: Lisa → bigMike | bigmike/lab/MIC-1089.md |
 | MIC-1088 | bigMike | done | 2026-12-28 | MIC-1086: finish 4 open criteria | bigmike/lab/MIC-1088.md |
 | MIC-1087 | bigMike | done | 2026-12-28 | MIC-1078: finish 4 open criteria | bigmike/lab/MIC-1087.md |
 | MIC-1086 | bigMike | done | 2026-12-28 | MIC-1064: finish 4 open criteria | bigmike/lab/MIC-1086.md |
