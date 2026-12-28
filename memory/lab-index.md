@@ -11,7 +11,6 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1093 | bigMike | todo | 2026-12-28 | Centralize every Claude-only skill into the one library (phase 2) | bigmike/lab/MIC-1093.md |
 | MIC-1091 | bigMike | todo | 2026-12-28 | MIC-1087: finish 4 open criteria | bigmike/lab/MIC-1091.md |
 | MIC-1090 | bigMike | in_progress | 2026-12-28 | MIC-1085: finish 4 open criteria | bigmike/lab/MIC-1090.md |
-| MIC-1089 | bigMike | todo | 2026-12-28 | bigMike: Lisa → bigMike | bigmike/lab/MIC-1089.md |
 | MIC-1088 | bigMike | done | 2026-12-28 | MIC-1086: finish 4 open criteria | bigmike/lab/MIC-1088.md |
 | MIC-1087 | bigMike | todo | 2026-12-28 | MIC-1078: finish 4 open criteria | bigmike/lab/MIC-1087.md |
 | MIC-1086 | bigMike | done | 2026-12-28 | MIC-1064: finish 4 open criteria | bigmike/lab/MIC-1086.md |
