@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1189 | bigMike | todo | 2026-12-29 | MIC-1159: finish 4 open criteria | bigmike/lab/MIC-1189.md |
 | MIC-1188 | personal-assistant | todo | 2026-12-29 | Tablet/desktop: Chat/Projects/Coding show the group list fixed on the left and the chats on the righ… | bigmike/lab/no-project/MIC-1188.md |
 | MIC-1186 | bigMike | todo | 2026-12-29 | Cancel on a task must cancel the task, not send it back to To do | bigmike/lab/MIC-1186.md |
 | MIC-1184 | bigMike | todo | 2026-12-29 | Move a chat to another space or project | bigmike/lab/MIC-1184.md |
@@ -14,7 +15,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1171 | personal-assistant | in_progress | 2026-12-29 | MIC-1155: finish 5 open criteria | bigmike/lab/no-project/MIC-1171.md |
 | MIC-1163 | bigMike | todo | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
 | MIC-1162 | bigMike | todo | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
-| MIC-1159 | bigMike | in_progress | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
+| MIC-1159 | bigMike | blocked | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
 | MIC-1158 | bigMike | todo | 2026-12-29 | Unread/attention markers and counts on every chat list, every view and every navigation button | bigmike/lab/MIC-1158.md |
 | MIC-1157 | bigMike | todo | 2026-12-29 | task card: show running time and last update | bigmike/lab/MIC-1157.md |
 | MIC-1155 | personal-assistant | in_progress | 2026-12-29 | MIC-1151: finish 5 open criteria | bigmike/lab/no-project/MIC-1155.md |
