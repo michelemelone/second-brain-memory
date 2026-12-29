@@ -13,7 +13,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1199 | personal-finance | done | 2026-12-29 | MIC-1198: finish 4 open criteria | bigmike/lab/no-project/MIC-1199.md |
 | MIC-1198 | personal-finance | done | 2026-12-29 | MIC-1164: finish 4 open criteria | bigmike/lab/no-project/MIC-1198.md |
 | MIC-1197 | personal-assistant | cancelled | 2026-12-29 | MIC-1194: finish 5 open criteria | bigmike/lab/no-project/MIC-1197.md |
-| MIC-1196 | personal-assistant | needs_input | 2026-12-29 | Recents: dots for chats in progress and chats to read | bigmike/lab/no-project/MIC-1196.md |
+| MIC-1196 | personal-assistant | in_progress | 2026-12-29 | Recents: dots for chats in progress and chats to read | bigmike/lab/no-project/MIC-1196.md |
 | MIC-1195 | bigmike | cancelled | 2026-12-29 | MIC-1163: finish 4 open criteria | bigmike/lab/MIC-1195.md |
 | MIC-1194 | personal-assistant | cancelled | 2026-12-29 | MIC-1191: finish 5 open criteria | bigmike/lab/no-project/MIC-1194.md |
 | MIC-1193 | bigmike | done | 2026-12-29 | MIC-1149: finish 1 open criterion | bigmike/lab/MIC-1193.md |
@@ -27,11 +27,11 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1184 | bigmike | done | 2026-12-29 | Move a chat to another space or project | bigmike/lab/MIC-1184.md |
 | MIC-1183 | bigmike | done | 2026-12-29 | Right-click and long-press menu on the group column of Chat, Projects and Coding | bigmike/lab/MIC-1183.md |
 | MIC-1182 | bigmike | cancelled | 2026-12-29 | One Open task number in the Lab sidebar, task filter and dashboard | bigmike/lab/MIC-1182.md |
-| MIC-1181 | bigmike | in_progress | 2026-12-29 | Memory watch restarts the chromium container when it is stuck in swap | bigmike/lab/MIC-1181.md |
+| MIC-1181 | bigmike | todo | 2026-12-29 | Memory watch restarts the chromium container when it is stuck in swap | bigmike/lab/MIC-1181.md |
 | MIC-1180 | bigmike | done | 2026-12-29 | Memory watch closes safe unused processes by itself | bigmike/lab/MIC-1180.md |
 | MIC-1179 | bigmike | done | 2026-12-29 | Whisper dictation worker unloads after 5 minutes idle | bigmike/lab/MIC-1179.md |
 | MIC-1178 | bigmike | todo | 2026-12-29 | Applications tiles open the app in its own window (PWA) | bigmike/lab/MIC-1178.md |
-| MIC-1177 | bigmike | needs_input | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
+| MIC-1177 | bigmike | in_progress | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
 | MIC-1176 | gantry | cancelled | 2026-12-29 | Gantry: check and add installable app icon and manifest | gantry/lab/MIC-1176.md |
 | MIC-1175 | learning-german | done | 2026-12-29 | Learning German: installable app icon and manifest | bigmike/lab/no-project/MIC-1175.md |
 | MIC-1174 | live-camera | done | 2026-12-29 | Live camera: installable app icon and manifest | bigmike/lab/no-project/MIC-1174.md |
