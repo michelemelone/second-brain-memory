@@ -1,6 +1,6 @@
 # MIC-9: Point bigMike memory at the Second Brain and retire the old Settings memory screens
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: medium
 - Agent: Grampa Simpson

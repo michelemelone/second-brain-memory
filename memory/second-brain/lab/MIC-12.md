@@ -1,6 +1,6 @@
 # MIC-12: Cross-domain pages: Proteins and Nutrition, and the protein intake versus cost question
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: medium
 - Agent: Artie Ziff

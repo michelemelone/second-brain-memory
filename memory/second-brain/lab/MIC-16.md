@@ -1,6 +1,6 @@
 # MIC-16: Restructure: everything that feeds the wiki goes under second-brain/memory
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: medium
 - Agent: Grampa Simpson

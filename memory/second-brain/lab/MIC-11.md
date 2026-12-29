@@ -1,6 +1,6 @@
 # MIC-11: Nightly freshness and health check of the Second Brain
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: medium
 - Agent: Grampa Simpson

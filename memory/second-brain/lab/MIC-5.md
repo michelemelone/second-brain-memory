@@ -1,6 +1,6 @@
 # MIC-5: Rebuild the memory: Second Brain app live and bigMike reading from it
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: medium
 - Agent: Artie Ziff

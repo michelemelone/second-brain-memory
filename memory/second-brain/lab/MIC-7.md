@@ -1,6 +1,6 @@
 # MIC-7: App phase 4: question box (including Health and Finance summaries)
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: medium
 - Agent: Artie Ziff

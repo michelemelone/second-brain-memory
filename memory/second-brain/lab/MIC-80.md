@@ -1,6 +1,6 @@
 # MIC-80: Second Brain 2/3 (Import & Staging view): dedicated folder/file drag-and-drop staging area with per-file analysis and target folder selection
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: high
 - Agent: Artie Ziff

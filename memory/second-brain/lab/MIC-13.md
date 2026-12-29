@@ -1,6 +1,6 @@
 # MIC-13: Decide how the Gantry memory reaches the Second Brain
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: low
 - Agent: Grampa Simpson

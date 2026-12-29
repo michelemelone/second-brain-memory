@@ -1,6 +1,6 @@
 # MIC-8: App phase 5: security review of write paths and Health access
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: medium
 - Agent: Artie Ziff

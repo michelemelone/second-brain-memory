@@ -1,6 +1,6 @@
 # MIC-10: Nightly generators: Health and Finance monthly summaries as Markdown (no AI)
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: medium
 - Agent: Grampa Simpson

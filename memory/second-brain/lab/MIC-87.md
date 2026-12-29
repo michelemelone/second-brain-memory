@@ -1,6 +1,6 @@
 # MIC-87: Audit done tasks: what is really committed, pushed, built and live (Second Brain project)
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: medium
 - Agent: Principal Skinner

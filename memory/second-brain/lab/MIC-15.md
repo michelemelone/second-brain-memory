@@ -1,6 +1,6 @@
 # MIC-15: Second Brain app: fix Not found, show all file types, conversion inbox, modern UI
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: medium
 - Agent: Artie Ziff

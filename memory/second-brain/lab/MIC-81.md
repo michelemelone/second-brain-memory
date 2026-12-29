@@ -1,6 +1,6 @@
 # MIC-81: Second Brain 3/3 (UI polish, Tree fix, all-file Viewer, and Settings & Connectors panel)
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: high
 - Agent: Artie Ziff

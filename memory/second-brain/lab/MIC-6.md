@@ -1,6 +1,6 @@
 # MIC-6: Make memory.beedme.online reachable
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: high
 - Agent: Grampa Simpson

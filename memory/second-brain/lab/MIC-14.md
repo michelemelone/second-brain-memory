@@ -1,6 +1,6 @@
 # MIC-14: Switch on the nightly wiki routine after the move
 
-- Project: Second Brain
+- Project: second brain
 - Status: done
 - Priority: medium
 - Agent: Grampa Simpson
