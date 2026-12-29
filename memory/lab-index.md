@@ -14,14 +14,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1178 | bigmike | todo | 2026-12-29 | Applications tiles open the app in its own window (PWA) | bigmike/lab/MIC-1178.md |
 | MIC-1177 | bigmike | todo | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
 | MIC-1171 | personal-assistant | in_progress | 2026-12-29 | MIC-1155: finish 5 open criteria | bigmike/lab/no-project/MIC-1171.md |
-| MIC-1163 | bigmike | in_progress | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
-| MIC-1162 | bigmike | in_progress | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
+| MIC-1163 | bigmike | todo | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
+| MIC-1162 | bigmike | todo | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
 | MIC-1159 | bigmike | done | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
 | MIC-1158 | bigmike | todo | 2026-12-29 | Unread/attention markers and counts on every chat list, every view and every navigation button | bigmike/lab/MIC-1158.md |
-| MIC-1157 | bigmike | todo | 2026-12-29 | task card: show running time and last update | bigmike/lab/MIC-1157.md |
 | MIC-1155 | personal-assistant | in_progress | 2026-12-29 | MIC-1151: finish 5 open criteria | bigmike/lab/no-project/MIC-1155.md |
 | MIC-1151 | personal-assistant | in_progress | 2026-12-29 | MIC-1139: finish 5 open criteria | bigmike/lab/no-project/MIC-1151.md |
-| MIC-1149 | bigmike | todo | 2026-12-29 | lowercase space and project names | bigmike/lab/MIC-1149.md |
+| MIC-1149 | bigmike | in_progress | 2026-12-29 | lowercase space and project names | bigmike/lab/MIC-1149.md |
 | MIC-1148 | bigmike | done | 2026-12-29 | lowercase chat titles | bigmike/lab/MIC-1148.md |
 | MIC-1146 | bigmike | cancelled | 2026-12-29 | MIC-1143: finish 3 open criteria | bigmike/lab/MIC-1146.md |
 | MIC-1145 | bigmike | done | 2026-12-29 | Unify Lab duties list: make all duties deletable and show category | bigmike/lab/MIC-1145.md |
