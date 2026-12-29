@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1198 | personal-finance | todo | 2026-12-29 | MIC-1164: finish 4 open criteria | bigmike/lab/no-project/MIC-1198.md |
 | MIC-1197 | personal-assistant | todo | 2026-12-29 | MIC-1194: finish 5 open criteria | bigmike/lab/no-project/MIC-1197.md |
 | MIC-1196 | personal-assistant | todo | 2026-12-29 | Recents: dots for chats in progress and chats to read | bigmike/lab/no-project/MIC-1196.md |
 | MIC-1195 | bigmike | cancelled | 2026-12-29 | MIC-1163: finish 4 open criteria | bigmike/lab/MIC-1195.md |
@@ -12,7 +13,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1191 | personal-assistant | cancelled | 2026-12-29 | MIC-1190: finish 5 open criteria | bigmike/lab/no-project/MIC-1191.md |
 | MIC-1190 | personal-assistant | cancelled | 2026-12-29 | MIC-1171: finish 5 open criteria | bigmike/lab/no-project/MIC-1190.md |
 | MIC-1189 | bigmike | done | 2026-12-29 | MIC-1159: finish 4 open criteria | bigmike/lab/MIC-1189.md |
-| MIC-1188 | personal-assistant | todo | 2026-12-29 | Tablet/desktop: Chat/Projects/Coding show the group list fixed on the left and the chats on the righ… | bigmike/lab/no-project/MIC-1188.md |
+| MIC-1188 | personal-assistant | cancelled | 2026-12-29 | Tablet/desktop: Chat/Projects/Coding show the group list fixed on the left and the chats on the righ… | bigmike/lab/no-project/MIC-1188.md |
 | MIC-1187 | personal-assistant | todo | 2026-12-29 | Phone: bottom nav button returns to the first level of Chat/Projects/Coding | bigmike/lab/no-project/MIC-1187.md |
 | MIC-1186 | bigmike | todo | 2026-12-29 | Cancel on a task must cancel the task, not send it back to To do | bigmike/lab/MIC-1186.md |
 | MIC-1185 | bigmike | todo | 2026-12-29 | Resizable side column in every two-pane view, on touch and mouse | bigmike/lab/MIC-1185.md |
@@ -35,8 +36,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1168 | cucina | cancelled | 2026-12-29 | Cucina: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1168.md |
 | MIC-1167 | health | cancelled | 2026-12-29 | Health: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1167.md |
 | MIC-1166 | second-brain-app | cancelled | 2026-12-29 | Memory: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1166.md |
-| MIC-1165 | mail | todo | 2026-12-29 | Mail: bigMike panel docked beside the page and Chat-only (remove Assistant tab) | bigmike/lab/no-project/MIC-1165.md |
-| MIC-1164 | personal-finance | in_progress | 2026-12-29 | Finance: Ask bigMike panel always docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1164.md |
+| MIC-1165 | mail | in_progress | 2026-12-29 | Mail: bigMike panel docked beside the page and Chat-only (remove Assistant tab) | bigmike/lab/no-project/MIC-1165.md |
+| MIC-1164 | personal-finance | blocked | 2026-12-29 | Finance: Ask bigMike panel always docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1164.md |
 | MIC-1163 | bigmike | todo | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
 | MIC-1162 | bigmike | in_progress | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
 | MIC-1161 | bigmike | in_progress | 2026-12-29 | Every model call follows the owner's chain of its surface: no fixed model (titles, attachments, wiki… | bigmike/lab/MIC-1161.md |
@@ -46,7 +47,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1155 | personal-assistant | cancelled | 2026-12-29 | MIC-1151: finish 5 open criteria | bigmike/lab/no-project/MIC-1155.md |
 | MIC-1154 | bigmike | cancelled | 2026-12-29 | bigMike: An agent has no row in the access registry [defect bigmike:access-registry-rows] | bigmike/lab/MIC-1154.md |
 | MIC-1151 | personal-assistant | cancelled | 2026-12-29 | MIC-1139: finish 5 open criteria | bigmike/lab/no-project/MIC-1151.md |
-| MIC-1150 | bigmike | todo | 2026-12-29 | unread reply badges on chat and coding in the bottom bar | bigmike/lab/MIC-1150.md |
+| MIC-1150 | bigmike | cancelled | 2026-12-29 | unread reply badges on chat and coding in the bottom bar | bigmike/lab/MIC-1150.md |
 | MIC-1149 | bigmike | done | 2026-12-29 | lowercase space and project names | bigmike/lab/MIC-1149.md |
 | MIC-1148 | bigmike | done | 2026-12-29 | lowercase chat titles | bigmike/lab/MIC-1148.md |
 | MIC-1146 | bigmike | cancelled | 2026-12-29 | MIC-1143: finish 3 open criteria | bigmike/lab/MIC-1146.md |
