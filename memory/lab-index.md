@@ -28,7 +28,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1182 | bigmike | cancelled | 2026-12-29 | One Open task number in the Lab sidebar, task filter and dashboard | bigmike/lab/MIC-1182.md |
 | MIC-1181 | bigmike | todo | 2026-12-29 | Memory watch restarts the chromium container when it is stuck in swap | bigmike/lab/MIC-1181.md |
 | MIC-1180 | bigmike | todo | 2026-12-29 | Memory watch closes safe unused processes by itself | bigmike/lab/MIC-1180.md |
-| MIC-1179 | bigmike | todo | 2026-12-29 | Whisper dictation worker unloads after 5 minutes idle | bigmike/lab/MIC-1179.md |
+| MIC-1179 | bigmike | in_progress | 2026-12-29 | Whisper dictation worker unloads after 5 minutes idle | bigmike/lab/MIC-1179.md |
 | MIC-1178 | bigmike | todo | 2026-12-29 | Applications tiles open the app in its own window (PWA) | bigmike/lab/MIC-1178.md |
 | MIC-1177 | bigmike | todo | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
 | MIC-1176 | gantry | cancelled | 2026-12-29 | Gantry: check and add installable app icon and manifest | gantry/lab/MIC-1176.md |
@@ -42,7 +42,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1168 | cucina | cancelled | 2026-12-29 | Cucina: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1168.md |
 | MIC-1167 | health | cancelled | 2026-12-29 | Health: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1167.md |
 | MIC-1166 | second-brain-app | cancelled | 2026-12-29 | Memory: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1166.md |
-| MIC-1165 | mail | in_progress | 2026-12-29 | Mail: bigMike panel docked beside the page and Chat-only (remove Assistant tab) | bigmike/lab/no-project/MIC-1165.md |
+| MIC-1165 | mail | needs_input | 2026-12-29 | Mail: bigMike panel docked beside the page and Chat-only (remove Assistant tab) | bigmike/lab/no-project/MIC-1165.md |
 | MIC-1164 | personal-finance | todo | 2026-12-29 | Finance: Ask bigMike panel always docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1164.md |
 | MIC-1163 | bigmike | todo | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
 | MIC-1162 | bigmike | in_progress | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
