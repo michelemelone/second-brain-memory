@@ -22,7 +22,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1189 | bigmike | done | 2026-12-29 | MIC-1159: finish 4 open criteria | bigmike/lab/MIC-1189.md |
 | MIC-1188 | personal-assistant | cancelled | 2026-12-29 | Tablet/desktop: Chat/Projects/Coding show the group list fixed on the left and the chats on the righ… | bigmike/lab/no-project/MIC-1188.md |
 | MIC-1187 | personal-assistant | done | 2026-12-29 | Phone: bottom nav button returns to the first level of Chat/Projects/Coding | bigmike/lab/no-project/MIC-1187.md |
-| MIC-1186 | bigmike | in_progress | 2026-12-29 | Cancel on a task must cancel the task, not send it back to To do | bigmike/lab/MIC-1186.md |
+| MIC-1186 | bigmike | todo | 2026-12-29 | Cancel on a task must cancel the task, not send it back to To do | bigmike/lab/MIC-1186.md |
 | MIC-1185 | bigmike | done | 2026-12-29 | Resizable side column in every two-pane view, on touch and mouse | bigmike/lab/MIC-1185.md |
 | MIC-1184 | bigmike | done | 2026-12-29 | Move a chat to another space or project | bigmike/lab/MIC-1184.md |
 | MIC-1183 | bigmike | done | 2026-12-29 | Right-click and long-press menu on the group column of Chat, Projects and Coding | bigmike/lab/MIC-1183.md |
@@ -30,7 +30,6 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1181 | bigmike | done | 2026-12-29 | Memory watch restarts the chromium container when it is stuck in swap | bigmike/lab/MIC-1181.md |
 | MIC-1180 | bigmike | done | 2026-12-29 | Memory watch closes safe unused processes by itself | bigmike/lab/MIC-1180.md |
 | MIC-1179 | bigmike | done | 2026-12-29 | Whisper dictation worker unloads after 5 minutes idle | bigmike/lab/MIC-1179.md |
-| MIC-1178 | bigmike | todo | 2026-12-29 | Applications tiles open the app in its own window (PWA) | bigmike/lab/MIC-1178.md |
 | MIC-1177 | bigmike | done | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
 | MIC-1176 | gantry | cancelled | 2026-12-29 | Gantry: check and add installable app icon and manifest | gantry/lab/MIC-1176.md |
 | MIC-1175 | learning-german | done | 2026-12-29 | Learning German: installable app icon and manifest | bigmike/lab/no-project/MIC-1175.md |
