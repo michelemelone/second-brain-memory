@@ -12,7 +12,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1200 | personal-finance | done | 2026-12-29 | MIC-1199: finish 4 open criteria | bigmike/lab/no-project/MIC-1200.md |
 | MIC-1199 | personal-finance | done | 2026-12-29 | MIC-1198: finish 4 open criteria | bigmike/lab/no-project/MIC-1199.md |
 | MIC-1198 | personal-finance | done | 2026-12-29 | MIC-1164: finish 4 open criteria | bigmike/lab/no-project/MIC-1198.md |
-| MIC-1197 | personal-assistant | in_progress | 2026-12-29 | MIC-1194: finish 5 open criteria | bigmike/lab/no-project/MIC-1197.md |
+| MIC-1197 | personal-assistant | todo | 2026-12-29 | MIC-1194: finish 5 open criteria | bigmike/lab/no-project/MIC-1197.md |
 | MIC-1196 | personal-assistant | todo | 2026-12-29 | Recents: dots for chats in progress and chats to read | bigmike/lab/no-project/MIC-1196.md |
 | MIC-1195 | bigmike | cancelled | 2026-12-29 | MIC-1163: finish 4 open criteria | bigmike/lab/MIC-1195.md |
 | MIC-1194 | personal-assistant | cancelled | 2026-12-29 | MIC-1191: finish 5 open criteria | bigmike/lab/no-project/MIC-1194.md |
@@ -25,7 +25,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1186 | bigmike | todo | 2026-12-29 | Cancel on a task must cancel the task, not send it back to To do | bigmike/lab/MIC-1186.md |
 | MIC-1185 | bigmike | done | 2026-12-29 | Resizable side column in every two-pane view, on touch and mouse | bigmike/lab/MIC-1185.md |
 | MIC-1184 | bigmike | todo | 2026-12-29 | Move a chat to another space or project | bigmike/lab/MIC-1184.md |
-| MIC-1183 | bigmike | todo | 2026-12-29 | Right-click and long-press menu on the group column of Chat, Projects and Coding | bigmike/lab/MIC-1183.md |
+| MIC-1183 | bigmike | in_progress | 2026-12-29 | Right-click and long-press menu on the group column of Chat, Projects and Coding | bigmike/lab/MIC-1183.md |
 | MIC-1182 | bigmike | cancelled | 2026-12-29 | One Open task number in the Lab sidebar, task filter and dashboard | bigmike/lab/MIC-1182.md |
 | MIC-1181 | bigmike | todo | 2026-12-29 | Memory watch restarts the chromium container when it is stuck in swap | bigmike/lab/MIC-1181.md |
 | MIC-1180 | bigmike | in_progress | 2026-12-29 | Memory watch closes safe unused processes by itself | bigmike/lab/MIC-1180.md |
@@ -43,10 +43,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1168 | cucina | cancelled | 2026-12-29 | Cucina: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1168.md |
 | MIC-1167 | health | cancelled | 2026-12-29 | Health: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1167.md |
 | MIC-1166 | second-brain-app | cancelled | 2026-12-29 | Memory: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1166.md |
-| MIC-1165 | mail | todo | 2026-12-29 | Mail: bigMike panel docked beside the page and Chat-only (remove Assistant tab) | bigmike/lab/no-project/MIC-1165.md |
+| MIC-1165 | mail | in_progress | 2026-12-29 | Mail: bigMike panel docked beside the page and Chat-only (remove Assistant tab) | bigmike/lab/no-project/MIC-1165.md |
 | MIC-1164 | personal-finance | done | 2026-12-29 | Finance: Ask bigMike panel always docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1164.md |
 | MIC-1163 | bigmike | todo | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
-| MIC-1162 | bigmike | todo | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
+| MIC-1162 | bigmike | in_progress | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
 | MIC-1161 | bigmike | needs_input | 2026-12-29 | Every model call follows the owner's chain of its surface: no fixed model (titles, attachments, wiki… | bigmike/lab/MIC-1161.md |
 | MIC-1159 | bigmike | done | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
 | MIC-1158 | bigmike | done | 2026-12-29 | Unread/attention markers and counts on every chat list, every view and every navigation button | bigmike/lab/MIC-1158.md |
