@@ -4,12 +4,14 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1158 | bigMike | todo | 2026-12-29 | Projects screen: show which project and chat holds the unread badge | bigmike/lab/MIC-1158.md |
+| MIC-1157 | bigMike | todo | 2026-12-29 | task card: show running time and last update | bigmike/lab/MIC-1157.md |
 | MIC-1156 | bigMike | todo | 2026-12-29 | MIC-1153: finish 4 open criteria | bigmike/lab/MIC-1156.md |
 | MIC-1155 | personal-assistant | in_progress | 2026-12-29 | MIC-1151: finish 5 open criteria | bigmike/lab/no-project/MIC-1155.md |
 | MIC-1153 | bigMike | todo | 2026-12-29 | MIC-1152: finish 4 open criteria | bigmike/lab/MIC-1153.md |
 | MIC-1152 | bigMike | todo | 2026-12-29 | MIC-1147: finish 4 open criteria | bigmike/lab/MIC-1152.md |
 | MIC-1151 | personal-assistant | in_progress | 2026-12-29 | MIC-1139: finish 5 open criteria | bigmike/lab/no-project/MIC-1151.md |
-| MIC-1149 | bigMike | in_progress | 2026-12-29 | lowercase space and project names | bigmike/lab/MIC-1149.md |
+| MIC-1149 | bigMike | todo | 2026-12-29 | lowercase space and project names | bigmike/lab/MIC-1149.md |
 | MIC-1148 | bigMike | done | 2026-12-29 | lowercase chat titles | bigmike/lab/MIC-1148.md |
 | MIC-1147 | bigMike | todo | 2026-12-29 | MIC-1144: finish 4 open criteria | bigmike/lab/MIC-1147.md |
 | MIC-1146 | bigMike | in_review | 2026-12-29 | MIC-1143: finish 3 open criteria | bigmike/lab/MIC-1146.md |
