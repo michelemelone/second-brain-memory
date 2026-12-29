@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1141 | bigMike | todo | 2026-12-29 | MIC-1080: finish 4 open criteria | bigmike/lab/MIC-1141.md |
 | MIC-1140 | bigMike | todo | 2026-12-29 | Lab Tasks: one meaning of Active, To do tasks must show in the list | bigmike/lab/MIC-1140.md |
 | MIC-1139 | personal-assistant | in_progress | 2026-12-29 | Floating "Open chats" button: Settings switch (default off) and never cover Send | bigmike/lab/no-project/MIC-1139.md |
 | MIC-1138 | bigMike | todo | 2026-12-29 | MIC-1089: finish 3 open criteria | bigmike/lab/MIC-1138.md |
@@ -20,7 +21,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1126 | bigMike | done | 2026-12-28 | Phase 6.3: one executor, every Lab task is done by bigMike | bigmike/lab/MIC-1126.md |
 | MIC-1125 | bigMike | done | 2026-12-28 | Phase 6.2: every project has its skills and shows in the Hub | bigmike/lab/MIC-1125.md |
 | MIC-1124 | bigMike | done | 2026-12-28 | Phase 6.1: the knowledge of every agent becomes skills | bigmike/lab/MIC-1124.md |
-| MIC-1123 | bigMike | todo | 2026-12-29 | One agent: bigMike only, every agent becomes a skill (umbrella) | bigmike/lab/MIC-1123.md |
+| MIC-1123 | bigMike | done | 2026-12-29 | One agent: bigMike only, every agent becomes a skill (umbrella) | bigmike/lab/MIC-1123.md |
 | MIC-1122 | bigMike | done | 2026-12-28 | MIC-1083: finish 5 open criteria | bigmike/lab/MIC-1122.md |
 | MIC-1121 | cucina | done | 2026-12-28 | MIC-1094: finish 5 open criteria | bigmike/lab/no-project/MIC-1121.md |
 | MIC-1120 | bigMike | done | 2026-12-28 | MIC-1119: finish 5 open criteria | bigmike/lab/MIC-1120.md |
@@ -58,7 +59,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1083 | bigMike | done | 2026-12-28 | Chat: ask for the password of a protected PDF and never send a message without its failed attachment | bigmike/lab/MIC-1083.md |
 | MIC-1082 | bigMike | done | 2026-12-28 | Heavy runner: cap vitest workers and wait for free memory before a test run | bigmike/lab/MIC-1082.md |
 | MIC-1081 | bigMike | done | 2026-12-28 | Heavy runner: never leave orphan vitest/test processes after a stopped run or restart | bigmike/lab/MIC-1081.md |
-| MIC-1080 | bigMike | todo | 2026-12-29 | bigMike mobile: audit every view for cut or hidden text and buttons | bigmike/lab/MIC-1080.md |
+| MIC-1080 | bigMike | blocked | 2026-12-29 | bigMike mobile: audit every view for cut or hidden text and buttons | bigmike/lab/MIC-1080.md |
 | MIC-1079 | bigMike | done | 2026-12-28 | bigMike mobile: chat sidebar drawer fits the screen, names and buttons readable | bigmike/lab/MIC-1079.md |
 | MIC-1078 | bigMike | done | 2026-12-28 | bigMike mobile: folder context menu stays inside the visible screen | bigmike/lab/MIC-1078.md |
 | MIC-1077 | bigMike | done | 2026-12-28 | MIC-1070: read first phone perf-probe samples after a625b539 · 2026-12-28 | bigmike/lab/MIC-1077.md |
