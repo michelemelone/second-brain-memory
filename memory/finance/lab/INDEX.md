@@ -5,7 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1172 | finance app | todo | 2026-12-29 | Finance: installable app icon and manifest | MIC-1172.md |
+| MIC-1172 | finance app | in_progress | 2026-12-29 | Finance: installable app icon and manifest | MIC-1172.md |
 | MIC-979 | finance app | done | 2026-12-22 | Finance app: review of the whole app and a ranked plan of functional improvements (no code) | MIC-979.md |
 | MIC-978 | finance app | done | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | MIC-978.md |
 | MIC-960 | finance app | done | 2026-12-21 | Switch Finance app AI settings and engine chain to shared @bigmike/ai-settings module | MIC-960.md |
