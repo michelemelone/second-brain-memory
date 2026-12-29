@@ -27,6 +27,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1183 | bigmike | in_progress | 2026-12-29 | Right-click and long-press menu on the group column of Chat, Projects and Coding | bigmike/lab/MIC-1183.md |
 | MIC-1182 | bigmike | cancelled | 2026-12-29 | One Open task number in the Lab sidebar, task filter and dashboard | bigmike/lab/MIC-1182.md |
 | MIC-1181 | bigmike | todo | 2026-12-29 | Memory watch restarts the chromium container when it is stuck in swap | bigmike/lab/MIC-1181.md |
+| MIC-1180 | bigmike | todo | 2026-12-29 | Memory watch closes safe unused processes by itself | bigmike/lab/MIC-1180.md |
 | MIC-1179 | bigmike | done | 2026-12-29 | Whisper dictation worker unloads after 5 minutes idle | bigmike/lab/MIC-1179.md |
 | MIC-1178 | bigmike | todo | 2026-12-29 | Applications tiles open the app in its own window (PWA) | bigmike/lab/MIC-1178.md |
 | MIC-1177 | bigmike | todo | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
@@ -48,7 +49,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1161 | bigmike | todo | 2026-12-29 | Every model call follows the owner's chain of its surface: no fixed model (titles, attachments, wiki… | bigmike/lab/MIC-1161.md |
 | MIC-1159 | bigmike | done | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
 | MIC-1158 | bigmike | in_progress | 2026-12-29 | Unread/attention markers and counts on every chat list, every view and every navigation button | bigmike/lab/MIC-1158.md |
-| MIC-1157 | bigmike | in_progress | 2026-12-29 | task card: show running time and last update | bigmike/lab/MIC-1157.md |
+| MIC-1157 | bigmike | todo | 2026-12-29 | task card: show running time and last update | bigmike/lab/MIC-1157.md |
 | MIC-1155 | personal-assistant | cancelled | 2026-12-29 | MIC-1151: finish 5 open criteria | bigmike/lab/no-project/MIC-1155.md |
 | MIC-1154 | bigmike | cancelled | 2026-12-29 | bigMike: An agent has no row in the access registry [defect bigmike:access-registry-rows] | bigmike/lab/MIC-1154.md |
 | MIC-1151 | personal-assistant | cancelled | 2026-12-29 | MIC-1139: finish 5 open criteria | bigmike/lab/no-project/MIC-1151.md |
