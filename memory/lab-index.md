@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-1197 | personal-assistant | in_progress | 2026-12-29 | MIC-1194: finish 5 open criteria | bigmike/lab/no-project/MIC-1197.md |
 | MIC-1196 | personal-assistant | todo | 2026-12-29 | Recents: dots for chats in progress and chats to read | bigmike/lab/no-project/MIC-1196.md |
-| MIC-1195 | bigmike | in_progress | 2026-12-29 | MIC-1163: finish 4 open criteria | bigmike/lab/MIC-1195.md |
+| MIC-1195 | bigmike | todo | 2026-12-29 | MIC-1163: finish 4 open criteria | bigmike/lab/MIC-1195.md |
 | MIC-1194 | personal-assistant | in_progress | 2026-12-29 | MIC-1191: finish 5 open criteria | bigmike/lab/no-project/MIC-1194.md |
 | MIC-1193 | bigmike | done | 2026-12-29 | MIC-1149: finish 1 open criterion | bigmike/lab/MIC-1193.md |
 | MIC-1191 | personal-assistant | in_progress | 2026-12-29 | MIC-1190: finish 5 open criteria | bigmike/lab/no-project/MIC-1191.md |
@@ -37,7 +37,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1166 | second-brain-app | cancelled | 2026-12-29 | Memory: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1166.md |
 | MIC-1165 | mail | todo | 2026-12-29 | Mail: bigMike panel docked beside the page and Chat-only (remove Assistant tab) | bigmike/lab/no-project/MIC-1165.md |
 | MIC-1164 | personal-finance | todo | 2026-12-29 | Finance: Ask bigMike panel always docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1164.md |
-| MIC-1163 | bigmike | in_progress | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
+| MIC-1163 | bigmike | todo | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
 | MIC-1162 | bigmike | todo | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
 | MIC-1161 | bigmike | in_progress | 2026-12-29 | Every model call follows the owner's chain of its surface: no fixed model (titles, attachments, wiki… | bigmike/lab/MIC-1161.md |
 | MIC-1159 | bigmike | done | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
