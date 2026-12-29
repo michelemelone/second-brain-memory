@@ -4,11 +4,12 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1147 | bigMike | todo | 2026-12-29 | MIC-1144: finish 4 open criteria | bigmike/lab/MIC-1147.md |
 | MIC-1146 | bigMike | in_review | 2026-12-29 | MIC-1143: finish 3 open criteria | bigmike/lab/MIC-1146.md |
-| MIC-1144 | bigMike | in_progress | 2026-12-29 | MIC-1141: finish 4 open criteria | bigmike/lab/MIC-1144.md |
+| MIC-1144 | bigMike | blocked | 2026-12-29 | MIC-1141: finish 4 open criteria | bigmike/lab/MIC-1144.md |
 | MIC-1143 | bigMike | in_review | 2026-12-29 | MIC-1142: finish 3 open criteria | bigmike/lab/MIC-1143.md |
 | MIC-1142 | bigMike | in_review | 2026-12-29 | MIC-1138: finish 3 open criteria | bigmike/lab/MIC-1142.md |
-| MIC-1141 | bigMike | in_progress | 2026-12-29 | MIC-1080: finish 4 open criteria | bigmike/lab/MIC-1141.md |
+| MIC-1141 | bigMike | in_review | 2026-12-29 | MIC-1080: finish 4 open criteria | bigmike/lab/MIC-1141.md |
 | MIC-1139 | personal-assistant | in_progress | 2026-12-29 | Floating "Open chats" button: Settings switch (default off) and never cover Send | bigmike/lab/no-project/MIC-1139.md |
 | MIC-1138 | bigMike | in_review | 2026-12-29 | MIC-1089: finish 3 open criteria | bigmike/lab/MIC-1138.md |
 | MIC-1136 | bigMike | done | 2026-12-29 | MIC-1129: finish 1 open criterion | bigmike/lab/MIC-1136.md |
@@ -62,7 +63,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1083 | bigMike | done | 2026-12-28 | Chat: ask for the password of a protected PDF and never send a message without its failed attachment | bigmike/lab/MIC-1083.md |
 | MIC-1082 | bigMike | done | 2026-12-28 | Heavy runner: cap vitest workers and wait for free memory before a test run | bigmike/lab/MIC-1082.md |
 | MIC-1081 | bigMike | done | 2026-12-28 | Heavy runner: never leave orphan vitest/test processes after a stopped run or restart | bigmike/lab/MIC-1081.md |
-| MIC-1080 | bigMike | in_progress | 2026-12-29 | bigMike mobile: audit every view for cut or hidden text and buttons | bigmike/lab/MIC-1080.md |
+| MIC-1080 | bigMike | in_review | 2026-12-29 | bigMike mobile: audit every view for cut or hidden text and buttons | bigmike/lab/MIC-1080.md |
 | MIC-1079 | bigMike | done | 2026-12-28 | bigMike mobile: chat sidebar drawer fits the screen, names and buttons readable | bigmike/lab/MIC-1079.md |
 | MIC-1078 | bigMike | done | 2026-12-28 | bigMike mobile: folder context menu stays inside the visible screen | bigmike/lab/MIC-1078.md |
 | MIC-1077 | bigMike | done | 2026-12-28 | MIC-1070: read first phone perf-probe samples after a625b539 · 2026-12-28 | bigmike/lab/MIC-1077.md |
