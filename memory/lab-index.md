@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1190 | personal-assistant | todo | 2026-12-29 | MIC-1171: finish 5 open criteria | bigmike/lab/no-project/MIC-1190.md |
 | MIC-1189 | bigMike | todo | 2026-12-29 | MIC-1159: finish 4 open criteria | bigmike/lab/MIC-1189.md |
 | MIC-1188 | personal-assistant | todo | 2026-12-29 | Tablet/desktop: Chat/Projects/Coding show the group list fixed on the left and the chats on the righ… | bigmike/lab/no-project/MIC-1188.md |
 | MIC-1186 | bigMike | todo | 2026-12-29 | Cancel on a task must cancel the task, not send it back to To do | bigmike/lab/MIC-1186.md |
@@ -12,21 +13,21 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1180 | bigMike | todo | 2026-12-29 | Memory watch closes safe unused processes by itself | bigmike/lab/MIC-1180.md |
 | MIC-1178 | bigMike | todo | 2026-12-29 | Applications tiles open the app in its own window (PWA) | bigmike/lab/MIC-1178.md |
 | MIC-1177 | bigMike | todo | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
-| MIC-1171 | personal-assistant | in_progress | 2026-12-29 | MIC-1155: finish 5 open criteria | bigmike/lab/no-project/MIC-1171.md |
+| MIC-1171 | personal-assistant | blocked | 2026-12-29 | MIC-1155: finish 5 open criteria | bigmike/lab/no-project/MIC-1171.md |
 | MIC-1163 | bigMike | todo | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
 | MIC-1162 | bigMike | todo | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
 | MIC-1159 | bigMike | blocked | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
 | MIC-1158 | bigMike | todo | 2026-12-29 | Unread/attention markers and counts on every chat list, every view and every navigation button | bigmike/lab/MIC-1158.md |
 | MIC-1157 | bigMike | todo | 2026-12-29 | task card: show running time and last update | bigmike/lab/MIC-1157.md |
-| MIC-1155 | personal-assistant | in_progress | 2026-12-29 | MIC-1151: finish 5 open criteria | bigmike/lab/no-project/MIC-1155.md |
-| MIC-1151 | personal-assistant | in_progress | 2026-12-29 | MIC-1139: finish 5 open criteria | bigmike/lab/no-project/MIC-1151.md |
+| MIC-1155 | personal-assistant | in_review | 2026-12-29 | MIC-1151: finish 5 open criteria | bigmike/lab/no-project/MIC-1155.md |
+| MIC-1151 | personal-assistant | in_review | 2026-12-29 | MIC-1139: finish 5 open criteria | bigmike/lab/no-project/MIC-1151.md |
 | MIC-1149 | bigMike | todo | 2026-12-29 | lowercase space and project names | bigmike/lab/MIC-1149.md |
 | MIC-1148 | bigMike | done | 2026-12-29 | lowercase chat titles | bigmike/lab/MIC-1148.md |
 | MIC-1146 | bigMike | cancelled | 2026-12-29 | MIC-1143: finish 3 open criteria | bigmike/lab/MIC-1146.md |
 | MIC-1145 | bigMike | todo | 2026-12-29 | Unify Lab duties list: make all duties deletable and show category | bigmike/lab/MIC-1145.md |
 | MIC-1143 | bigMike | cancelled | 2026-12-29 | MIC-1142: finish 3 open criteria | bigmike/lab/MIC-1143.md |
 | MIC-1142 | bigMike | cancelled | 2026-12-29 | MIC-1138: finish 3 open criteria | bigmike/lab/MIC-1142.md |
-| MIC-1139 | personal-assistant | in_progress | 2026-12-29 | Floating "Open chats" button: Settings switch (default off) and never cover Send | bigmike/lab/no-project/MIC-1139.md |
+| MIC-1139 | personal-assistant | in_review | 2026-12-29 | Floating "Open chats" button: Settings switch (default off) and never cover Send | bigmike/lab/no-project/MIC-1139.md |
 | MIC-1138 | bigMike | cancelled | 2026-12-29 | MIC-1089: finish 3 open criteria | bigmike/lab/MIC-1138.md |
 | MIC-1136 | bigMike | done | 2026-12-29 | MIC-1129: finish 1 open criterion | bigmike/lab/MIC-1136.md |
 | MIC-1135 | bigMike | done | 2026-12-28 | MIC-1131: finish 1 open criterion | bigmike/lab/MIC-1135.md |
