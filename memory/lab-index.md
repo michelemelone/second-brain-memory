@@ -4,8 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1199 | personal-finance | in_progress | 2026-12-29 | MIC-1198: finish 4 open criteria | bigmike/lab/no-project/MIC-1199.md |
-| MIC-1198 | personal-finance | in_progress | 2026-12-29 | MIC-1164: finish 4 open criteria | bigmike/lab/no-project/MIC-1198.md |
+| MIC-1200 | personal-finance | todo | 2026-12-29 | MIC-1199: finish 4 open criteria | bigmike/lab/no-project/MIC-1200.md |
+| MIC-1199 | personal-finance | blocked | 2026-12-29 | MIC-1198: finish 4 open criteria | bigmike/lab/no-project/MIC-1199.md |
+| MIC-1198 | personal-finance | in_review | 2026-12-29 | MIC-1164: finish 4 open criteria | bigmike/lab/no-project/MIC-1198.md |
 | MIC-1197 | personal-assistant | todo | 2026-12-29 | MIC-1194: finish 5 open criteria | bigmike/lab/no-project/MIC-1197.md |
 | MIC-1196 | personal-assistant | todo | 2026-12-29 | Recents: dots for chats in progress and chats to read | bigmike/lab/no-project/MIC-1196.md |
 | MIC-1195 | bigmike | cancelled | 2026-12-29 | MIC-1163: finish 4 open criteria | bigmike/lab/MIC-1195.md |
@@ -29,7 +30,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1176 | gantry | cancelled | 2026-12-29 | Gantry: check and add installable app icon and manifest | gantry/lab/MIC-1176.md |
 | MIC-1175 | learning-german | in_progress | 2026-12-29 | Learning German: installable app icon and manifest | bigmike/lab/no-project/MIC-1175.md |
 | MIC-1174 | live-camera | todo | 2026-12-29 | Live camera: installable app icon and manifest | bigmike/lab/no-project/MIC-1174.md |
-| MIC-1173 | second-brain-app | todo | 2026-12-29 | Memory: installable app icon and manifest | bigmike/lab/no-project/MIC-1173.md |
+| MIC-1173 | second-brain-app | in_progress | 2026-12-29 | Memory: installable app icon and manifest | bigmike/lab/no-project/MIC-1173.md |
 | MIC-1172 | finance app | todo | 2026-12-29 | Finance: installable app icon and manifest | finance/lab/MIC-1172.md |
 | MIC-1171 | personal-assistant | cancelled | 2026-12-29 | MIC-1155: finish 5 open criteria | bigmike/lab/no-project/MIC-1171.md |
 | MIC-1170 | live-camera | cancelled | 2026-12-29 | Live Camera: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1170.md |
@@ -37,8 +38,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1168 | cucina | cancelled | 2026-12-29 | Cucina: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1168.md |
 | MIC-1167 | health | cancelled | 2026-12-29 | Health: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1167.md |
 | MIC-1166 | second-brain-app | cancelled | 2026-12-29 | Memory: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1166.md |
-| MIC-1165 | mail | todo | 2026-12-29 | Mail: bigMike panel docked beside the page and Chat-only (remove Assistant tab) | bigmike/lab/no-project/MIC-1165.md |
-| MIC-1164 | personal-finance | in_progress | 2026-12-29 | Finance: Ask bigMike panel always docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1164.md |
+| MIC-1165 | mail | in_progress | 2026-12-29 | Mail: bigMike panel docked beside the page and Chat-only (remove Assistant tab) | bigmike/lab/no-project/MIC-1165.md |
+| MIC-1164 | personal-finance | in_review | 2026-12-29 | Finance: Ask bigMike panel always docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1164.md |
 | MIC-1163 | bigmike | todo | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
 | MIC-1162 | bigmike | todo | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
 | MIC-1161 | bigmike | todo | 2026-12-29 | Every model call follows the owner's chain of its surface: no fixed model (titles, attachments, wiki… | bigmike/lab/MIC-1161.md |
