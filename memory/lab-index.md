@@ -13,7 +13,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1199 | personal-finance | done | 2026-12-29 | MIC-1198: finish 4 open criteria | bigmike/lab/no-project/MIC-1199.md |
 | MIC-1198 | personal-finance | done | 2026-12-29 | MIC-1164: finish 4 open criteria | bigmike/lab/no-project/MIC-1198.md |
 | MIC-1197 | personal-assistant | cancelled | 2026-12-29 | MIC-1194: finish 5 open criteria | bigmike/lab/no-project/MIC-1197.md |
-| MIC-1196 | personal-assistant | needs_input | 2026-12-29 | Recents: dots for chats in progress and chats to read | bigmike/lab/no-project/MIC-1196.md |
+| MIC-1196 | personal-assistant | done | 2026-12-29 | Recents: dots for chats in progress and chats to read | bigmike/lab/no-project/MIC-1196.md |
 | MIC-1195 | bigmike | cancelled | 2026-12-29 | MIC-1163: finish 4 open criteria | bigmike/lab/MIC-1195.md |
 | MIC-1194 | personal-assistant | cancelled | 2026-12-29 | MIC-1191: finish 5 open criteria | bigmike/lab/no-project/MIC-1194.md |
 | MIC-1193 | bigmike | done | 2026-12-29 | MIC-1149: finish 1 open criterion | bigmike/lab/MIC-1193.md |
