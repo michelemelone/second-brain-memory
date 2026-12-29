@@ -4,9 +4,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1142 | bigMike | todo | 2026-12-29 | MIC-1138: finish 3 open criteria | bigmike/lab/MIC-1142.md |
 | MIC-1141 | bigMike | in_progress | 2026-12-29 | MIC-1080: finish 4 open criteria | bigmike/lab/MIC-1141.md |
 | MIC-1139 | personal-assistant | in_progress | 2026-12-29 | Floating "Open chats" button: Settings switch (default off) and never cover Send | bigmike/lab/no-project/MIC-1139.md |
-| MIC-1138 | bigMike | todo | 2026-12-29 | MIC-1089: finish 3 open criteria | bigmike/lab/MIC-1138.md |
+| MIC-1138 | bigMike | blocked | 2026-12-29 | MIC-1089: finish 3 open criteria | bigmike/lab/MIC-1138.md |
 | MIC-1136 | bigMike | done | 2026-12-29 | MIC-1129: finish 1 open criterion | bigmike/lab/MIC-1136.md |
 | MIC-1135 | bigMike | done | 2026-12-28 | MIC-1131: finish 1 open criterion | bigmike/lab/MIC-1135.md |
 | MIC-1134 | bigMike | done | 2026-12-28 | MIC-1122: finish 5 open criteria | bigmike/lab/MIC-1134.md |
@@ -49,7 +50,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1092 | bigMike | done | 2026-12-28 | Skills library: category field, checks and per-project priority (phase 1) | bigmike/lab/MIC-1092.md |
 | MIC-1091 | bigMike | done | 2026-12-28 | MIC-1087: finish 4 open criteria | bigmike/lab/MIC-1091.md |
 | MIC-1090 | bigMike | done | 2026-12-28 | MIC-1085: finish 4 open criteria | bigmike/lab/MIC-1090.md |
-| MIC-1089 | bigMike | todo | 2026-12-29 | bigMike: Lisa → bigMike | bigmike/lab/MIC-1089.md |
+| MIC-1089 | bigMike | in_review | 2026-12-29 | bigMike: Lisa → bigMike | bigmike/lab/MIC-1089.md |
 | MIC-1088 | bigMike | done | 2026-12-28 | MIC-1086: finish 4 open criteria | bigmike/lab/MIC-1088.md |
 | MIC-1087 | bigMike | done | 2026-12-28 | MIC-1078: finish 4 open criteria | bigmike/lab/MIC-1087.md |
 | MIC-1086 | bigMike | done | 2026-12-28 | MIC-1064: finish 4 open criteria | bigmike/lab/MIC-1086.md |
