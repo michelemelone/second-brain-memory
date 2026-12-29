@@ -38,7 +38,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1165 | mail | todo | 2026-12-29 | Mail: bigMike panel docked beside the page and Chat-only (remove Assistant tab) | bigmike/lab/no-project/MIC-1165.md |
 | MIC-1164 | personal-finance | todo | 2026-12-29 | Finance: Ask bigMike panel always docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1164.md |
 | MIC-1163 | bigmike | todo | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
-| MIC-1162 | bigmike | todo | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
+| MIC-1162 | bigmike | in_progress | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
 | MIC-1161 | bigmike | in_progress | 2026-12-29 | Every model call follows the owner's chain of its surface: no fixed model (titles, attachments, wiki… | bigmike/lab/MIC-1161.md |
 | MIC-1159 | bigmike | done | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
 | MIC-1158 | bigmike | todo | 2026-12-29 | Unread/attention markers and counts on every chat list, every view and every navigation button | bigmike/lab/MIC-1158.md |
@@ -53,7 +53,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1145 | bigmike | done | 2026-12-29 | Unify Lab duties list: make all duties deletable and show category | bigmike/lab/MIC-1145.md |
 | MIC-1143 | bigmike | cancelled | 2026-12-29 | MIC-1142: finish 3 open criteria | bigmike/lab/MIC-1143.md |
 | MIC-1142 | bigmike | cancelled | 2026-12-29 | MIC-1138: finish 3 open criteria | bigmike/lab/MIC-1142.md |
-| MIC-1140 | bigmike | in_progress | 2026-12-29 | Lab Tasks: one meaning of Active, To do tasks must show in the list | bigmike/lab/MIC-1140.md |
+| MIC-1140 | bigmike | done | 2026-12-29 | Lab Tasks: one meaning of Active, To do tasks must show in the list | bigmike/lab/MIC-1140.md |
 | MIC-1139 | personal-assistant | in_progress | 2026-12-29 | Floating "Open chats" button: Settings switch (default off) and never cover Send | bigmike/lab/no-project/MIC-1139.md |
 | MIC-1138 | bigmike | cancelled | 2026-12-29 | MIC-1089: finish 3 open criteria | bigmike/lab/MIC-1138.md |
 | MIC-1136 | bigmike | done | 2026-12-29 | MIC-1129: finish 1 open criterion | bigmike/lab/MIC-1136.md |
