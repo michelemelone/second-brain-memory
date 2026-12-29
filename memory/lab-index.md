@@ -28,7 +28,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1178 | bigmike | todo | 2026-12-29 | Applications tiles open the app in its own window (PWA) | bigmike/lab/MIC-1178.md |
 | MIC-1177 | bigmike | todo | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
 | MIC-1176 | gantry | cancelled | 2026-12-29 | Gantry: check and add installable app icon and manifest | gantry/lab/MIC-1176.md |
-| MIC-1175 | learning-german | in_progress | 2026-12-29 | Learning German: installable app icon and manifest | bigmike/lab/no-project/MIC-1175.md |
+| MIC-1175 | learning-german | done | 2026-12-29 | Learning German: installable app icon and manifest | bigmike/lab/no-project/MIC-1175.md |
 | MIC-1174 | live-camera | todo | 2026-12-29 | Live camera: installable app icon and manifest | bigmike/lab/no-project/MIC-1174.md |
 | MIC-1173 | second-brain-app | in_progress | 2026-12-29 | Memory: installable app icon and manifest | bigmike/lab/no-project/MIC-1173.md |
 | MIC-1172 | finance app | todo | 2026-12-29 | Finance: installable app icon and manifest | finance/lab/MIC-1172.md |
