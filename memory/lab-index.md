@@ -10,7 +10,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1133 | bigMike | todo | 2026-12-28 | Phase 6.10: end-to-end check on the live app and owner report | bigmike/lab/MIC-1133.md |
 | MIC-1132 | bigMike | done | 2026-12-28 | Phase 6.9: Lab clean-up | bigmike/lab/MIC-1132.md |
 | MIC-1131 | bigMike | done | 2026-12-28 | Phase 6.8: new skills (mail triage, daily brief, price compare, archive, ...) | bigmike/lab/MIC-1131.md |
-| MIC-1130 | bigMike | in_progress | 2026-12-28 | Phase 6.7: retire the agent code paths, rules and docs | bigmike/lab/MIC-1130.md |
+| MIC-1130 | bigMike | in_progress | 2026-12-29 | Phase 6.7: retire the agent code paths, rules and docs | bigmike/lab/MIC-1130.md |
 | MIC-1129 | bigMike | done | 2026-12-29 | Phase 6.6: remove every agent list, picker and avatar from the UI | bigmike/lab/MIC-1129.md |
 | MIC-1128 | bigMike | done | 2026-12-28 | Phase 6.5: memory, duties and routines move to bigMike | bigmike/lab/MIC-1128.md |
 | MIC-1127 | bigMike | done | 2026-12-28 | Phase 6.4: Hub and chat threads move under projects | bigmike/lab/MIC-1127.md |
