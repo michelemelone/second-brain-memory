@@ -5,6 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1176 | gantry | cancelled | 2026-12-29 | Gantry: check and add installable app icon and manifest | MIC-1176.md |
 | MIC-994 | gantry | done | 2026-12-22 | Gantry Memory: two tabs (Gantry Memory + Second Brain), always local, drag and drop file tree | MIC-994.md |
 | MIC-993 | gantry | done | 2026-12-22 | Gantry: slash commands (/ menu, /clear, /compact, /help, /status, /copy, /export) | MIC-993.md |
 | MIC-992 | gantry | done | 2026-12-22 | Gantry: simple anchored model picker and fallback chain list in Default agents | MIC-992.md |

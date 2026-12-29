@@ -4,33 +4,57 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1197 | personal-assistant | todo | 2026-12-29 | MIC-1194: finish 5 open criteria | bigmike/lab/no-project/MIC-1197.md |
+| MIC-1197 | personal-assistant | in_progress | 2026-12-29 | MIC-1194: finish 5 open criteria | bigmike/lab/no-project/MIC-1197.md |
 | MIC-1196 | personal-assistant | todo | 2026-12-29 | Recents: dots for chats in progress and chats to read | bigmike/lab/no-project/MIC-1196.md |
-| MIC-1195 | bigmike | todo | 2026-12-29 | MIC-1163: finish 4 open criteria | bigmike/lab/MIC-1195.md |
-| MIC-1194 | personal-assistant | blocked | 2026-12-29 | MIC-1191: finish 5 open criteria | bigmike/lab/no-project/MIC-1194.md |
+| MIC-1195 | bigmike | in_progress | 2026-12-29 | MIC-1163: finish 4 open criteria | bigmike/lab/MIC-1195.md |
+| MIC-1194 | personal-assistant | in_progress | 2026-12-29 | MIC-1191: finish 5 open criteria | bigmike/lab/no-project/MIC-1194.md |
 | MIC-1193 | bigmike | done | 2026-12-29 | MIC-1149: finish 1 open criterion | bigmike/lab/MIC-1193.md |
-| MIC-1191 | personal-assistant | in_review | 2026-12-29 | MIC-1190: finish 5 open criteria | bigmike/lab/no-project/MIC-1191.md |
-| MIC-1190 | personal-assistant | in_review | 2026-12-29 | MIC-1171: finish 5 open criteria | bigmike/lab/no-project/MIC-1190.md |
+| MIC-1191 | personal-assistant | in_progress | 2026-12-29 | MIC-1190: finish 5 open criteria | bigmike/lab/no-project/MIC-1191.md |
+| MIC-1190 | personal-assistant | in_progress | 2026-12-29 | MIC-1171: finish 5 open criteria | bigmike/lab/no-project/MIC-1190.md |
 | MIC-1189 | bigmike | done | 2026-12-29 | MIC-1159: finish 4 open criteria | bigmike/lab/MIC-1189.md |
 | MIC-1188 | personal-assistant | todo | 2026-12-29 | Tablet/desktop: Chat/Projects/Coding show the group list fixed on the left and the chats on the righ… | bigmike/lab/no-project/MIC-1188.md |
+| MIC-1187 | personal-assistant | todo | 2026-12-29 | Phone: bottom nav button returns to the first level of Chat/Projects/Coding | bigmike/lab/no-project/MIC-1187.md |
+| MIC-1186 | bigmike | todo | 2026-12-29 | Cancel on a task must cancel the task, not send it back to To do | bigmike/lab/MIC-1186.md |
+| MIC-1185 | bigmike | todo | 2026-12-29 | Resizable side column in every two-pane view, on touch and mouse | bigmike/lab/MIC-1185.md |
 | MIC-1184 | bigmike | todo | 2026-12-29 | Move a chat to another space or project | bigmike/lab/MIC-1184.md |
+| MIC-1183 | bigmike | todo | 2026-12-29 | Right-click and long-press menu on the group column of Chat, Projects and Coding | bigmike/lab/MIC-1183.md |
+| MIC-1182 | bigmike | cancelled | 2026-12-29 | One Open task number in the Lab sidebar, task filter and dashboard | bigmike/lab/MIC-1182.md |
 | MIC-1181 | bigmike | todo | 2026-12-29 | Memory watch restarts the chromium container when it is stuck in swap | bigmike/lab/MIC-1181.md |
 | MIC-1180 | bigmike | todo | 2026-12-29 | Memory watch closes safe unused processes by itself | bigmike/lab/MIC-1180.md |
+| MIC-1179 | bigmike | todo | 2026-12-29 | Whisper dictation worker unloads after 5 minutes idle | bigmike/lab/MIC-1179.md |
 | MIC-1178 | bigmike | todo | 2026-12-29 | Applications tiles open the app in its own window (PWA) | bigmike/lab/MIC-1178.md |
 | MIC-1177 | bigmike | todo | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
-| MIC-1171 | personal-assistant | in_review | 2026-12-29 | MIC-1155: finish 5 open criteria | bigmike/lab/no-project/MIC-1171.md |
-| MIC-1163 | bigmike | todo | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
+| MIC-1176 | gantry | cancelled | 2026-12-29 | Gantry: check and add installable app icon and manifest | gantry/lab/MIC-1176.md |
+| MIC-1175 | learning-german | todo | 2026-12-29 | Learning German: installable app icon and manifest | bigmike/lab/no-project/MIC-1175.md |
+| MIC-1174 | live-camera | todo | 2026-12-29 | Live camera: installable app icon and manifest | bigmike/lab/no-project/MIC-1174.md |
+| MIC-1173 | second-brain-app | todo | 2026-12-29 | Memory: installable app icon and manifest | bigmike/lab/no-project/MIC-1173.md |
+| MIC-1172 | finance app | todo | 2026-12-29 | Finance: installable app icon and manifest | finance/lab/MIC-1172.md |
+| MIC-1171 | personal-assistant | in_progress | 2026-12-29 | MIC-1155: finish 5 open criteria | bigmike/lab/no-project/MIC-1171.md |
+| MIC-1170 | live-camera | cancelled | 2026-12-29 | Live Camera: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1170.md |
+| MIC-1169 | learning-german | cancelled | 2026-12-29 | Learning German: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1169.md |
+| MIC-1168 | cucina | cancelled | 2026-12-29 | Cucina: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1168.md |
+| MIC-1167 | health | cancelled | 2026-12-29 | Health: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1167.md |
+| MIC-1166 | second-brain-app | cancelled | 2026-12-29 | Memory: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1166.md |
+| MIC-1165 | mail | todo | 2026-12-29 | Mail: bigMike panel docked beside the page and Chat-only (remove Assistant tab) | bigmike/lab/no-project/MIC-1165.md |
+| MIC-1164 | personal-finance | todo | 2026-12-29 | Finance: Ask bigMike panel always docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1164.md |
+| MIC-1163 | bigmike | in_progress | 2026-12-29 | Use the mobile layout on phones up to 1000 px wide (unfolded phone) | bigmike/lab/MIC-1163.md |
 | MIC-1162 | bigmike | todo | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
+| MIC-1161 | bigmike | in_progress | 2026-12-29 | Every model call follows the owner's chain of its surface: no fixed model (titles, attachments, wiki… | bigmike/lab/MIC-1161.md |
 | MIC-1159 | bigmike | done | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
-| MIC-1155 | personal-assistant | in_review | 2026-12-29 | MIC-1151: finish 5 open criteria | bigmike/lab/no-project/MIC-1155.md |
-| MIC-1151 | personal-assistant | in_review | 2026-12-29 | MIC-1139: finish 5 open criteria | bigmike/lab/no-project/MIC-1151.md |
+| MIC-1158 | bigmike | todo | 2026-12-29 | Unread/attention markers and counts on every chat list, every view and every navigation button | bigmike/lab/MIC-1158.md |
+| MIC-1157 | bigmike | todo | 2026-12-29 | task card: show running time and last update | bigmike/lab/MIC-1157.md |
+| MIC-1155 | personal-assistant | in_progress | 2026-12-29 | MIC-1151: finish 5 open criteria | bigmike/lab/no-project/MIC-1155.md |
+| MIC-1154 | bigmike | cancelled | 2026-12-29 | bigMike: An agent has no row in the access registry [defect bigmike:access-registry-rows] | bigmike/lab/MIC-1154.md |
+| MIC-1151 | personal-assistant | in_progress | 2026-12-29 | MIC-1139: finish 5 open criteria | bigmike/lab/no-project/MIC-1151.md |
+| MIC-1150 | bigmike | todo | 2026-12-29 | unread reply badges on chat and coding in the bottom bar | bigmike/lab/MIC-1150.md |
 | MIC-1149 | bigmike | done | 2026-12-29 | lowercase space and project names | bigmike/lab/MIC-1149.md |
 | MIC-1148 | bigmike | done | 2026-12-29 | lowercase chat titles | bigmike/lab/MIC-1148.md |
 | MIC-1146 | bigmike | cancelled | 2026-12-29 | MIC-1143: finish 3 open criteria | bigmike/lab/MIC-1146.md |
 | MIC-1145 | bigmike | done | 2026-12-29 | Unify Lab duties list: make all duties deletable and show category | bigmike/lab/MIC-1145.md |
 | MIC-1143 | bigmike | cancelled | 2026-12-29 | MIC-1142: finish 3 open criteria | bigmike/lab/MIC-1143.md |
 | MIC-1142 | bigmike | cancelled | 2026-12-29 | MIC-1138: finish 3 open criteria | bigmike/lab/MIC-1142.md |
-| MIC-1139 | personal-assistant | in_review | 2026-12-29 | Floating "Open chats" button: Settings switch (default off) and never cover Send | bigmike/lab/no-project/MIC-1139.md |
+| MIC-1140 | bigmike | in_progress | 2026-12-29 | Lab Tasks: one meaning of Active, To do tasks must show in the list | bigmike/lab/MIC-1140.md |
+| MIC-1139 | personal-assistant | in_progress | 2026-12-29 | Floating "Open chats" button: Settings switch (default off) and never cover Send | bigmike/lab/no-project/MIC-1139.md |
 | MIC-1138 | bigmike | cancelled | 2026-12-29 | MIC-1089: finish 3 open criteria | bigmike/lab/MIC-1138.md |
 | MIC-1136 | bigmike | done | 2026-12-29 | MIC-1129: finish 1 open criterion | bigmike/lab/MIC-1136.md |
 | MIC-1135 | bigmike | done | 2026-12-28 | MIC-1131: finish 1 open criterion | bigmike/lab/MIC-1135.md |
