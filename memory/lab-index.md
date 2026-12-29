@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-1153 | bigMike | todo | 2026-12-29 | MIC-1152: finish 4 open criteria | bigmike/lab/MIC-1153.md |
 | MIC-1152 | bigMike | todo | 2026-12-29 | MIC-1147: finish 4 open criteria | bigmike/lab/MIC-1152.md |
-| MIC-1151 | personal-assistant | in_progress | 2026-12-29 | MIC-1139: finish 5 open criteria | bigmike/lab/no-project/MIC-1151.md |
+| MIC-1151 | personal-assistant | todo | 2026-12-29 | MIC-1139: finish 5 open criteria | bigmike/lab/no-project/MIC-1151.md |
 | MIC-1149 | bigMike | todo | 2026-12-29 | lowercase space and project names | bigmike/lab/MIC-1149.md |
 | MIC-1148 | bigMike | todo | 2026-12-29 | lowercase chat titles | bigmike/lab/MIC-1148.md |
 | MIC-1147 | bigMike | todo | 2026-12-29 | MIC-1144: finish 4 open criteria | bigmike/lab/MIC-1147.md |
@@ -15,7 +15,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1143 | bigMike | in_review | 2026-12-29 | MIC-1142: finish 3 open criteria | bigmike/lab/MIC-1143.md |
 | MIC-1142 | bigMike | in_review | 2026-12-29 | MIC-1138: finish 3 open criteria | bigmike/lab/MIC-1142.md |
 | MIC-1141 | bigMike | todo | 2026-12-29 | MIC-1080: finish 4 open criteria | bigmike/lab/MIC-1141.md |
-| MIC-1139 | personal-assistant | in_progress | 2026-12-29 | Floating "Open chats" button: Settings switch (default off) and never cover Send | bigmike/lab/no-project/MIC-1139.md |
+| MIC-1139 | personal-assistant | todo | 2026-12-29 | Floating "Open chats" button: Settings switch (default off) and never cover Send | bigmike/lab/no-project/MIC-1139.md |
 | MIC-1138 | bigMike | in_review | 2026-12-29 | MIC-1089: finish 3 open criteria | bigmike/lab/MIC-1138.md |
 | MIC-1136 | bigMike | done | 2026-12-29 | MIC-1129: finish 1 open criterion | bigmike/lab/MIC-1136.md |
 | MIC-1135 | bigMike | done | 2026-12-28 | MIC-1131: finish 1 open criterion | bigmike/lab/MIC-1135.md |
