@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1205 | bigmike | in_progress | 2026-12-29 | Remove legacy Hub agent 'Needs you' box and unread count from Projects | bigmike/lab/MIC-1205.md |
+| MIC-1205 | bigmike | needs_input | 2026-12-29 | Remove legacy Hub agent 'Needs you' box and unread count from Projects | bigmike/lab/MIC-1205.md |
 | MIC-1204 | personal-finance | done | 2026-12-29 | MIC-1202: finish 4 open criteria | bigmike/lab/no-project/MIC-1204.md |
 | MIC-1203 | live-camera | done | 2026-12-29 | MIC-1174: finish 5 open criteria | bigmike/lab/no-project/MIC-1203.md |
 | MIC-1202 | personal-finance | done | 2026-12-29 | MIC-1200: finish 4 open criteria | bigmike/lab/no-project/MIC-1202.md |
