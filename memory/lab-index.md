@@ -4,9 +4,11 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1162 | bigMike | todo | 2026-12-29 | Coding and chats on touch devices: open Fold keeps the list on the left and opens the chat on the ri… | bigmike/lab/MIC-1162.md |
+| MIC-1161 | bigMike | todo | 2026-12-29 | Every model call follows the owner's chain of its surface: no fixed model (titles, attachments, wiki… | bigmike/lab/MIC-1161.md |
 | MIC-1160 | bigMike | todo | 2026-12-29 | MIC-1156: finish 4 open criteria | bigmike/lab/MIC-1160.md |
-| MIC-1159 | bigMike | todo | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
-| MIC-1158 | bigMike | todo | 2026-12-29 | Unread markers on every chat list and view (Projects, Recents, Chat & Code, Hub) | bigmike/lab/MIC-1158.md |
+| MIC-1159 | bigMike | in_progress | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
+| MIC-1158 | bigMike | todo | 2026-12-29 | Unread/attention markers and counts on every chat list, every view and every navigation button | bigmike/lab/MIC-1158.md |
 | MIC-1157 | bigMike | todo | 2026-12-29 | task card: show running time and last update | bigmike/lab/MIC-1157.md |
 | MIC-1156 | bigMike | blocked | 2026-12-29 | MIC-1153: finish 4 open criteria | bigmike/lab/MIC-1156.md |
 | MIC-1155 | personal-assistant | in_progress | 2026-12-29 | MIC-1151: finish 5 open criteria | bigmike/lab/no-project/MIC-1155.md |
