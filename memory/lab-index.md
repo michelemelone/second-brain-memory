@@ -4,10 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1146 | bigMike | todo | 2026-12-29 | MIC-1143: finish 3 open criteria | bigmike/lab/MIC-1146.md |
-| MIC-1145 | bigMike | todo | 2026-12-29 | Unify Lab duties list: make all duties deletable and show category | bigmike/lab/MIC-1145.md |
+| MIC-1146 | bigMike | in_review | 2026-12-29 | MIC-1143: finish 3 open criteria | bigmike/lab/MIC-1146.md |
 | MIC-1144 | bigMike | in_progress | 2026-12-29 | MIC-1141: finish 4 open criteria | bigmike/lab/MIC-1144.md |
-| MIC-1143 | bigMike | blocked | 2026-12-29 | MIC-1142: finish 3 open criteria | bigmike/lab/MIC-1143.md |
+| MIC-1143 | bigMike | in_review | 2026-12-29 | MIC-1142: finish 3 open criteria | bigmike/lab/MIC-1143.md |
 | MIC-1142 | bigMike | in_review | 2026-12-29 | MIC-1138: finish 3 open criteria | bigmike/lab/MIC-1142.md |
 | MIC-1141 | bigMike | in_progress | 2026-12-29 | MIC-1080: finish 4 open criteria | bigmike/lab/MIC-1141.md |
 | MIC-1139 | personal-assistant | in_progress | 2026-12-29 | Floating "Open chats" button: Settings switch (default off) and never cover Send | bigmike/lab/no-project/MIC-1139.md |
