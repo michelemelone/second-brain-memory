@@ -4,9 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1203 | live-camera | todo | 2026-12-29 | MIC-1174: finish 5 open criteria | bigmike/lab/no-project/MIC-1203.md |
+| MIC-1203 | live-camera | in_progress | 2026-12-29 | MIC-1174: finish 5 open criteria | bigmike/lab/no-project/MIC-1203.md |
 | MIC-1202 | personal-finance | in_progress | 2026-12-29 | MIC-1200: finish 4 open criteria | bigmike/lab/no-project/MIC-1202.md |
-| MIC-1201 | second-brain-app | in_progress | 2026-12-29 | MIC-1173: finish 5 open criteria | bigmike/lab/no-project/MIC-1201.md |
+| MIC-1201 | second-brain-app | done | 2026-12-29 | MIC-1173: finish 5 open criteria | bigmike/lab/no-project/MIC-1201.md |
 | MIC-1200 | personal-finance | in_progress | 2026-12-29 | MIC-1199: finish 4 open criteria | bigmike/lab/no-project/MIC-1200.md |
 | MIC-1199 | personal-finance | in_progress | 2026-12-29 | MIC-1198: finish 4 open criteria | bigmike/lab/no-project/MIC-1199.md |
 | MIC-1198 | personal-finance | in_progress | 2026-12-29 | MIC-1164: finish 4 open criteria | bigmike/lab/no-project/MIC-1198.md |
@@ -32,8 +32,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1177 | bigmike | todo | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
 | MIC-1176 | gantry | cancelled | 2026-12-29 | Gantry: check and add installable app icon and manifest | gantry/lab/MIC-1176.md |
 | MIC-1175 | learning-german | done | 2026-12-29 | Learning German: installable app icon and manifest | bigmike/lab/no-project/MIC-1175.md |
-| MIC-1174 | live-camera | blocked | 2026-12-29 | Live camera: installable app icon and manifest | bigmike/lab/no-project/MIC-1174.md |
-| MIC-1173 | second-brain-app | in_progress | 2026-12-29 | Memory: installable app icon and manifest | bigmike/lab/no-project/MIC-1173.md |
+| MIC-1174 | live-camera | in_progress | 2026-12-29 | Live camera: installable app icon and manifest | bigmike/lab/no-project/MIC-1174.md |
+| MIC-1173 | second-brain-app | done | 2026-12-29 | Memory: installable app icon and manifest | bigmike/lab/no-project/MIC-1173.md |
 | MIC-1172 | finance app | todo | 2026-12-29 | Finance: installable app icon and manifest | finance/lab/MIC-1172.md |
 | MIC-1171 | personal-assistant | cancelled | 2026-12-29 | MIC-1155: finish 5 open criteria | bigmike/lab/no-project/MIC-1171.md |
 | MIC-1170 | live-camera | cancelled | 2026-12-29 | Live Camera: embedded bigMike panel docked beside the page (no overlay) | bigmike/lab/no-project/MIC-1170.md |
