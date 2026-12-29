@@ -48,7 +48,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1161 | bigmike | todo | 2026-12-29 | Every model call follows the owner's chain of its surface: no fixed model (titles, attachments, wiki… | bigmike/lab/MIC-1161.md |
 | MIC-1159 | bigmike | done | 2026-12-29 | Remove legacy desktop-style side drawer on mobile chat and use mobile navigation | bigmike/lab/MIC-1159.md |
 | MIC-1158 | bigmike | in_progress | 2026-12-29 | Unread/attention markers and counts on every chat list, every view and every navigation button | bigmike/lab/MIC-1158.md |
-| MIC-1157 | bigmike | in_progress | 2026-12-29 | task card: show running time and last update | bigmike/lab/MIC-1157.md |
+| MIC-1157 | bigmike | todo | 2026-12-29 | task card: show running time and last update | bigmike/lab/MIC-1157.md |
 | MIC-1155 | personal-assistant | cancelled | 2026-12-29 | MIC-1151: finish 5 open criteria | bigmike/lab/no-project/MIC-1155.md |
 | MIC-1154 | bigmike | cancelled | 2026-12-29 | bigMike: An agent has no row in the access registry [defect bigmike:access-registry-rows] | bigmike/lab/MIC-1154.md |
 | MIC-1151 | personal-assistant | cancelled | 2026-12-29 | MIC-1139: finish 5 open criteria | bigmike/lab/no-project/MIC-1151.md |
