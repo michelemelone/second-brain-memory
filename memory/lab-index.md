@@ -4,9 +4,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1252 | bigmike | done | 2026-12-30 | Check (read-only): run survives a web restart | bigmike/lab/MIC-1252.md |
-| MIC-1251 | bigmike | blocked | 2026-12-30 | Live check: run survives a web restart | bigmike/lab/MIC-1251.md |
+| MIC-1252 | bigmike | cancelled | 2026-12-30 | Check (read-only): run survives a web restart | bigmike/lab/MIC-1252.md |
+| MIC-1251 | bigmike | cancelled | 2026-12-30 | Live check: run survives a web restart | bigmike/lab/MIC-1251.md |
 | MIC-1243 | gantry | done | 2026-12-30 | Run Gantry from a release in workspace-prod, separate from its development folder | gantry/lab/MIC-1243.md |
+| MIC-1240 | bigmike | done | 2026-12-30 | Run Lab agent runs in their own service, so the web server restarts at once | bigmike/lab/MIC-1240.md |
 | MIC-1239 | bigmike | done | 2026-12-30 | Hub: open every application in a near-fullscreen popup (95%, X, Esc, backdrop click) | bigmike/lab/MIC-1239.md |
 | MIC-1238 | personal-assistant | done | 2026-12-30 | Minimum gap between chat input and bottom button bar | bigmike/lab/no-project/MIC-1238.md |
 | MIC-1237 | personal-assistant | done | 2026-12-30 | App icon inside project chats | bigmike/lab/no-project/MIC-1237.md |
