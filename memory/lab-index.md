@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1235 | bigmike | todo | 2026-12-30 | Lab: a task that changes two repositories lands, builds and deploys both | bigmike/lab/MIC-1235.md |
+| MIC-1235 | bigmike | in_progress | 2026-12-30 | Lab: a task that changes two repositories lands, builds and deploys both | bigmike/lab/MIC-1235.md |
 | MIC-1234 | bigmike | done | 2026-12-30 | Show the token count in the bigMike chat inside every other app | bigmike/lab/MIC-1234.md |
 | MIC-1233 | bigmike | done | 2026-12-30 | Show the tokens used by every chat answer and every Lab task in bigMike | bigmike/lab/MIC-1233.md |
 | MIC-1232 | bigmike | done | 2026-12-30 | Lab: one short check of the running app after each deploy (60 seconds at most) | bigmike/lab/MIC-1232.md |
@@ -13,7 +13,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1229 | bigmike | done | 2026-12-30 | Settings: Lab page with the process steps and a timeline of phase timings | bigmike/lab/MIC-1229.md |
 | MIC-1228 | bigmike | done | 2026-12-30 | Lab metrics: record how long each phase of a task takes | bigmike/lab/MIC-1228.md |
 | MIC-1227 | mail | done | 2026-12-30 | bigMail chat: hide the answering model and the Change in Settings button | bigmike/lab/no-project/MIC-1227.md |
-| MIC-1226 | mail | todo | 2026-12-30 | bigMail: use the shared engine settings for AI Engines and Default engine & fallbacks | bigmike/lab/no-project/MIC-1226.md |
+| MIC-1226 | mail | done | 2026-12-30 | bigMail: use the shared engine settings for AI Engines and Default engine & fallbacks | bigmike/lab/no-project/MIC-1226.md |
 | MIC-1225 | personal-assistant | done | 2026-12-30 | Shared engine settings keep their choices per application scope | bigmike/lab/no-project/MIC-1225.md |
 | MIC-1224 | personal-assistant | done | 2026-12-30 | Pinned chats: pin icon, separator and ordering in the project chat list | bigmike/lab/no-project/MIC-1224.md |
 | MIC-1223 | personal-assistant | done | 2026-12-30 | Planner: show the Google Calendar events of both Mail accounts | bigmike/lab/no-project/MIC-1223.md |
@@ -24,7 +24,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1218 | mail | done | 2026-12-30 | Mail: calendar access level per account (Enable calendar, scopes, token storage) | bigmike/lab/no-project/MIC-1218.md |
 | MIC-1217 | personal-assistant | done | 2026-12-30 | A task the owner gives to a named coding agent runs only on that engine and waits for its quota | bigmike/lab/no-project/MIC-1217.md |
 | MIC-1216 | personal-assistant | done | 2026-12-30 | Applications screen: make the Cucina tile open https://cucina.beedme.online | bigmike/lab/no-project/MIC-1216.md |
-| MIC-1215 | personal-assistant | todo | 2026-12-30 | New chat page: pure black page with only the message bar at the bottom; logo moves to the top left | bigmike/lab/no-project/MIC-1215.md |
+| MIC-1215 | personal-assistant | in_progress | 2026-12-30 | New chat page: pure black page with only the message bar at the bottom; logo moves to the top left | bigmike/lab/no-project/MIC-1215.md |
 | MIC-1214 | bigmike | done | 2026-12-30 | Skills UI: two tabs (Installed / Auto-learned), category filter, uniform controls and impact-aware d… | bigmike/lab/MIC-1214.md |
 | MIC-1213 | bigmike | done | 2026-12-30 | Skills API: expose usage, origin and delete warnings, and allow deleting any skill cleanly | bigmike/lab/MIC-1213.md |
 | MIC-1212 | bigmike | done | 2026-12-30 | Hub chat list: smaller font, one-line compact rows, 40/60 default split with the chat | bigmike/lab/MIC-1212.md |
