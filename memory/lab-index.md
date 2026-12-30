@@ -22,9 +22,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1212 | bigmike | todo | 2026-12-30 | Hub chat list: smaller font, one-line compact rows, 40/60 default split with the chat | bigmike/lab/MIC-1212.md |
 | MIC-1211 | mail | todo | 2026-12-30 | bigMail: sidebar always docked and resizable, never over the page (reopens MIC-1005 criterion 4) | bigmike/lab/no-project/MIC-1211.md |
 | MIC-1210 | personal-assistant | todo | 2026-12-30 | Each section remembers its place; pressing the active section returns to the first level | bigmike/lab/no-project/MIC-1210.md |
-| MIC-1209 | personal-assistant | in_progress | 2026-12-30 | Back arrow and browser/Android Back go up one level inside the current section | bigmike/lab/no-project/MIC-1209.md |
+| MIC-1209 | personal-assistant | todo | 2026-12-30 | Back arrow and browser/Android Back go up one level inside the current section | bigmike/lab/no-project/MIC-1209.md |
 | MIC-1208 | personal-assistant | done | 2026-12-30 | Desktop and unfolded Fold: chat list stays in the left column, chat on the right | bigmike/lab/no-project/MIC-1208.md |
-| MIC-1207 | personal-assistant | in_progress | 2026-12-30 | Navigation: stable list on the left, hierarchical back in Chat, Projects and Coding | bigmike/lab/no-project/MIC-1207.md |
+| MIC-1207 | personal-assistant | todo | 2026-12-30 | Navigation: stable list on the left, hierarchical back in Chat, Projects and Coding | bigmike/lab/no-project/MIC-1207.md |
 | MIC-1206 | bigmike | cancelled | 2026-12-30 | bigMike: Doctor: build — broken [defect bigmike:doctor-build] | bigmike/lab/MIC-1206.md |
 | MIC-1205 | bigmike | done | 2026-12-29 | Remove legacy Hub agent 'Needs you' box and unread count from Projects | bigmike/lab/MIC-1205.md |
 | MIC-1204 | personal-finance | done | 2026-12-29 | MIC-1202: finish 4 open criteria | bigmike/lab/no-project/MIC-1204.md |
