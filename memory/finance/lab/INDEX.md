@@ -5,7 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1245 | finance app | in_progress | 2026-12-30 | Run finance app from a release in workspace-prod | MIC-1245.md |
+| MIC-1245 | finance app | done | 2026-12-30 | Run finance app from a release in workspace-prod | MIC-1245.md |
 | MIC-1172 | finance app | done | 2026-12-29 | Finance: installable app icon and manifest | MIC-1172.md |
 | MIC-979 | finance app | done | 2026-12-22 | Finance app: review of the whole app and a ranked plan of functional improvements (no code) | MIC-979.md |
 | MIC-978 | finance app | done | 2026-12-22 | Finance on the open Fold: Ask bigMike panel is cut and the left menu must overlay it | MIC-978.md |

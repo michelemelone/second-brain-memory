@@ -16,10 +16,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1253 | bigmike | cancelled | 2026-12-30 | Check (read-only): which data folder a run sees | bigmike/lab/MIC-1253.md |
 | MIC-1252 | bigmike | cancelled | 2026-12-30 | Check (read-only): run survives a web restart | bigmike/lab/MIC-1252.md |
 | MIC-1251 | bigmike | cancelled | 2026-12-30 | Live check: run survives a web restart | bigmike/lab/MIC-1251.md |
-| MIC-1245 | finance app | in_progress | 2026-12-30 | Run finance app from a release in workspace-prod | finance/lab/MIC-1245.md |
+| MIC-1245 | finance app | done | 2026-12-30 | Run finance app from a release in workspace-prod | finance/lab/MIC-1245.md |
 | MIC-1244 | cucina | in_progress | 2026-12-30 | Run cucina from a release in workspace-prod | bigmike/lab/no-project/MIC-1244.md |
 | MIC-1243 | gantry | done | 2026-12-30 | Run Gantry from a release in workspace-prod, separate from its development folder | gantry/lab/MIC-1243.md |
-| MIC-1242 | bigmike | todo | 2026-12-30 | Nightly full test suite and end-to-end check of the main paths | bigmike/lab/MIC-1242.md |
+| MIC-1242 | bigmike | in_progress | 2026-12-30 | Nightly full test suite and end-to-end check of the main paths | bigmike/lab/MIC-1242.md |
 | MIC-1241 | bigmike | done | 2026-12-30 | Agents develop and test on test data, never on the real data | bigmike/lab/MIC-1241.md |
 | MIC-1240 | bigmike | done | 2026-12-30 | Run Lab agent runs in their own service, so the web server restarts at once | bigmike/lab/MIC-1240.md |
 | MIC-1239 | bigmike | done | 2026-12-30 | Hub: open every application in a near-fullscreen popup (95%, X, Esc, backdrop click) | bigmike/lab/MIC-1239.md |
