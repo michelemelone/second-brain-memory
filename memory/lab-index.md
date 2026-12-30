@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1232 | bigmike | todo | 2026-12-30 | Lab: one short check of the running app after each deploy (60 seconds at most) | bigmike/lab/MIC-1232.md |
 | MIC-1231 | bigmike | todo | 2026-12-30 | Lab: a failed delivery names only the failing tests and their errors | bigmike/lab/MIC-1231.md |
 | MIC-1230 | bigmike | todo | 2026-12-30 | Lab: the running indicator shows every run, including Antigravity ones | bigmike/lab/MIC-1230.md |
 | MIC-1229 | bigmike | todo | 2026-12-30 | Settings: Lab page with the process steps and a timeline of phase timings | bigmike/lab/MIC-1229.md |
@@ -15,7 +16,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1223 | personal-assistant | done | 2026-12-30 | Planner: show the Google Calendar events of both Mail accounts | bigmike/lab/no-project/MIC-1223.md |
 | MIC-1222 | mail | todo | 2026-12-30 | Mail: calendar create, edit, delete screens, activity with Undo, and a bigMike command | bigmike/lab/no-project/MIC-1222.md |
 | MIC-1221 | mail | done | 2026-12-30 | Mail: calendar writes API with confirm, log and Undo (create, edit, delete) | bigmike/lab/no-project/MIC-1221.md |
-| MIC-1220 | mail | in_progress | 2026-12-30 | Mail: Calendar view in the sidebar (agenda and month, both accounts) | bigmike/lab/no-project/MIC-1220.md |
+| MIC-1220 | mail | done | 2026-12-30 | Mail: Calendar view in the sidebar (agenda and month, both accounts) | bigmike/lab/no-project/MIC-1220.md |
 | MIC-1219 | mail | done | 2026-12-30 | Mail: sync Google Calendar events of both accounts into the Mail database | bigmike/lab/no-project/MIC-1219.md |
 | MIC-1218 | mail | done | 2026-12-30 | Mail: calendar access level per account (Enable calendar, scopes, token storage) | bigmike/lab/no-project/MIC-1218.md |
 | MIC-1217 | personal-assistant | done | 2026-12-30 | A task the owner gives to a named coding agent runs only on that engine and waits for its quota | bigmike/lab/no-project/MIC-1217.md |
