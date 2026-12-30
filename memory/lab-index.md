@@ -12,13 +12,13 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1222 | mail | todo | 2026-12-30 | Mail: calendar create, edit, delete screens, activity with Undo, and a bigMike command | bigmike/lab/no-project/MIC-1222.md |
 | MIC-1221 | mail | todo | 2026-12-30 | Mail: calendar writes API with confirm, log and Undo (create, edit, delete) | bigmike/lab/no-project/MIC-1221.md |
 | MIC-1220 | mail | todo | 2026-12-30 | Mail: Calendar view in the sidebar (agenda and month, both accounts) | bigmike/lab/no-project/MIC-1220.md |
-| MIC-1219 | mail | todo | 2026-12-30 | Mail: sync Google Calendar events of both accounts into the Mail database | bigmike/lab/no-project/MIC-1219.md |
+| MIC-1219 | mail | in_progress | 2026-12-30 | Mail: sync Google Calendar events of both accounts into the Mail database | bigmike/lab/no-project/MIC-1219.md |
 | MIC-1218 | mail | done | 2026-12-30 | Mail: calendar access level per account (Enable calendar, scopes, token storage) | bigmike/lab/no-project/MIC-1218.md |
 | MIC-1217 | personal-assistant | done | 2026-12-30 | A task the owner gives to a named coding agent runs only on that engine and waits for its quota | bigmike/lab/no-project/MIC-1217.md |
 | MIC-1216 | personal-assistant | todo | 2026-12-30 | Applications screen: make the Cucina tile open https://cucina.beedme.online | bigmike/lab/no-project/MIC-1216.md |
 | MIC-1215 | personal-assistant | todo | 2026-12-30 | New chat page: pure black page with only the message bar at the bottom; logo moves to the top left | bigmike/lab/no-project/MIC-1215.md |
 | MIC-1214 | bigmike | todo | 2026-12-30 | Skills UI: two tabs (Installed / Auto-learned), category filter, uniform controls and impact-aware d… | bigmike/lab/MIC-1214.md |
-| MIC-1213 | bigmike | in_progress | 2026-12-30 | Skills API: expose usage, origin and delete warnings, and allow deleting any skill cleanly | bigmike/lab/MIC-1213.md |
+| MIC-1213 | bigmike | done | 2026-12-30 | Skills API: expose usage, origin and delete warnings, and allow deleting any skill cleanly | bigmike/lab/MIC-1213.md |
 | MIC-1212 | bigmike | done | 2026-12-30 | Hub chat list: smaller font, one-line compact rows, 40/60 default split with the chat | bigmike/lab/MIC-1212.md |
 | MIC-1211 | mail | done | 2026-12-30 | bigMail: sidebar always docked and resizable, never over the page (reopens MIC-1005 criterion 4) | bigmike/lab/no-project/MIC-1211.md |
 | MIC-1210 | personal-assistant | done | 2026-12-30 | Each section remembers its place; pressing the active section returns to the first level | bigmike/lab/no-project/MIC-1210.md |
