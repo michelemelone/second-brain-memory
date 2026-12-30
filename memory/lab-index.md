@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1253 | bigmike | done | 2026-12-30 | Check (read-only): which data folder a run sees | bigmike/lab/MIC-1253.md |
 | MIC-1252 | bigmike | cancelled | 2026-12-30 | Check (read-only): run survives a web restart | bigmike/lab/MIC-1252.md |
 | MIC-1251 | bigmike | cancelled | 2026-12-30 | Live check: run survives a web restart | bigmike/lab/MIC-1251.md |
 | MIC-1243 | gantry | done | 2026-12-30 | Run Gantry from a release in workspace-prod, separate from its development folder | gantry/lab/MIC-1243.md |
