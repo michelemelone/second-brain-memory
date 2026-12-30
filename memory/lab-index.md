@@ -4,6 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1258 | bigmike | in_progress | 2026-12-30 | Docs: where direct runs are tested | bigmike/lab/MIC-1258.md |
+| MIC-1257 | bigmike | done | 2026-12-30 | Docs: how to deliver a task copy | bigmike/lab/MIC-1257.md |
 | MIC-1256 | personal-assistant | done | 2026-12-30 | Each project's own app icon in project chats and chat lists (Gantry logo included) | bigmike/lab/no-project/MIC-1256.md |
 | MIC-1255 | bigmike | done | 2026-12-30 | Test direct run B (read-only) | bigmike/lab/MIC-1255.md |
 | MIC-1254 | bigmike | done | 2026-12-30 | Test direct run A (read-only) | bigmike/lab/MIC-1254.md |
