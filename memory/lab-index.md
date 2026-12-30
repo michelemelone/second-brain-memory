@@ -14,7 +14,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1220 | mail | todo | 2026-12-30 | Mail: Calendar view in the sidebar (agenda and month, both accounts) | bigmike/lab/no-project/MIC-1220.md |
 | MIC-1219 | mail | todo | 2026-12-30 | Mail: sync Google Calendar events of both accounts into the Mail database | bigmike/lab/no-project/MIC-1219.md |
 | MIC-1218 | mail | blocked | 2026-12-30 | Mail: calendar access level per account (Enable calendar, scopes, token storage) | bigmike/lab/no-project/MIC-1218.md |
-| MIC-1217 | personal-assistant | todo | 2026-12-30 | A task the owner gives to a named coding agent runs only on that engine and waits for its quota | bigmike/lab/no-project/MIC-1217.md |
+| MIC-1217 | personal-assistant | done | 2026-12-30 | A task the owner gives to a named coding agent runs only on that engine and waits for its quota | bigmike/lab/no-project/MIC-1217.md |
 | MIC-1216 | personal-assistant | todo | 2026-12-30 | Applications screen: make the Cucina tile open https://cucina.beedme.online | bigmike/lab/no-project/MIC-1216.md |
 | MIC-1215 | personal-assistant | todo | 2026-12-30 | New chat page: pure black page with only the message bar at the bottom; logo moves to the top left | bigmike/lab/no-project/MIC-1215.md |
 | MIC-1214 | bigmike | todo | 2026-12-30 | Skills UI: two tabs (Installed / Auto-learned), category filter, uniform controls and impact-aware d… | bigmike/lab/MIC-1214.md |
