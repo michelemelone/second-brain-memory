@@ -5,11 +5,11 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-1234 | bigmike | todo | 2026-12-30 | Show the token count in the bigMike chat inside every other app | bigmike/lab/MIC-1234.md |
-| MIC-1233 | bigmike | todo | 2026-12-30 | Show the tokens used by every chat answer and every Lab task in bigMike | bigmike/lab/MIC-1233.md |
-| MIC-1232 | bigmike | todo | 2026-12-30 | Lab: one short check of the running app after each deploy (60 seconds at most) | bigmike/lab/MIC-1232.md |
+| MIC-1233 | bigmike | in_progress | 2026-12-30 | Show the tokens used by every chat answer and every Lab task in bigMike | bigmike/lab/MIC-1233.md |
+| MIC-1232 | bigmike | in_progress | 2026-12-30 | Lab: one short check of the running app after each deploy (60 seconds at most) | bigmike/lab/MIC-1232.md |
 | MIC-1231 | bigmike | todo | 2026-12-30 | Lab: a failed delivery names only the failing tests and their errors | bigmike/lab/MIC-1231.md |
 | MIC-1230 | bigmike | done | 2026-12-30 | Lab: the running indicator shows every run, including Antigravity ones | bigmike/lab/MIC-1230.md |
-| MIC-1229 | bigmike | todo | 2026-12-30 | Settings: Lab page with the process steps and a timeline of phase timings | bigmike/lab/MIC-1229.md |
+| MIC-1229 | bigmike | in_progress | 2026-12-30 | Settings: Lab page with the process steps and a timeline of phase timings | bigmike/lab/MIC-1229.md |
 | MIC-1228 | bigmike | done | 2026-12-30 | Lab metrics: record how long each phase of a task takes | bigmike/lab/MIC-1228.md |
 | MIC-1227 | mail | done | 2026-12-30 | bigMail chat: hide the answering model and the Change in Settings button | bigmike/lab/no-project/MIC-1227.md |
 | MIC-1226 | mail | todo | 2026-12-30 | bigMail: use the shared engine settings for AI Engines and Default engine & fallbacks | bigmike/lab/no-project/MIC-1226.md |
