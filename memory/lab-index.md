@@ -31,7 +31,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1181 | bigmike | done | 2026-12-29 | Memory watch restarts the chromium container when it is stuck in swap | bigmike/lab/MIC-1181.md |
 | MIC-1180 | bigmike | done | 2026-12-29 | Memory watch closes safe unused processes by itself | bigmike/lab/MIC-1180.md |
 | MIC-1179 | bigmike | done | 2026-12-29 | Whisper dictation worker unloads after 5 minutes idle | bigmike/lab/MIC-1179.md |
-| MIC-1178 | bigmike | todo | 2026-12-30 | Applications tiles open the app in its own window (PWA) | bigmike/lab/MIC-1178.md |
+| MIC-1178 | bigmike | needs_input | 2026-12-30 | Applications tiles open the app in its own window (PWA) | bigmike/lab/MIC-1178.md |
 | MIC-1177 | bigmike | done | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
 | MIC-1176 | gantry | cancelled | 2026-12-29 | Gantry: check and add installable app icon and manifest | gantry/lab/MIC-1176.md |
 | MIC-1175 | learning-german | done | 2026-12-29 | Learning German: installable app icon and manifest | bigmike/lab/no-project/MIC-1175.md |
