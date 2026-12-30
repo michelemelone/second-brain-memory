@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1262 | bigmike | in_progress | 2026-12-30 | Applications: open each app fullscreen (no iframe) and back returns to the app list | bigmike/lab/MIC-1262.md |
+| MIC-1262 | bigmike | todo | 2026-12-30 | Applications: open each app fullscreen (no iframe) and back returns to the app list | bigmike/lab/MIC-1262.md |
 | MIC-1261 | personal-assistant | done | 2026-12-30 | Reorder project groups by drag and drop (mouse and long-press on phone) | bigmike/lab/no-project/MIC-1261.md |
 | MIC-1260 | personal-assistant | done | 2026-12-30 | Visible pin button on every chat row and every project group, mobile included | bigmike/lab/no-project/MIC-1260.md |
 | MIC-1259 | personal-assistant | done | 2026-12-30 | Projects list: show each project's app icon instead of the coloured letter circle | bigmike/lab/no-project/MIC-1259.md |
