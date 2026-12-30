@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-1261 | personal-assistant | in_progress | 2026-12-30 | Reorder project groups by drag and drop (mouse and long-press on phone) | bigmike/lab/no-project/MIC-1261.md |
-| MIC-1260 | personal-assistant | in_progress | 2026-12-30 | Visible pin button on every chat row and every project group, mobile included | bigmike/lab/no-project/MIC-1260.md |
+| MIC-1260 | personal-assistant | done | 2026-12-30 | Visible pin button on every chat row and every project group, mobile included | bigmike/lab/no-project/MIC-1260.md |
 | MIC-1259 | personal-assistant | done | 2026-12-30 | Projects list: show each project's app icon instead of the coloured letter circle | bigmike/lab/no-project/MIC-1259.md |
 | MIC-1258 | bigmike | done | 2026-12-30 | Docs: where direct runs are tested | bigmike/lab/MIC-1258.md |
 | MIC-1257 | bigmike | done | 2026-12-30 | Docs: how to deliver a task copy | bigmike/lab/MIC-1257.md |
