@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1263 | bigmike | cancelled | 2026-12-30 | End-to-end tests of the main paths, then into the nightly check | bigmike/lab/MIC-1263.md |
 | MIC-1262 | bigmike | done | 2026-12-30 | Applications: open each app fullscreen (no iframe) and back returns to the app list | bigmike/lab/MIC-1262.md |
 | MIC-1261 | personal-assistant | done | 2026-12-30 | Reorder project groups by drag and drop (mouse and long-press on phone) | bigmike/lab/no-project/MIC-1261.md |
 | MIC-1260 | personal-assistant | done | 2026-12-30 | Visible pin button on every chat row and every project group, mobile included | bigmike/lab/no-project/MIC-1260.md |
@@ -16,10 +17,15 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1253 | bigmike | cancelled | 2026-12-30 | Check (read-only): which data folder a run sees | bigmike/lab/MIC-1253.md |
 | MIC-1252 | bigmike | cancelled | 2026-12-30 | Check (read-only): run survives a web restart | bigmike/lab/MIC-1252.md |
 | MIC-1251 | bigmike | cancelled | 2026-12-30 | Live check: run survives a web restart | bigmike/lab/MIC-1251.md |
+| MIC-1250 | bigmike | cancelled | 2026-12-30 | Delete the switched-off legacy delivery gates | bigmike/lab/MIC-1250.md |
+| MIC-1249 | second-brain-app | cancelled | 2026-12-30 | Run second-brain-app from a release in workspace-prod | bigmike/lab/no-project/MIC-1249.md |
+| MIC-1248 | live-camera | cancelled | 2026-12-30 | Run live-camera from a release in workspace-prod | bigmike/lab/no-project/MIC-1248.md |
+| MIC-1247 | learning-german | cancelled | 2026-12-30 | Run learning-german from a release in workspace-prod | bigmike/lab/no-project/MIC-1247.md |
+| MIC-1246 | health | cancelled | 2026-12-30 | Run health from a release in workspace-prod | bigmike/lab/no-project/MIC-1246.md |
 | MIC-1245 | finance app | done | 2026-12-30 | Run finance app from a release in workspace-prod | finance/lab/MIC-1245.md |
 | MIC-1244 | cucina | done | 2026-12-30 | Run cucina from a release in workspace-prod | bigmike/lab/no-project/MIC-1244.md |
 | MIC-1243 | gantry | done | 2026-12-30 | Run Gantry from a release in workspace-prod, separate from its development folder | gantry/lab/MIC-1243.md |
-| MIC-1242 | bigmike | in_progress | 2026-12-30 | Nightly full test suite and end-to-end check of the main paths | bigmike/lab/MIC-1242.md |
+| MIC-1242 | bigmike | cancelled | 2026-12-30 | Nightly full test suite and end-to-end check of the main paths | bigmike/lab/MIC-1242.md |
 | MIC-1241 | bigmike | done | 2026-12-30 | Agents develop and test on test data, never on the real data | bigmike/lab/MIC-1241.md |
 | MIC-1240 | bigmike | done | 2026-12-30 | Run Lab agent runs in their own service, so the web server restarts at once | bigmike/lab/MIC-1240.md |
 | MIC-1239 | bigmike | done | 2026-12-30 | Hub: open every application in a near-fullscreen popup (95%, X, Esc, backdrop click) | bigmike/lab/MIC-1239.md |
