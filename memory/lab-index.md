@@ -13,7 +13,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1228 | bigmike | done | 2026-12-30 | Lab metrics: record how long each phase of a task takes | bigmike/lab/MIC-1228.md |
 | MIC-1227 | mail | done | 2026-12-30 | bigMail chat: hide the answering model and the Change in Settings button | bigmike/lab/no-project/MIC-1227.md |
 | MIC-1226 | mail | todo | 2026-12-30 | bigMail: use the shared engine settings for AI Engines and Default engine & fallbacks | bigmike/lab/no-project/MIC-1226.md |
-| MIC-1225 | personal-assistant | todo | 2026-12-30 | Shared engine settings keep their choices per application scope | bigmike/lab/no-project/MIC-1225.md |
+| MIC-1225 | personal-assistant | blocked | 2026-12-30 | Shared engine settings keep their choices per application scope | bigmike/lab/no-project/MIC-1225.md |
 | MIC-1224 | personal-assistant | in_progress | 2026-12-30 | Pinned chats: pin icon, separator and ordering in the project chat list | bigmike/lab/no-project/MIC-1224.md |
 | MIC-1223 | personal-assistant | done | 2026-12-30 | Planner: show the Google Calendar events of both Mail accounts | bigmike/lab/no-project/MIC-1223.md |
 | MIC-1222 | mail | done | 2026-12-30 | Mail: calendar create, edit, delete screens, activity with Undo, and a bigMike command | bigmike/lab/no-project/MIC-1222.md |
