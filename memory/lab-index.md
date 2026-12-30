@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1256 | personal-assistant | done | 2026-12-30 | Each project's own app icon in project chats and chat lists (Gantry logo included) | bigmike/lab/no-project/MIC-1256.md |
 | MIC-1255 | bigmike | done | 2026-12-30 | Test direct run B (read-only) | bigmike/lab/MIC-1255.md |
 | MIC-1254 | bigmike | done | 2026-12-30 | Test direct run A (read-only) | bigmike/lab/MIC-1254.md |
 | MIC-1253 | bigmike | cancelled | 2026-12-30 | Check (read-only): which data folder a run sees | bigmike/lab/MIC-1253.md |
