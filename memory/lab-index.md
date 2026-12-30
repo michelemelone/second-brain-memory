@@ -4,7 +4,6 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1227 | mail | todo | 2026-12-30 | bigMail chat: hide the answering model and the Change in Settings button | bigmike/lab/no-project/MIC-1227.md |
 | MIC-1226 | mail | todo | 2026-12-30 | bigMail: use the shared engine settings for AI Engines and Default engine & fallbacks | bigmike/lab/no-project/MIC-1226.md |
 | MIC-1225 | personal-assistant | todo | 2026-12-30 | Shared engine settings keep their choices per application scope | bigmike/lab/no-project/MIC-1225.md |
 | MIC-1224 | personal-assistant | todo | 2026-12-30 | Pinned chats: pin icon, separator and ordering in the project chat list | bigmike/lab/no-project/MIC-1224.md |
