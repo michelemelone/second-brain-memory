@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1235 | bigmike | in_progress | 2026-12-30 | Lab: a task that changes two repositories lands, builds and deploys both | bigmike/lab/MIC-1235.md |
+| MIC-1235 | bigmike | done | 2026-12-30 | Lab: a task that changes two repositories lands, builds and deploys both | bigmike/lab/MIC-1235.md |
 | MIC-1234 | bigmike | done | 2026-12-30 | Show the token count in the bigMike chat inside every other app | bigmike/lab/MIC-1234.md |
 | MIC-1233 | bigmike | done | 2026-12-30 | Show the tokens used by every chat answer and every Lab task in bigMike | bigmike/lab/MIC-1233.md |
 | MIC-1232 | bigmike | done | 2026-12-30 | Lab: one short check of the running app after each deploy (60 seconds at most) | bigmike/lab/MIC-1232.md |
