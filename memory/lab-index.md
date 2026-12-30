@@ -4,6 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1238 | personal-assistant | in_progress | 2026-12-30 | Minimum gap between chat input and bottom button bar | bigmike/lab/no-project/MIC-1238.md |
+| MIC-1237 | personal-assistant | in_progress | 2026-12-30 | App icon inside project chats | bigmike/lab/no-project/MIC-1237.md |
+| MIC-1236 | bigmike | done | 2026-12-30 | Show output speed (tok/s) on chat answers and put the token line on a single line | bigmike/lab/MIC-1236.md |
 | MIC-1235 | bigmike | done | 2026-12-30 | Lab: a task that changes two repositories lands, builds and deploys both | bigmike/lab/MIC-1235.md |
 | MIC-1234 | bigmike | done | 2026-12-30 | Show the token count in the bigMike chat inside every other app | bigmike/lab/MIC-1234.md |
 | MIC-1233 | bigmike | done | 2026-12-30 | Show the tokens used by every chat answer and every Lab task in bigMike | bigmike/lab/MIC-1233.md |
