@@ -4,8 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1298 | bigmike | in_progress | 2026-12-31 | Update banner fails with 'Unknown service bigmike-lab.service' | bigmike/lab/MIC-1298.md |
-| MIC-1297 | bigmike | todo | 2026-12-31 | Fold unfolded: the chat list stays collapsed, and the rail button shows an empty column | bigmike/lab/MIC-1297.md |
+| MIC-1298 | bigmike | done | 2026-12-31 | Update banner fails with 'Unknown service bigmike-lab.service' | bigmike/lab/MIC-1298.md |
+| MIC-1297 | bigmike | in_progress | 2026-12-31 | Fold unfolded: the chat list stays collapsed, and the rail button shows an empty column | bigmike/lab/MIC-1297.md |
 | MIC-1296 | bigmike | todo | 2026-12-31 | Every other key behind bigkeys too: Gantry key files, app .env files, anything left in private | bigmike/lab/MIC-1296.md |
 | MIC-1295 | bigmike | in_progress | 2026-12-31 | Important secrets belong to bigkeys only: bigMike asks, never reads; delete the old copies | bigmike/lab/MIC-1295.md |
 | MIC-1294 | bigmike | done | 2026-12-31 | Skills check-up: every skill works for every agent (document skills missing their tools) | bigmike/lab/MIC-1294.md |
