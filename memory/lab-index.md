@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1313 | beedme-server | done | 2026-12-31 | Fix Phase 2A cutover blockers: /opt/big-agents opencode-real + playwright, systemd env overrides, an… | beedme-server/lab/MIC-1313.md |
 | MIC-1312 | bigmike | done | 2026-12-31 | Systemd cutover and big-agents runtime compatibility for bigmike.service and bigmike-lab.service | bigmike/lab/MIC-1312.md |
 | MIC-1311 | beedme-server | done | 2026-12-31 | big-agents installer: OS user, bigdev workspace ACLs, shared tools and verification script | beedme-server/lab/MIC-1311.md |
 | MIC-1310 | beedme-server | done | 2026-12-31 | Move opencode-web.env to /etc/credstore and convert opencode-web to a system service | beedme-server/lab/MIC-1310.md |
