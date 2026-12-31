@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-1265 | bigmike | done | 2026-12-31 | bigMike: Doctor: build — broken [defect bigmike:doctor-build] | bigmike/lab/MIC-1265.md |
-| MIC-1264 | bigmike | todo | 2026-12-31 | Security: 1 new finding(s) to review | bigmike/lab/MIC-1264.md |
+| MIC-1264 | bigmike | done | 2026-12-31 | Security: 1 new finding(s) to review | bigmike/lab/MIC-1264.md |
 | MIC-1263 | bigmike | cancelled | 2026-12-30 | End-to-end tests of the main paths, then into the nightly check | bigmike/lab/MIC-1263.md |
 | MIC-1262 | bigmike | done | 2026-12-30 | Applications: open each app fullscreen (no iframe) and back returns to the app list | bigmike/lab/MIC-1262.md |
 | MIC-1261 | personal-assistant | done | 2026-12-30 | Reorder project groups by drag and drop (mouse and long-press on phone) | bigmike/lab/no-project/MIC-1261.md |
