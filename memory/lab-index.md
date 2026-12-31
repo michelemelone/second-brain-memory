@@ -4,8 +4,11 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1282 | bigmike | done | 2026-12-31 | Lab screen check: include real bigmike-shot navigation and gesture flags in uiCheckPlan | bigmike/lab/MIC-1282.md |
+| MIC-1281 | bigmike | in_progress | 2026-12-31 | Lab: queue safe restart of bigmike-lab.service when server code changes | bigmike/lab/MIC-1281.md |
+| MIC-1280 | personal-assistant | in_progress | 2026-12-31 | Planner: items created in the Planner show 'Open' to Google Calendar, and prove the Google write liv… | bigmike/lab/no-project/MIC-1280.md |
 | MIC-1279 | personal-assistant | done | 2026-12-31 | Chat list context menu must need a longer still press, never open while scrolling | bigmike/lab/no-project/MIC-1279.md |
-| MIC-1278 | bigmike | blocked | 2026-12-31 | Lab Inbox & TaskPage: show clear blocked reason, clickable unblock options and 'Other...' input | bigmike/lab/MIC-1278.md |
+| MIC-1278 | bigmike | done | 2026-12-31 | Lab Inbox & TaskPage: show clear blocked reason, clickable unblock options and 'Other...' input | bigmike/lab/MIC-1278.md |
 | MIC-1277 | personal-assistant | done | 2026-12-31 | Android app: an application tile opens the installed app (or Chrome), never inside the bigMike WebVi… | bigmike/lab/no-project/MIC-1277.md |
 | MIC-1276 | personal-assistant | done | 2026-12-31 | Planner: every item added (to-do or event) asks the calendar and the time, and is also created in Go… | bigmike/lab/no-project/MIC-1276.md |
 | MIC-1275 | personal-assistant | done | 2026-12-31 | Planner: structure the bottom Sources footer into readable rows | bigmike/lab/no-project/MIC-1275.md |
