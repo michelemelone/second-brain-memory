@@ -5,6 +5,9 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1311 | beedme-server | todo | 2026-12-31 | big-agents installer: OS user, bigdev workspace ACLs, shared tools and verification script | MIC-1311.md |
+| MIC-1310 | beedme-server | todo | 2026-12-31 | Move opencode-web.env to /etc/credstore and convert opencode-web to a system service | MIC-1310.md |
+| MIC-1308 | beedme-server | todo | 2026-12-31 | Phase 2A: Isolate AI agents under dedicated non-sudo OS user big-agents | MIC-1308.md |
 | MIC-1307 | beedme-server | done | 2026-12-31 | Fix MIC-1304 install-configs.sh so it never moves bind-mounted Docker container configs | MIC-1307.md |
 | MIC-1304 | beedme-server | done | 2026-12-31 | Docker container configs under ~/containers: readable only by bigdocker | MIC-1304.md |
 | MIC-950 | beedme-server | done | 2026-12-19 | Deploy hardened FlareSolverr container in media-docker-compose.yaml | MIC-950.md |

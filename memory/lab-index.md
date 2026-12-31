@@ -4,8 +4,12 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1311 | beedme-server | todo | 2026-12-31 | big-agents installer: OS user, bigdev workspace ACLs, shared tools and verification script | beedme-server/lab/MIC-1311.md |
+| MIC-1310 | beedme-server | todo | 2026-12-31 | Move opencode-web.env to /etc/credstore and convert opencode-web to a system service | beedme-server/lab/MIC-1310.md |
+| MIC-1309 | bigmike | todo | 2026-12-31 | Decouple user-service restarts via beedme restart-runner so bigmike/bigmike-lab can run as big-agent… | bigmike/lab/MIC-1309.md |
+| MIC-1308 | beedme-server | todo | 2026-12-31 | Phase 2A: Isolate AI agents under dedicated non-sudo OS user big-agents | beedme-server/lab/MIC-1308.md |
 | MIC-1307 | beedme-server | done | 2026-12-31 | Fix MIC-1304 install-configs.sh so it never moves bind-mounted Docker container configs | beedme-server/lab/MIC-1307.md |
-| MIC-1306 | bigmike | in_progress | 2026-12-31 | bigkeys cleanup: drop legacy BIGMIKE_DEEPGRAM_API_KEY and fix dropEnvVars file ownership | bigmike/lab/MIC-1306.md |
+| MIC-1306 | bigmike | done | 2026-12-31 | bigkeys cleanup: drop legacy BIGMIKE_DEEPGRAM_API_KEY and fix dropEnvVars file ownership | bigmike/lab/MIC-1306.md |
 | MIC-1305 | bigmike | done | 2026-12-31 | Remove the list collapse arrows everywhere: the column is resized by hand | bigmike/lab/MIC-1305.md |
 | MIC-1304 | beedme-server | done | 2026-12-31 | Docker container configs under ~/containers: readable only by bigdocker | beedme-server/lab/MIC-1304.md |
 | MIC-1303 | mail | done | 2026-12-31 | Mail: Google OAuth client secret and refresh tokens behind bigkeys | bigmike/lab/no-project/MIC-1303.md |
