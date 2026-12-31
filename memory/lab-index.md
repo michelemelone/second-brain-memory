@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1291 | bigmike | in_progress | 2026-12-31 | Every agent can read every bigMike chat (read-only), from a link or an id | bigmike/lab/MIC-1291.md |
+| MIC-1291 | bigmike | done | 2026-12-31 | Remove the block: agents on the server read the bigMike chats database (no new rule, no new door) | bigmike/lab/MIC-1291.md |
 | MIC-1290 | bigmike | done | 2026-12-31 | Links must always open: remove the contradictory BROWSER rule and add the anti-bot fallback | bigmike/lab/MIC-1290.md |
 | MIC-1289 | bigmike | done | 2026-12-31 | Duties must never reappear after delete: remove the startup auto-import and the automatic creation | bigmike/lab/MIC-1289.md |
 | MIC-1288 | bigmike | done | 2026-12-31 | Audit every app inside the Android shell: status bar, system bars, Fold layouts | bigmike/lab/MIC-1288.md |
