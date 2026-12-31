@@ -4,6 +4,8 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1307 | beedme-server | done | 2026-12-31 | Fix MIC-1304 install-configs.sh so it never moves bind-mounted Docker container configs | beedme-server/lab/MIC-1307.md |
+| MIC-1306 | bigmike | in_progress | 2026-12-31 | bigkeys cleanup: drop legacy BIGMIKE_DEEPGRAM_API_KEY and fix dropEnvVars file ownership | bigmike/lab/MIC-1306.md |
 | MIC-1305 | bigmike | done | 2026-12-31 | Remove the list collapse arrows everywhere: the column is resized by hand | bigmike/lab/MIC-1305.md |
 | MIC-1304 | beedme-server | done | 2026-12-31 | Docker container configs under ~/containers: readable only by bigdocker | beedme-server/lab/MIC-1304.md |
 | MIC-1303 | mail | done | 2026-12-31 | Mail: Google OAuth client secret and refresh tokens behind bigkeys | bigmike/lab/no-project/MIC-1303.md |

@@ -5,6 +5,7 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1307 | beedme-server | done | 2026-12-31 | Fix MIC-1304 install-configs.sh so it never moves bind-mounted Docker container configs | MIC-1307.md |
 | MIC-1304 | beedme-server | done | 2026-12-31 | Docker container configs under ~/containers: readable only by bigdocker | MIC-1304.md |
 | MIC-950 | beedme-server | done | 2026-12-19 | Deploy hardened FlareSolverr container in media-docker-compose.yaml | MIC-950.md |
 | MIC-897 | beedme-server | done | 2026-12-13 | Security (MIC-891): restrict localserver Docker postgres_database (5432) and admin UIs to 127.0.0.1 | MIC-897.md |
