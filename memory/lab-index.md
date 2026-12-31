@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1278 | bigmike | in_progress | 2026-12-31 | Lab Inbox & TaskPage: show clear blocked reason, clickable unblock options and 'Other...' input | bigmike/lab/MIC-1278.md |
+| MIC-1278 | bigmike | todo | 2026-12-31 | Lab Inbox & TaskPage: show clear blocked reason, clickable unblock options and 'Other...' input | bigmike/lab/MIC-1278.md |
 | MIC-1277 | personal-assistant | done | 2026-12-31 | Android app: an opened application keeps a bar with Back to Applications and Close, below the status… | bigmike/lab/no-project/MIC-1277.md |
 | MIC-1276 | personal-assistant | in_progress | 2026-12-31 | Planner: every item added (to-do or event) asks the calendar and the time, and is also created in Go… | bigmike/lab/no-project/MIC-1276.md |
 | MIC-1275 | personal-assistant | done | 2026-12-31 | Planner: structure the bottom Sources footer into readable rows | bigmike/lab/no-project/MIC-1275.md |
