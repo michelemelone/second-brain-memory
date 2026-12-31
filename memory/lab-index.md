@@ -4,7 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1286 | bigmike | in_progress | 2026-12-31 | Browser pane covers the app on the Fold: it cannot be closed and the rail does not leave it | bigmike/lab/MIC-1286.md |
+| MIC-1288 | bigmike | todo | 2026-12-31 | Audit every app inside the Android shell: status bar, system bars, Fold layouts | bigmike/lab/MIC-1288.md |
+| MIC-1287 | bigmike | in_progress | 2026-12-31 | Android shell keeps every page below the status bar: one fix for all screens and all apps | bigmike/lab/MIC-1287.md |
+| MIC-1286 | bigmike | todo | 2026-12-31 | Browser pane covers the app on the Fold: it cannot be closed and the rail does not leave it | bigmike/lab/MIC-1286.md |
 | MIC-1285 | personal-assistant | in_progress | 2026-12-31 | Remove inline pin buttons from chat and folder rows; show pin icon only when pinned | bigmike/lab/no-project/MIC-1285.md |
 | MIC-1284 | bigmike | done | 2026-12-31 | Quota panel: blurred dimmed backdrop and visually distinct panel surface with tap-outside close | bigmike/lab/MIC-1284.md |
 | MIC-1283 | bigmike | done | 2026-12-31 | Dark theme: full AMOLED black on the right chat pane and all remaining dark surfaces | bigmike/lab/MIC-1283.md |
