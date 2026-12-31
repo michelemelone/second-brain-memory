@@ -4,9 +4,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1317 | bigmike | in_progress | 2026-12-31 | Remove server-pending count from Settings badge and fix top update banner visibility | bigmike/lab/MIC-1317.md |
 | MIC-1316 | beedme-server | done | 2026-12-31 | Fix remaining Phase 2A cutover blockers: withAgentScope user-bus fallback + linger, /opt/big-agents… | beedme-server/lab/MIC-1316.md |
 | MIC-1315 | personal-assistant | in_progress | 2026-12-31 | Top-left back arrow navigates strictly up the hierarchy, never browser history | bigmike/lab/no-project/MIC-1315.md |
-| MIC-1314 | bigmike | in_progress | 2026-12-31 | Settings nav button always opens general Settings instead of Android app | bigmike/lab/MIC-1314.md |
+| MIC-1314 | bigmike | done | 2026-12-31 | Settings nav button always opens general Settings instead of Android app | bigmike/lab/MIC-1314.md |
 | MIC-1313 | beedme-server | done | 2026-12-31 | Fix Phase 2A cutover blockers: /opt/big-agents opencode-real + playwright, systemd env overrides, an… | beedme-server/lab/MIC-1313.md |
 | MIC-1312 | bigmike | done | 2026-12-31 | Systemd cutover and big-agents runtime compatibility for bigmike.service and bigmike-lab.service | bigmike/lab/MIC-1312.md |
 | MIC-1311 | beedme-server | done | 2026-12-31 | big-agents installer: OS user, bigdev workspace ACLs, shared tools and verification script | beedme-server/lab/MIC-1311.md |
