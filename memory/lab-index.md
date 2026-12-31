@@ -10,7 +10,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1302 | bigmike | in_progress | 2026-12-31 | TypeSafe key and Home Assistant token behind bigkeys (provider proxy) | bigmike/lab/MIC-1302.md |
 | MIC-1301 | health | done | 2026-12-31 | Health and Finance: Garmin login and Finance web password behind bigkeys | bigmike/lab/no-project/MIC-1301.md |
 | MIC-1300 | gantry | in_progress | 2026-12-31 | Gantry: user hashes, sessions, service tokens and ServiceNow instance logins behind bigkeys | gantry/lab/MIC-1300.md |
-| MIC-1299 | gantry | in_progress | 2026-12-31 | Gantry: engine keys and dictation key behind bigkeys; delete api-keys.json, dictation.json, dictatio… | gantry/lab/MIC-1299.md |
+| MIC-1299 | gantry | done | 2026-12-31 | Gantry: engine keys and dictation key behind bigkeys; delete api-keys.json, dictation.json, dictatio… | gantry/lab/MIC-1299.md |
 | MIC-1298 | bigmike | done | 2026-12-31 | Update banner fails with 'Unknown service bigmike-lab.service' | bigmike/lab/MIC-1298.md |
 | MIC-1297 | bigmike | done | 2026-12-31 | Fold unfolded: the chat list stays collapsed, and the rail button shows an empty column | bigmike/lab/MIC-1297.md |
 | MIC-1296 | bigmike | in_progress | 2026-12-31 | Every other key behind bigkeys too: Gantry key files, app .env files, anything left in private | bigmike/lab/MIC-1296.md |
