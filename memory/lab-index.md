@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-1274 | bigmike | done | 2026-12-31 | Lab: immediately run one full-authority resolve session on first failure instead of 3 blind retries | bigmike/lab/MIC-1274.md |
-| MIC-1273 | personal-assistant | in_progress | 2026-12-31 | Phone Chat screen: show the + button to create a Space or Project | bigmike/lab/no-project/MIC-1273.md |
+| MIC-1273 | personal-assistant | todo | 2026-12-31 | Phone Chat screen: show the + button to create a Space or Project | bigmike/lab/no-project/MIC-1273.md |
 | MIC-1272 | bigmike | done | 2026-12-31 | Open full chat menu on right-click and mobile long-press from the open chat top header | bigmike/lab/MIC-1272.md |
 | MIC-1271 | bigmike | done | 2026-12-31 | Mail chat frame: send mail:ready, keep the last mail:context and put it in <mail_data> on every turn | bigmike/lab/MIC-1271.md |
 | MIC-1270 | mail | done | 2026-12-31 | Mail: answer the chat frame's mail:ready / mail:context-request with the open mail | bigmike/lab/no-project/MIC-1270.md |
