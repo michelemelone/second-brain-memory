@@ -6,7 +6,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 |---|---|---|---|---|---|
 | MIC-1277 | personal-assistant | in_progress | 2026-12-31 | Android app: an opened application keeps a bar with Back to Applications and Close, below the status… | bigmike/lab/no-project/MIC-1277.md |
 | MIC-1276 | personal-assistant | in_progress | 2026-12-31 | Planner: every item added (to-do or event) asks the calendar and the time, and is also created in Go… | bigmike/lab/no-project/MIC-1276.md |
-| MIC-1275 | personal-assistant | in_progress | 2026-12-31 | Planner: structure the bottom Sources footer into readable rows | bigmike/lab/no-project/MIC-1275.md |
+| MIC-1275 | personal-assistant | done | 2026-12-31 | Planner: structure the bottom Sources footer into readable rows | bigmike/lab/no-project/MIC-1275.md |
 | MIC-1274 | bigmike | done | 2026-12-31 | Lab: immediately run one full-authority resolve session on first failure instead of 3 blind retries | bigmike/lab/MIC-1274.md |
 | MIC-1273 | personal-assistant | blocked | 2026-12-31 | Phone Chat screen: show the + button to create a Space or Project | bigmike/lab/no-project/MIC-1273.md |
 | MIC-1272 | bigmike | done | 2026-12-31 | Open full chat menu on right-click and mobile long-press from the open chat top header | bigmike/lab/MIC-1272.md |
