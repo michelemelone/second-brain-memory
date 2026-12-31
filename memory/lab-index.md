@@ -4,7 +4,10 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1291 | bigmike | done | 2026-12-31 | Remove the block: agents on the server read the bigMike chats database (no new rule, no new door) | bigmike/lab/MIC-1291.md |
+| MIC-1294 | bigmike | in_progress | 2026-12-31 | Skills check-up: every skill works for every agent (document skills missing their tools) | bigmike/lab/MIC-1294.md |
+| MIC-1293 | bigmike | in_progress | 2026-12-31 | Move the main database out of the private folder; every agent reads all bigMike data except real sec… | bigmike/lab/MIC-1293.md |
+| MIC-1292 | bigmike | todo | 2026-12-31 | bigmike-skill blocked answers 401: open the route on this machine | bigmike/lab/MIC-1292.md |
+| MIC-1291 | bigmike | done | 2026-12-31 | Move the bigMike main database out of the private folder, like the media (agents read the chats; sec… | bigmike/lab/MIC-1291.md |
 | MIC-1290 | bigmike | done | 2026-12-31 | Links must always open: remove the contradictory BROWSER rule and add the anti-bot fallback | bigmike/lab/MIC-1290.md |
 | MIC-1289 | bigmike | done | 2026-12-31 | Duties must never reappear after delete: remove the startup auto-import and the automatic creation | bigmike/lab/MIC-1289.md |
 | MIC-1288 | bigmike | done | 2026-12-31 | Audit every app inside the Android shell: status bar, system bars, Fold layouts | bigmike/lab/MIC-1288.md |
