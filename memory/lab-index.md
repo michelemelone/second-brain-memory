@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1279 | personal-assistant | in_progress | 2026-12-31 | Chat list context menu must need a longer still press, never open while scrolling | bigmike/lab/no-project/MIC-1279.md |
+| MIC-1279 | personal-assistant | todo | 2026-12-31 | Chat list context menu must need a longer still press, never open while scrolling | bigmike/lab/no-project/MIC-1279.md |
 | MIC-1278 | bigmike | in_progress | 2026-12-31 | Lab Inbox & TaskPage: show clear blocked reason, clickable unblock options and 'Other...' input | bigmike/lab/MIC-1278.md |
 | MIC-1277 | personal-assistant | done | 2026-12-31 | Android app: an application tile opens the installed app (or Chrome), never inside the bigMike WebVi… | bigmike/lab/no-project/MIC-1277.md |
 | MIC-1276 | personal-assistant | done | 2026-12-31 | Planner: every item added (to-do or event) asks the calendar and the time, and is also created in Go… | bigmike/lab/no-project/MIC-1276.md |
