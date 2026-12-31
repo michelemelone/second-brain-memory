@@ -4,6 +4,9 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1268 | personal-assistant | in_progress | 2026-12-31 | Restore the full chat menu (copy link and the rest) on phone chat lists | bigmike/lab/no-project/MIC-1268.md |
+| MIC-1267 | personal-assistant | in_progress | 2026-12-31 | Remove the chat-switcher sheet opened by tapping the chat title | bigmike/lab/no-project/MIC-1267.md |
+| MIC-1266 | bigmike | done | 2026-12-31 | Project chats: remove the project icon beside replies and from the empty new-chat screen | bigmike/lab/MIC-1266.md |
 | MIC-1265 | bigmike | done | 2026-12-31 | bigMike: Doctor: build — broken [defect bigmike:doctor-build] | bigmike/lab/MIC-1265.md |
 | MIC-1264 | bigmike | done | 2026-12-31 | Security: 1 new finding(s) to review | bigmike/lab/MIC-1264.md |
 | MIC-1263 | bigmike | cancelled | 2026-12-30 | End-to-end tests of the main paths, then into the nightly check | bigmike/lab/MIC-1263.md |
