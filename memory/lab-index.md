@@ -7,7 +7,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1286 | bigmike | todo | 2026-12-31 | Browser pane covers the app on the Fold: it cannot be closed and the rail does not leave it | bigmike/lab/MIC-1286.md |
 | MIC-1285 | personal-assistant | todo | 2026-12-31 | Remove inline pin buttons from chat and folder rows; show pin icon only when pinned | bigmike/lab/no-project/MIC-1285.md |
 | MIC-1284 | bigmike | in_progress | 2026-12-31 | Quota panel: blurred dimmed backdrop and visually distinct panel surface with tap-outside close | bigmike/lab/MIC-1284.md |
-| MIC-1283 | bigmike | in_progress | 2026-12-31 | Dark theme: full AMOLED black on the right chat pane and all remaining dark surfaces | bigmike/lab/MIC-1283.md |
+| MIC-1283 | bigmike | todo | 2026-12-31 | Dark theme: full AMOLED black on the right chat pane and all remaining dark surfaces | bigmike/lab/MIC-1283.md |
 | MIC-1282 | bigmike | done | 2026-12-31 | Lab screen check: include real bigmike-shot navigation and gesture flags in uiCheckPlan | bigmike/lab/MIC-1282.md |
 | MIC-1281 | bigmike | in_progress | 2026-12-31 | Lab: queue safe restart of bigmike-lab.service when server code changes | bigmike/lab/MIC-1281.md |
 | MIC-1280 | personal-assistant | done | 2026-12-31 | Planner: items created in the Planner show 'Open' to Google Calendar, and prove the Google write liv… | bigmike/lab/no-project/MIC-1280.md |
