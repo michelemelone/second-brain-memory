@@ -4,6 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1289 | bigmike | done | 2026-12-31 | Duties must never reappear after delete: remove the startup auto-import and the automatic creation | bigmike/lab/MIC-1289.md |
 | MIC-1288 | bigmike | done | 2026-12-31 | Audit every app inside the Android shell: status bar, system bars, Fold layouts | bigmike/lab/MIC-1288.md |
 | MIC-1287 | bigmike | done | 2026-12-31 | Android shell keeps every page below the status bar: one fix for all screens and all apps | bigmike/lab/MIC-1287.md |
 | MIC-1286 | bigmike | done | 2026-12-31 | Browser pane covers the app on the Fold: it cannot be closed and the rail does not leave it | bigmike/lab/MIC-1286.md |
@@ -80,7 +81,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1215 | personal-assistant | done | 2026-12-30 | New chat page: pure black page with only the message bar at the bottom; logo moves to the top left | bigmike/lab/no-project/MIC-1215.md |
 | MIC-1214 | bigmike | done | 2026-12-30 | Skills UI: two tabs (Installed / Auto-learned), category filter, uniform controls and impact-aware d… | bigmike/lab/MIC-1214.md |
 | MIC-1213 | bigmike | done | 2026-12-30 | Skills API: expose usage, origin and delete warnings, and allow deleting any skill cleanly | bigmike/lab/MIC-1213.md |
-| MIC-1212 | bigmike | done | 2026-12-30 | Hub chat list: smaller font, one-line compact rows, 40/60 default split with the chat | bigmike/lab/MIC-1212.md |
+| MIC-1212 | bigmike | done | 2026-12-31 | Hub chat list: smaller font, one-line compact rows, 40/60 default split with the chat | bigmike/lab/MIC-1212.md |
 | MIC-1211 | mail | done | 2026-12-30 | bigMail: sidebar always docked and resizable, never over the page (reopens MIC-1005 criterion 4) | bigmike/lab/no-project/MIC-1211.md |
 | MIC-1210 | personal-assistant | done | 2026-12-30 | Each section remembers its place; pressing the active section returns to the first level | bigmike/lab/no-project/MIC-1210.md |
 | MIC-1209 | personal-assistant | done | 2026-12-30 | Back arrow and browser/Android Back go up one level inside the current section | bigmike/lab/no-project/MIC-1209.md |
@@ -117,7 +118,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1177 | bigmike | done | 2026-12-29 | Applications button and screen with all apps | bigmike/lab/MIC-1177.md |
 | MIC-1176 | gantry | cancelled | 2026-12-29 | Gantry: check and add installable app icon and manifest | gantry/lab/MIC-1176.md |
 | MIC-1175 | learning-german | done | 2026-12-29 | Learning German: installable app icon and manifest | bigmike/lab/no-project/MIC-1175.md |
-| MIC-1174 | live-camera | done | 2026-12-29 | Live camera: installable app icon and manifest | bigmike/lab/no-project/MIC-1174.md |
+| MIC-1174 | live-camera | done | 2026-12-31 | Live camera: installable app icon and manifest | bigmike/lab/no-project/MIC-1174.md |
 | MIC-1173 | second-brain-app | done | 2026-12-29 | Memory: installable app icon and manifest | bigmike/lab/no-project/MIC-1173.md |
 | MIC-1172 | finance app | done | 2026-12-29 | Finance: installable app icon and manifest | finance/lab/MIC-1172.md |
 | MIC-1171 | personal-assistant | cancelled | 2026-12-29 | MIC-1155: finish 5 open criteria | bigmike/lab/no-project/MIC-1171.md |
@@ -181,7 +182,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1102 | bigmike | done | 2026-12-28 | MIC-1099: finish 3 open criteria | bigmike/lab/MIC-1102.md |
 | MIC-1101 | bigmike | done | 2026-12-28 | MIC-1098: finish 4 open criteria | bigmike/lab/MIC-1101.md |
 | MIC-1100 | bigmike | done | 2026-12-28 | MIC-1067: finish 3 open criteria | bigmike/lab/MIC-1100.md |
-| MIC-1099 | bigmike | done | 2026-12-28 | MIC-1097: finish 3 open criteria | bigmike/lab/MIC-1099.md |
+| MIC-1099 | bigmike | done | 2026-12-31 | MIC-1097: finish 3 open criteria | bigmike/lab/MIC-1099.md |
 | MIC-1098 | bigmike | done | 2026-12-28 | MIC-1091: finish 4 open criteria | bigmike/lab/MIC-1098.md |
 | MIC-1097 | bigmike | done | 2026-12-28 | MIC-1082: finish 3 open criteria | bigmike/lab/MIC-1097.md |
 | MIC-1094 | cucina | done | 2026-12-28 | Kitchen skills: meal-plan, recipe, dough-planning, sourdough-care, kitchen-equipment, kitchen-journa… | bigmike/lab/no-project/MIC-1094.md |
@@ -230,7 +231,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | MIC-1051 | health portal | done | 2026-12-26 | Add Visibility & Privacy controls to Health Settings (hide submenus, pages, and charts including com… | health/lab/MIC-1051.md |
 | MIC-1050 | health portal | done | 2026-12-26 | Redesign Health Settings as a full bigMike-style settings panel | health/lab/MIC-1050.md |
 | MIC-1049 | bigmike | done | 2026-12-26 | Mobile home: fix the Projects/Spaces/Agents sheet hidden behind the bottom nav and the floating laye… | bigmike/lab/MIC-1049.md |
-| MIC-1048 | bigmike | done | 2026-12-26 | Hub on the phone shows an empty screen when the open conversation id is not in the list | bigmike/lab/MIC-1048.md |
+| MIC-1048 | bigmike | done | 2026-12-31 | Hub on the phone shows an empty screen when the open conversation id is not in the list | bigmike/lab/MIC-1048.md |
 | MIC-1047 | bigmike | done | 2026-12-26 | Duties: one clear screen to create a scheduled prompt for an agent | bigmike/lab/MIC-1047.md |
 | MIC-1046 | bigmike | done | 2026-12-26 | Lab Agents: hide the 5 paused agents from every list, keep their memory and history | bigmike/lab/MIC-1046.md |
 | MIC-1045 | bigmike | done | 2026-12-26 | Hub: remove bigMike from the Hub agent list; keep him on Chat & Code | bigmike/lab/MIC-1045.md |
