@@ -4,7 +4,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1305 | bigmike | in_progress | 2026-12-31 | Remove the list collapse arrows everywhere: the column is resized by hand | bigmike/lab/MIC-1305.md |
+| MIC-1305 | bigmike | done | 2026-12-31 | Remove the list collapse arrows everywhere: the column is resized by hand | bigmike/lab/MIC-1305.md |
 | MIC-1304 | beedme-server | done | 2026-12-31 | Docker container configs under ~/containers: readable only by bigdocker | beedme-server/lab/MIC-1304.md |
 | MIC-1303 | mail | done | 2026-12-31 | Mail: Google OAuth client secret and refresh tokens behind bigkeys | bigmike/lab/no-project/MIC-1303.md |
 | MIC-1302 | bigmike | done | 2026-12-31 | TypeSafe key and Home Assistant token behind bigkeys (provider proxy) | bigmike/lab/MIC-1302.md |
