@@ -5,7 +5,7 @@ Every task of the Lab across applications, with the path of its file (relative t
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
 | MIC-1271 | bigmike | todo | 2026-12-31 | Mail chat frame: send mail:ready, keep the last mail:context and put it in <mail_data> on every turn | bigmike/lab/MIC-1271.md |
-| MIC-1270 | mail | in_progress | 2026-12-31 | Mail: answer the chat frame's mail:ready / mail:context-request with the open mail | bigmike/lab/no-project/MIC-1270.md |
+| MIC-1270 | mail | done | 2026-12-31 | Mail: answer the chat frame's mail:ready / mail:context-request with the open mail | bigmike/lab/no-project/MIC-1270.md |
 | MIC-1269 | mail | done | 2026-12-31 | Mail: opaque sticky top pill so the scrolled mail no longer shows through the status bar area | bigmike/lab/no-project/MIC-1269.md |
 | MIC-1268 | personal-assistant | blocked | 2026-12-31 | Restore the full chat menu (copy link and the rest) on phone chat lists | bigmike/lab/no-project/MIC-1268.md |
 | MIC-1267 | personal-assistant | done | 2026-12-31 | Remove the chat-switcher sheet opened by tapping the chat title | bigmike/lab/no-project/MIC-1267.md |
