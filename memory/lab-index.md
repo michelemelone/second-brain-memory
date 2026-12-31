@@ -4,16 +4,16 @@ Every task of the Lab across applications, with the path of its file (relative t
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
-| MIC-1305 | bigmike | todo | 2026-12-31 | Remove the list collapse arrows everywhere: the column is resized by hand | bigmike/lab/MIC-1305.md |
-| MIC-1304 | beedme-server | todo | 2026-12-31 | Docker container configs under ~/containers: readable only by bigdocker | beedme-server/lab/MIC-1304.md |
-| MIC-1303 | mail | todo | 2026-12-31 | Mail: Google OAuth client secret and refresh tokens behind bigkeys | bigmike/lab/no-project/MIC-1303.md |
+| MIC-1305 | bigmike | in_progress | 2026-12-31 | Remove the list collapse arrows everywhere: the column is resized by hand | bigmike/lab/MIC-1305.md |
+| MIC-1304 | beedme-server | done | 2026-12-31 | Docker container configs under ~/containers: readable only by bigdocker | beedme-server/lab/MIC-1304.md |
+| MIC-1303 | mail | in_progress | 2026-12-31 | Mail: Google OAuth client secret and refresh tokens behind bigkeys | bigmike/lab/no-project/MIC-1303.md |
 | MIC-1302 | bigmike | done | 2026-12-31 | TypeSafe key and Home Assistant token behind bigkeys (provider proxy) | bigmike/lab/MIC-1302.md |
 | MIC-1301 | health | done | 2026-12-31 | Health and Finance: Garmin login and Finance web password behind bigkeys | bigmike/lab/no-project/MIC-1301.md |
 | MIC-1300 | gantry | done | 2026-12-31 | Gantry: user hashes, sessions, service tokens and ServiceNow instance logins behind bigkeys | gantry/lab/MIC-1300.md |
 | MIC-1299 | gantry | done | 2026-12-31 | Gantry: engine keys and dictation key behind bigkeys; delete api-keys.json, dictation.json, dictatio… | gantry/lab/MIC-1299.md |
 | MIC-1298 | bigmike | done | 2026-12-31 | Update banner fails with 'Unknown service bigmike-lab.service' | bigmike/lab/MIC-1298.md |
 | MIC-1297 | bigmike | done | 2026-12-31 | Fold unfolded: the chat list stays collapsed, and the rail button shows an empty column | bigmike/lab/MIC-1297.md |
-| MIC-1296 | bigmike | todo | 2026-12-31 | Every other key behind bigkeys too: Gantry key files, app .env files, anything left in private | bigmike/lab/MIC-1296.md |
+| MIC-1296 | bigmike | in_progress | 2026-12-31 | Every other key behind bigkeys too: Gantry key files, app .env files, anything left in private | bigmike/lab/MIC-1296.md |
 | MIC-1295 | bigmike | done | 2026-12-31 | Important secrets belong to bigkeys only: bigMike asks, never reads; delete the old copies | bigmike/lab/MIC-1295.md |
 | MIC-1294 | bigmike | done | 2026-12-31 | Skills check-up: every skill works for every agent (document skills missing their tools) | bigmike/lab/MIC-1294.md |
 | MIC-1293 | bigmike | done | 2026-12-31 | Move the main database out of the private folder; every agent reads all bigMike data except real sec… | bigmike/lab/MIC-1293.md |
