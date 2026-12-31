@@ -5,6 +5,8 @@ Lessons register of the whole portal (every error and owner decision as a dated 
 
 | Key | Project | Status | Updated | Title | File |
 |---|---|---|---|---|---|
+| MIC-1300 | gantry | in_progress | 2026-12-31 | Gantry: user hashes, sessions, service tokens and ServiceNow instance logins behind bigkeys | MIC-1300.md |
+| MIC-1299 | gantry | in_progress | 2026-12-31 | Gantry: engine keys and dictation key behind bigkeys; delete api-keys.json, dictation.json, dictatio… | MIC-1299.md |
 | MIC-1243 | gantry | done | 2026-12-30 | Run Gantry from a release in workspace-prod, separate from its development folder | MIC-1243.md |
 | MIC-1176 | gantry | cancelled | 2026-12-29 | Gantry: check and add installable app icon and manifest | MIC-1176.md |
 | MIC-994 | gantry | done | 2026-12-22 | Gantry Memory: two tabs (Gantry Memory + Second Brain), always local, drag and drop file tree | MIC-994.md |
